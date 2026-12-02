@@ -11,7 +11,7 @@
 .desk-heading .pub-kicker{color:#dbbd80;margin-bottom:8px!important;font-size:.67rem!important}
 .desk-heading h2{font:normal clamp(24px,2.5vw,34px)/1.2 Georgia,serif;color:#f6efe1;margin:0 0 8px}
 .desk-heading p:last-child{font-size:.85rem;color:#c5cbd0;margin:0}.desk-issue{font-size:.78rem;color:#dfc68e;text-decoration:underline;text-underline-offset:4px;white-space:nowrap}
-.desk-table{display:grid;grid-template-columns:26% 1fr;align-items:center;gap:4%;padding:52px 4% 32px;min-height:500px;background:linear-gradient(100deg,#1f0f0026,#f7d69a08 45%,#190f0033),url('../provino-pubblicazioni-20261108/scrivania-celeste.png') center 48%/cover;box-shadow:inset 0 2px 8px #17090055;perspective:1300px}
+.desk-table{display:grid;grid-template-columns:26% 1fr;align-items:center;gap:4%;padding:52px 4% 32px;min-height:500px;background:linear-gradient(100deg,#1f0f0026,#f7d69a08 45%,#190f0033),url('../performance-20261202/image-d400307eb3267157.webp') center 48%/cover;box-shadow:inset 0 2px 8px #17090055;perspective:1300px}
 .magazines-area{align-self:center;padding:18px 0 0}.magazine-stack{position:relative;display:block;width:78%;aspect-ratio:.76;margin:auto;transform:rotate(-9deg) rotateY(8deg);filter:drop-shadow(14px 21px 13px #130b0080)}
 .stack-sheet{position:absolute;inset:0;display:block;border-radius:2px 5px 5px 2px;background:repeating-linear-gradient(0deg,#cfc8b9 0,#eee7d8 1px,#dcd3c3 2px,#e5ddcd 4px);border:1px solid #d5c6a6;box-shadow:3px 4px 2px #21120245}
 .sheet-one{transform:translate(13px,20px) rotate(12deg);background:linear-gradient(135deg,#1b303c 0 12%,#c2bda8 12% 85%,#9e7a41 85%)}

@@ -1,3 +1,4 @@
+window.AdAstraImageUrl=window.AdAstraImageUrl||function(value){return value;};
 (() => {
  const profiles = window.AdAstraAuthorProfiles;
  const dialog = document.querySelector('#author-profile');
@@ -28,7 +29,7 @@
     bio.textContent = profile.bio;
     portrait.hidden = !profile.image;
     if (profile.image) {
-     portrait.src = profile.image;
+     portrait.src=window.AdAstraImageUrl( profile.image);
      portrait.alt = profile.imageAlt || 'Ritratto di ' + name;
     } else {
      portrait.removeAttribute('src');

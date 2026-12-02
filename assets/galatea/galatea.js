@@ -1,3 +1,4 @@
+window.AdAstraImageUrl=window.AdAstraImageUrl||function(value){return value;};
 (() => {
  'use strict';
  if(document.querySelector('.galatea-launcher'))return;
@@ -18,7 +19,7 @@
  const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;};
 
  function createPortrait(){
-  const img=el('img',undefined,'galatea-portrait');img.src=asset('galatea.webp');img.alt='';img.width=640;img.height=647;img.setAttribute('aria-hidden','true');return img;
+  const img=el('img',undefined,'galatea-portrait');img.src=window.AdAstraImageUrl(asset('galatea.webp'));img.alt='';img.width=640;img.height=647;img.setAttribute('aria-hidden','true');return img;
  }
  const launcher=el('button',undefined,'galatea-launcher');launcher.type='button';launcher.setAttribute('aria-label','Apri Galatea, operatrice digitale di AD ASTRA');launcher.setAttribute('aria-haspopup','dialog');launcher.setAttribute('aria-expanded','false');launcher.title='Apri Galatea. Trascina per spostarla; Alt e frecce per spostarla con la tastiera.';
  launcher.append(createPortrait(),el('span',undefined,'launcher-dot'));

@@ -29,11 +29,11 @@
 }
 
 .library-access-banner.inaf {
- background:linear-gradient(90deg,#e9f3fcfa 12%,#e9f3fce0 46%,#e9f3fc30),url("banner-aula-magna.png") center/cover;
+ background:linear-gradient(90deg,#e9f3fcfa 12%,#e9f3fce0 46%,#e9f3fc30),url("../performance-20261202/image-c18b691bce9622d4.webp") center/cover;
  min-height:260px;
 }
 .library-access-banner.space {
- background:linear-gradient(90deg,#071b32f5,#071b32c0 40%,#071b3230),url("banner-missioni.png") center/cover;
+ background:linear-gradient(90deg,#071b32f5,#071b32c0 40%,#071b3230),url("../performance-20261202/image-9894d24d3fcf2335.webp") center/cover;
  min-height:260px;
 }
 .library-access-banner div { max-width:62%; }
@@ -41,8 +41,8 @@
 .library-access-banner small { display:block; margin-top:1rem; font-size:.75rem; opacity:.85; }
 @media(max-width:600px){
  .library-access-banner div { max-width:100%; }
- .library-access-banner.inaf { background:linear-gradient(90deg,#e9f3fcf2,#e9f3fcd9),url("banner-aula-magna.png") center/cover; }
- .library-access-banner.space { background:linear-gradient(90deg,#071b32eb,#071b32a6),url("banner-missioni.png") center/cover; }
+ .library-access-banner.inaf { background:linear-gradient(90deg,#e9f3fcf2,#e9f3fcd9),url("../performance-20261202/image-c18b691bce9622d4.webp") center/cover; }
+ .library-access-banner.space { background:linear-gradient(90deg,#071b32eb,#071b32a6),url("../performance-20261202/image-9894d24d3fcf2335.webp") center/cover; }
 }
 
 /* Illustrazioni contenute sul lato destro dei banner. */
@@ -68,10 +68,10 @@
  mask-image:linear-gradient(90deg,transparent,#000 28%);
 }
 .library-access-banner.inaf::before {
- background-image:linear-gradient(#ffffff38,#ffffff38),url("banner-aula-magna.png");
+ background-image:linear-gradient(#ffffff38,#ffffff38),url("../performance-20261202/image-c18b691bce9622d4.webp");
 }
 .library-access-banner.space::before {
- background-image:linear-gradient(#ffffff70,#ffffff70),url("banner-missioni.png");
+ background-image:linear-gradient(#ffffff70,#ffffff70),url("../performance-20261202/image-9894d24d3fcf2335.webp");
 }
 .library-access-banner div { max-width:60%; }
 @media(max-width:600px){
@@ -106,7 +106,7 @@
  height:100%;
  max-height:none;
  z-index:-1;
- background:linear-gradient(90deg,#edf4fcfa 8%,#edf4fce8 32%,#edf4fc5c 70%,#edf4fc33),url("banner-fonti-connesse.png") right center/auto 100% no-repeat;
+ background:linear-gradient(90deg,#edf4fcfa 8%,#edf4fce8 32%,#edf4fc5c 70%,#edf4fc33),url("../performance-20261202/image-3357c2775650a27f.webp") right center/auto 100% no-repeat;
  opacity:1;
  mask-image:linear-gradient(to bottom,#000 75%,transparent);
 }
@@ -115,7 +115,7 @@
 .library-preview .intro-image-note { font-size:.75rem; color:#4d6480; margin-top:.8rem; }
 @media(max-width:600px){
  .library-preview .online-intro::before {
-  background:linear-gradient(90deg,#edf4fcf0,#edf4fcc9),url("banner-fonti-connesse.png") center/cover no-repeat;
+  background:linear-gradient(90deg,#edf4fcf0,#edf4fcc9),url("../performance-20261202/image-3357c2775650a27f.webp") center/cover no-repeat;
  }
 }
 
@@ -123,14 +123,14 @@
 .library-preview .online-intro::before {
  background:
   linear-gradient(90deg,#edf4fcfc 0%,#edf4fcf2 35%,#edf4fcb8 65%,#edf4fc87),
-  url("banner-fonti-connesse.png") right center/auto 100% no-repeat;
+  url("../performance-20261202/image-3357c2775650a27f.webp") right center/auto 100% no-repeat;
  mask-image:linear-gradient(to bottom,#000 65%,transparent);
 }
 @media(max-width:600px){
  .library-preview .online-intro::before {
   background:
    linear-gradient(90deg,#edf4fcf5,#edf4fce0),
-   url("banner-fonti-connesse.png") center/cover no-repeat;
+   url("../performance-20261202/image-3357c2775650a27f.webp") center/cover no-repeat;
  }
 }
 
@@ -152,7 +152,7 @@
  position:absolute;
  inset:0;
  z-index:-1;
- background:linear-gradient(90deg,#e3eff8 0%,#e3eff8f5 33%,#e3eff84d 58%,transparent 74%),url("banner-giovani-telescopio.png") right center/cover no-repeat;
+ background:linear-gradient(90deg,#e3eff8 0%,#e3eff8f5 33%,#e3eff84d 58%,transparent 74%),url("../performance-20261202/image-8bc3ac5fd21be96f.webp") right center/cover no-repeat;
 }
 .library-preview .young-entry > .container > div { max-width:53%; }
 .library-preview .young-entry h2 { font-size:clamp(1.6rem,3vw,2.1rem); }
@@ -161,7 +161,7 @@
 @media(max-width:600px){
  .library-preview .young-entry > .container { padding:1.25rem; padding-bottom:200px; }
  .library-preview .young-entry > .container::before {
-  background:linear-gradient(to bottom,#e3eff8 0%,#e3eff8f5 42%,transparent 70%),url("banner-giovani-telescopio.png") right bottom/auto 230px no-repeat;
+  background:linear-gradient(to bottom,#e3eff8 0%,#e3eff8f5 42%,transparent 70%),url("../performance-20261202/image-8bc3ac5fd21be96f.webp") right bottom/auto 230px no-repeat;
  }
  .library-preview .young-entry > .container > div { max-width:100%; }
 }

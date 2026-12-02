@@ -1,7 +1,7 @@
 /* Home soltanto. Fotografia WISE PIA12832: NASA/JPL-Caltech/UCLA.
    Negativo grafico; nessuna tessitura sintetica, tassellatura o clonazione. */
 body{--plate-paper:#f6f4ed;--plate-ink:#203e50;background:var(--plate-paper);color:var(--plate-ink);isolation:isolate}
-body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:url("andromeda-wise-4800.webp") 65% 54% / min(170vw,2400px) auto no-repeat;filter:grayscale(1) invert(1) contrast(.94);opacity:.31;mix-blend-mode:multiply;-webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 16%,#000 83%,transparent 100%);mask-image:linear-gradient(to bottom,transparent 0%,#000 16%,#000 83%,transparent 100%)}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:url("../performance-20261202/image-b0816509c3456628.webp") 65% 54% / min(170vw,2400px) auto no-repeat;filter:grayscale(1) invert(1) contrast(.94);opacity:.31;mix-blend-mode:multiply;-webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 16%,#000 83%,transparent 100%);mask-image:linear-gradient(to bottom,transparent 0%,#000 16%,#000 83%,transparent 100%)}
 /* Colori del menu indipendenti dal testo del corpo pagina. */
 body>header{color:#f4f2ed}
 body>header nav a{color:#f4f2ed}

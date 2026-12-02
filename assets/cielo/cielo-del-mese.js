@@ -1,3 +1,4 @@
+window.AdAstraImageUrl=window.AdAstraImageUrl||function(value){return value;};
 /* AD ASTRA: calcoli locali, catalogo divulgativo e immagini riutilizzabili.
    Mese iniziale ottobre 2026; dal 1/11/2026 si usa il mese corrente in Europe/Rome.
    Nessun servizio a pagamento né geolocalizzazione richiesta. */
@@ -107,7 +108,7 @@ function cardPhoto(card){
  const chosen=keys.map(key=>({key,photo:window.CieloFoto[key]})).filter(item=>item.photo);
  if(!chosen.length)throw new Error('Fotografia mancante per '+card.title);
  const pair=chosen.length>1;
- const images=chosen.map(({key,photo})=>'<img src="'+esc(photo.file)+'" alt="'+esc(names[key]||card.title)+' — fotografia di archivio" width="640" height="360" loading="lazy">').join('');
+ const images=chosen.map(({key,photo})=>'<img src="'+esc(window.AdAstraImageUrl(photo.file))+'" alt="'+esc(names[key]||card.title)+' — fotografia di archivio" width="640" height="360" loading="lazy">').join('');
  const credit=chosen.map(({key,photo})=>'<a href="'+esc(photo.source)+'">'+esc(pair?(names[key]+': '+photo.credit):photo.credit)+'</a>'+ (photo.license==='CC BY 4.0'?' · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>':photo.license==='CC BY-SA 3.0'?' · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>':'')).join('<br>');
  return {html:'<div class="protagonist-image'+(pair?' photo-pair':'')+'">'+images+'</div>',credit:'<p class="photo-credit">'+(pair?'Fotografie separate dei due astri. ':'Fotografia di archivio. ')+credit+'</p>'};
 }

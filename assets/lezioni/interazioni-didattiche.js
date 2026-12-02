@@ -1,3 +1,4 @@
+window.AdAstraImageUrl=window.AdAstraImageUrl||function(value){return value;};
 /* Modelli geometrici didattici originali AD ASTRA. Nessuna posizione astronomica reale simulata. */
 (()=>{'use strict';
  const NS='http://www.w3.org/2000/svg',rad=x=>x*Math.PI/180;
@@ -48,7 +49,7 @@
    try{
     ensureDialog();if(typeof dialog.showModal!=='function')return;
     opener=link;zoom=1;dx=dy=0;
-    dialog.querySelector('img').src=link.href;dialog.querySelector('img').alt=img.alt;
+    dialog.querySelector('img').src=window.AdAstraImageUrl(link.href);dialog.querySelector('img').alt=img.alt;
     dialog.querySelector('h2').textContent=img.alt;
     dialog.querySelector('.photo-dialog-caption').innerHTML=caption.innerHTML;
     renderZoom();dialog.showModal();event.preventDefault();

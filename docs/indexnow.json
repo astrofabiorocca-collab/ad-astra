@@ -1,0 +1,6 @@
+{
+  "host": "adastraraccontaremondi.com",
+  "keyFile": "862e71faf6524aa9a9430555c6428b63.txt",
+  "protocol": "https://www.indexnow.org/documentation",
+  "submission": "Only after successful authorized deployment; run tools/seo/notifica-indexnow.py --submit with report path. No scheduled submissions."
+}

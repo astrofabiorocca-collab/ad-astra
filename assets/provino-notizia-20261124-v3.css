@@ -14,7 +14,7 @@
 .np-source:before,.np-context-source:before,.np-related-grid>a:before{content:"";position:absolute;inset:0;z-index:-2;background-position:right center;background-size:cover;background-repeat:no-repeat;pointer-events:none}
 .np-source:after,.np-context-source:after,.np-related-grid>a:after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(90deg,#f8fbff 0%,#f8fbfff5 43%,#f8fbffb8 72%,#f8fbff63 100%)}
 .np-source:first-of-type:before{background-image:url('lezioni/hubble.jpg');background-size:auto 140%;background-color:#071b2d}
-.np-source:nth-of-type(2):before{background-image:url('biblioteca/banner-fonti-connesse.png')}
+.np-source:nth-of-type(2):before{background-image:url('performance-20261202/image-3357c2775650a27f.webp')}
 .np-source:nth-of-type(2){border-left-color:#b89342;background-color:#fbf7ef}
 .np-source:nth-of-type(2):after{background:linear-gradient(90deg,#fcf9f0 0%,#fcf9f0f5 40%,#fcf9f0b8 72%,#fcf9f07a 100%)}
 .np-source>*{max-width:80%}.np-source strong{font-size:17px;color:#155b9d}.np-source-type{color:#8a682e;font-weight:700}.np-source>span:last-child{color:#526d84}
@@ -25,8 +25,8 @@
 .np-context a{color:#28669a}.np-context .np-label{color:#916f2b!important}
 .np-related>h2{color:#1c507d}.np-related-grid>a{isolation:isolate;overflow:hidden;min-height:220px;border:1px solid #b6cee3;border-top:3px solid #5b91bc;box-shadow:0 5px 18px #224b7114;padding:23px 22px 45px;background:#edf4fa;transition:box-shadow .18s,border-color .18s}
 .np-related-grid>a:hover{border-color:#4a85b7;box-shadow:0 8px 22px #224b7124}
-.np-related-grid>a:nth-child(1):before{background-image:url('biblioteca/banner-fonti-connesse.png')}
-.np-related-grid>a:nth-child(2):before{background-image:url('biblioteca/banner-aula-magna.png')}
+.np-related-grid>a:nth-child(1):before{background-image:url('performance-20261202/image-3357c2775650a27f.webp')}
+.np-related-grid>a:nth-child(2):before{background-image:url('performance-20261202/image-c18b691bce9622d4.webp')}
 .np-related-grid>a:nth-child(3):before{background-image:url('lezioni/hubble.jpg');background-position:65% center}
 .np-related-grid>a:after{background:linear-gradient(105deg,#f6fafff5 0%,#f6faffeb 35%,#f6faffc9 65%,#f6faff8c 100%)}
 .np-related-grid>a:nth-child(2){border-top-color:#af8c43}.np-related-grid>a:nth-child(2):after{background:linear-gradient(105deg,#fcf9f1f5 0%,#fcf9f1eb 35%,#fcf9f1c9 65%,#fcf9f18c 100%)}

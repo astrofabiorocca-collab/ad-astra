@@ -1,3 +1,4 @@
+window.AdAstraImageUrl=window.AdAstraImageUrl||function(value){return value;};
 (() => {
  const search = window.AdAstraGlossarySearch;
  if (!search) return;
@@ -6,7 +7,7 @@
  launcher.className = 'universe-launcher';
  launcher.setAttribute('aria-label', 'Interroga l’universo');
  launcher.setAttribute('aria-haspopup', 'dialog');
- launcher.innerHTML = '<img src="assets/interroga-universo/icona.png" alt="">';
+ launcher.innerHTML = '<img src="assets/performance-20261202/image-4aa5b69c7b31efca.webp" alt="">';
  const panel = document.createElement('dialog');
  panel.className = 'universe-panel';
  panel.setAttribute('aria-labelledby', 'universe-title');

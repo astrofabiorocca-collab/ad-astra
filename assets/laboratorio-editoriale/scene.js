@@ -1,3 +1,4 @@
+window.AdAstraImageUrl=window.AdAstraImageUrl||function(value){return value;};
 (()=>{'use strict';
 const NS='http://www.w3.org/2000/svg',E=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e;},S=(tag,a={},text)=>{const e=document.createElementNS(NS,tag);for(const[k,v]of Object.entries(a)){e.setAttribute(k,v);if(k==='href')e.setAttributeNS('http://www.w3.org/1999/xlink','xlink:href',v);}if(text!==undefined)e.textContent=text;return e;},base='assets/laboratorio-editoriale/',photo='assets/lezioni/';
 const activities=[
@@ -9,7 +10,7 @@ function feedback(host){const p=E('p','scene-feedback','Completa la scena e prem
 function actions(host,check,reset){const a=E('div','scene-actions'),v=E('button','','Verifica'),r=E('button','','Azzera');v.type=r.type='button';v.onclick=check;r.onclick=reset;a.append(v,r);host.append(a);}
 function result(p,ok,text){p.className='scene-feedback '+(ok?'correct':'wrong');p.textContent=(ok?'✓ ':'✗ ')+text;}
 function credit(host,file){const r=(window.AdAstraLabCredits||{})[file];const p=E('p','scene-credit');if(r){const a=E('a','',r.credit||'Crediti della fotografia');a.href=r.source||r.reference_url||'#';p.append(a,' · '+(r.license||'Provenienza nella scheda fotografica')+'. Fotografia d’archivio, usata come esempio.');}else p.textContent='Illustrazione originale AD ASTRA; non una fotografia del fenomeno in atto.';host.append(p);}
-function picture(file,label,cls=''){const img=E('img',cls);img.src=file;img.alt=label;img.loading='lazy';return img;}
+function picture(file,label,cls=''){const img=E('img',cls);img.src=window.AdAstraImageUrl(file);img.alt=label;img.loading='lazy';return img;}
 function frame(host,title,viewBox='0 0 1000 600'){const fig=E('figure'),svg=S('svg',{viewBox,class:'scene-art scene-scientific',role:'img','aria-label':title});fig.append(svg);host.append(fig);return svg;}
 function stars(svg){svg.append(S('rect',{width:1000,height:600,fill:'#061522'}));}
 

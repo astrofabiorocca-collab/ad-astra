@@ -8,7 +8,7 @@
 .pub-author-banner{width:min(100%,620px);margin:38px auto 0;border-radius:5px;box-shadow:none}.pub-author-banner img{width:100%;height:auto}@media(max-width:760px){.pub-author-banner{width:min(100%,480px);margin-top:28px}}
 
 /* Scrivania editoriale: lo sfondo non altera contrasto e proporzioni delle pagine. */
-.pub-stage{background-color:#38251a;background-image:linear-gradient(#100c0712,#100c0726),url("scrivania-celeste.png");background-size:cover;background-position:center;background-repeat:no-repeat}
+.pub-stage{background-color:#38251a;background-image:linear-gradient(#100c0712,#100c0726),url("../performance-20261202/image-d400307eb3267157.webp");background-size:cover;background-position:center;background-repeat:no-repeat}
 .pub-spread{filter:drop-shadow(0 12px 17px #0009)}
 .pub-reader-heading,.pub-reader-bottom{background:#242321;border-color:#a68b5940}
 .pub-reader-hint{background:#22211f}

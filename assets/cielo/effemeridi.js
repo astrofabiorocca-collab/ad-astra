@@ -1,3 +1,4 @@
+window.AdAstraImageUrl=window.AdAstraImageUrl||function(value){return value;};
 /* AD ASTRA: effemeridi locali, mese e città condivisi con Il cielo del mese. */
 (()=>{
 'use strict';
@@ -62,7 +63,7 @@ function eventPhotos(event){
  const photos=keys.map(k=>({k,p:window.CieloFoto[k]}));if(photos.some(x=>!x.p))throw Error('Foto mancante: '+event.title);
  const pair=photos.length>1;
  const caption=event.type==='meteor'?(keys[0]==='Earth'?'Terra: il fenomeno è osservato dalla superficie terrestre. ':'Campo stellare di Orione, area del radiante; fotografia senza meteore. '):pair?'Fotografie separate dei due astri. ':'Fotografia di archivio. ';
- return {html:'<div class="event-image'+(pair?' photo-pair':'')+'">'+photos.map(({k,p})=>'<img src="'+esc(p.file)+'" alt="'+esc(names[k]||p.title)+' — fotografia d’archivio" width="640" height="360" loading="lazy">').join('')+'</div>',credit:caption+photos.map(({p})=>'<a href="'+esc(p.source)+'">'+esc(p.credit)+'</a>'+(p.license==='CC BY 4.0'?' · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>':'')).join('<br>')};
+ return {html:'<div class="event-image'+(pair?' photo-pair':'')+'">'+photos.map(({k,p})=>'<img src="'+esc(window.AdAstraImageUrl(p.file))+'" alt="'+esc(names[k]||p.title)+' — fotografia d’archivio" width="640" height="360" loading="lazy">').join('')+'</div>',credit:caption+photos.map(({p})=>'<a href="'+esc(p.source)+'">'+esc(p.credit)+'</a>'+(p.license==='CC BY 4.0'?' · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>':'')).join('<br>')};
 }
 let monthKey='',timer;
 function render(){try{
@@ -77,7 +78,7 @@ function render(){try{
  $('.reference-list').innerHTML='<p><strong>Località:</strong> '+esc(city[0])+'</p><p><strong>Coordinate:</strong> '+city[1].toFixed(4).replace('.',',')+'° N · '+city[2].toFixed(4).replace('.',',')+'° E</p><p><strong>Fuso orario:</strong> Europe/Rome</p><p><strong>Riferimento:</strong> orizzonte locale libero</p><p><strong>Orari:</strong> ora civile, con ora legale quando prevista</p>';
  const planets=planetBodies.map(b=>planetData(b,y,m,obs));$('.planet-table tbody').innerHTML=planets.map((p,i)=>'<tr><td><span class="planet-name"><span class="planet-symbol">'+symbols[i]+'</span>'+names[p.body]+'</span></td><td>'+esc(p.visibility)+'</td><td>'+esc(p.period)+'</td><td>'+esc(p.position)+'</td><td>'+esc(p.note)+'</td></tr>').join('');
  $('#planet-reference').textContent=(isPreview()?'Anteprima del 1 novembre 2026. ':'')+'Posizioni: '+stamp(reference)+' · '+city[0]+'. Finestre della serata '+dayLabel(localDate(y,m,timeParts(reference).day,18))+' e mattina successiva, campionate ogni 10 minuti (orari approssimativi): pianeta almeno 10° sopra l’orizzonte e Sole almeno 6° sotto. Non sono previsioni meteo. Un pianeta sopra l’orizzonte può essere immerso nel chiarore o nascosto da ostacoli.';
- const banner=['Mercury','Venus','Earth','Mars','Jupiter','Saturn','Uranus','Neptune'];$('#planet-strip').innerHTML=banner.map(b=>'<figure class="planet-portrait"><img src="'+esc(window.CieloFoto[b].file)+'" alt="'+names[b]+' — foto NASA" width="160" height="160"><figcaption>'+names[b]+'</figcaption></figure>').join('');
+ const banner=['Mercury','Venus','Earth','Mars','Jupiter','Saturn','Uranus','Neptune'];$('#planet-strip').innerHTML=banner.map(b=>'<figure class="planet-portrait"><img src="'+esc(window.AdAstraImageUrl(window.CieloFoto[b].file))+'" alt="'+names[b]+' — foto NASA" width="160" height="160"><figcaption>'+names[b]+'</figcaption></figure>').join('');
  $('#planet-credit').innerHTML='Fotografie e mosaici d’archivio; dimensioni illustrative, non in scala. '+banner.map(b=>'<a href="'+esc(window.CieloFoto[b].source)+'">'+names[b]+': '+esc(window.CieloFoto[b].credit)+'</a>').join(' · ')+'. Venere: fotografia UV colorizzata; Nettuno: colori elaborati delle riprese Voyager.';
  const list=selectedEvents(y,m,obs);$('.events-grid').innerHTML=list.map(e=>{const p=eventPhotos(e);return '<article class="event-item">'+p.html+'<div class="event-content"><h3>'+esc(e.title)+'</h3><p class="event-time">'+esc(e.type==='meteor'?dayLabel(e.date)+' · data indicativa':stamp(e.date))+'</p><p>'+esc(e.text)+'</p><p class="photo-credit">'+p.credit+'</p></div></article>';}).join('');
  $('.calendar-list').innerHTML=list.map(e=>'<li class="calendar-item"><span class="calendar-date">'+esc(dayLabel(e.date))+'<span class="cal-time">'+(e.type==='meteor'?'Massimo indicativo':clock(e.date))+'</span></span><span class="calendar-event">'+esc(e.title)+'</span></li>').join('');

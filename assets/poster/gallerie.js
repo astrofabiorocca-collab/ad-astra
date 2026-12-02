@@ -1,3 +1,4 @@
+window.AdAstraImageUrl=window.AdAstraImageUrl||function(value){return value;};
 (() => {
  'use strict';
  const viewer=document.querySelector('.poster-viewer');
@@ -12,7 +13,7 @@
   trigger=button;
   document.getElementById('poster-viewer-title').textContent=button.dataset.posterTitle;
   const img=document.getElementById('poster-viewer-image');
-  img.src=button.dataset.posterSrc;img.alt=button.dataset.posterTitle;
+  img.src=window.AdAstraImageUrl(button.dataset.posterSrc);img.alt=button.dataset.posterTitle;
   const description=document.getElementById('poster-viewer-description');
   if(description)description.textContent=button.dataset.posterDescription||'';
   const download=document.getElementById('poster-viewer-download');
