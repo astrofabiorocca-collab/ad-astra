@@ -1,0 +1,898 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+
+
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>La luce diventa energia: i pannelli della ISS | AD ASTRA</title>
+
+  <meta name="description" content="Il blog AD ASTRA raccoglie articoli illustrati e approfondimenti di astronomia, con lettura sfogliabile, fonti e proposte di collaborazione.">
+
+
+  <style>
+
+    /* =========================================================
+       RESET E BASE
+    ========================================================= */
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f7f9fc;
+      color: #102342;
+      line-height: 1.65;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    .container {
+      width: min(1180px, 92%);
+      margin: 0 auto;
+    }
+
+
+    /* =========================================================
+       BANNER SUPERIORE
+    ========================================================= */
+
+    .top-banner {
+      position: relative;
+      width: 100%;
+      height: clamp(270px, 16.6vw, 340px);
+      overflow: hidden;
+      background: #07152a;
+    }
+
+    .top-banner-image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      display: block;
+    }
+
+    .banner-section-title {
+      position: absolute;
+      left: 55%;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 2;
+      max-width: 42%;
+      color: #ffffff;
+    }
+
+    .banner-section-title h1 {
+      margin-bottom: 5px;
+      color: #f4c84e;
+      font-size: clamp(1.45rem, 2.6vw, 2.55rem);
+      line-height: 1.15;
+      font-weight: 700;
+      text-shadow: 0 2px 8px rgba(0,0,0,.55);
+    }
+
+    .banner-section-title p {
+      color: #ffffff;
+      font-size: clamp(.78rem,1.35vw,1.08rem);
+      text-shadow: 0 2px 6px rgba(0,0,0,.65);
+    }
+
+
+    /* =========================================================
+       MENU PRINCIPALE
+    ========================================================= */
+
+    .main-navigation {
+      width:100%;
+      background:linear-gradient(180deg,#07182d 0%,#041326 100%);
+      border-top:1px solid rgba(255,255,255,.08);
+      border-bottom:1px solid rgba(255,255,255,.12);
+    }
+
+    .main-navigation ul {
+      min-height:54px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      flex-wrap:nowrap;
+      gap:0;
+      list-style:none;
+    }
+
+    .main-navigation li {
+      position:relative;
+      flex-shrink:0;
+    }
+
+    .main-navigation li + li::before {
+      content:"";
+      position:absolute;
+      left:0;
+      top:50%;
+      width:1px;
+      height:22px;
+      transform:translateY(-50%);
+      background:rgba(255,255,255,.28);
+    }
+
+    .main-navigation a {
+      display:block;
+      padding:14px 9px 12px;
+      color:#e6edf5;
+      font-size:.64rem;
+      white-space:nowrap;
+      font-weight:600;
+      transition:color .2s ease,background .2s ease;
+    }
+
+    .main-navigation a:hover {
+      color:#5eb5ff;
+    }
+
+    .main-navigation a.active {
+      color:#fff;
+      box-shadow:inset 0 -3px 0 #4aa7ff;
+    }
+
+
+    /* =========================================================
+       INTRODUZIONE
+    ========================================================= */
+
+    .intro {
+      padding: 56px 0 52px;
+      background: #ffffff;
+      border-bottom: 1px solid #dde5ed;
+    }
+
+    .intro-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 360px;
+      gap: 46px;
+      align-items: stretch;
+    }
+
+    .intro-lead {
+      margin-bottom: 11px;
+      color: #174fb9;
+      font-size: 1.17rem;
+      font-weight: 700;
+    }
+
+    .intro-line {
+      width: 72px;
+      height: 3px;
+      margin-bottom: 22px;
+      background: #2864d7;
+    }
+
+    .intro-text {
+      color: #48596c;
+      font-size: .96rem;
+    }
+
+    .intro-text p {
+      margin-bottom: 15px;
+      text-align: justify;
+    }
+
+    .intro-text p:last-child {
+      margin-bottom: 0;
+    }
+
+    .intro-box {
+      padding: 30px;
+      border-radius: 9px;
+      background:
+        linear-gradient(
+          145deg,
+          #102b4d,
+          #07182d
+        );
+      color: #ffffff;
+      box-shadow: 0 10px 28px rgba(9,30,55,.16);
+    }
+
+    .intro-box-symbol {
+      margin-bottom: 14px;
+      color: #f4c84e;
+      font-size: 2.45rem;
+      line-height: 1;
+    }
+
+    .intro-box h2 {
+      margin-bottom: 11px;
+      font-size: 1.05rem;
+    }
+
+    .intro-box p {
+      color: #d8e2ed;
+      font-size: .86rem;
+    }
+
+
+    /* =========================================================
+       PUBBLICAZIONI
+    ========================================================= */
+
+    .publications-section {
+      padding: 62px 0 70px;
+      background: #f7f9fc;
+    }
+
+    .section-heading {
+      display: grid;
+      grid-template-columns: 62px minmax(0,1fr);
+      gap: 18px;
+      align-items: center;
+      margin-bottom: 12px;
+    }
+
+    .section-number {
+      width: 52px;
+      height: 52px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: #2864d7;
+      color: #ffffff;
+      font-size: .82rem;
+      font-weight: 700;
+    }
+
+    .section-heading h2 {
+      color: #102342;
+      font-size: clamp(1.45rem,2.4vw,1.95rem);
+      line-height: 1.2;
+    }
+
+    .section-description {
+      max-width: 850px;
+      margin: 0 0 31px 80px;
+      color: #58687a;
+      font-size: .92rem;
+    }
+
+
+    /* =========================================================
+       CARD PUBBLICAZIONI
+    ========================================================= */
+
+    .publications-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+
+    .publication-card {
+      min-height: 305px;
+      display: grid;
+      grid-template-columns: 165px minmax(0, 1fr);
+      overflow: hidden;
+      background: #ffffff;
+      border: 1px solid #dce4ed;
+      border-radius: 8px;
+      box-shadow:
+        0 5px 17px rgba(18,39,67,.05);
+    }
+
+    .publication-preview {
+      min-height: 305px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      background:
+        linear-gradient(
+          145deg,
+          #17365f,
+          #08182b
+        );
+      color: #dce8f5;
+      text-align: center;
+      font-size: .78rem;
+      line-height: 1.5;
+      font-weight: 700;
+    }
+
+    .publication-content {
+      display: flex;
+      flex-direction: column;
+      padding: 25px 25px 23px;
+    }
+
+    .publication-type {
+      margin-bottom: 6px;
+      color: #2864d7;
+      font-size: .69rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .05em;
+    }
+
+    .publication-title {
+      margin-bottom: 8px;
+      color: #17365f;
+      font-size: 1.1rem;
+      line-height: 1.32;
+    }
+
+    .publication-source {
+      margin-bottom: 5px;
+      color: #526579;
+      font-size: .81rem;
+      font-weight: 700;
+    }
+
+    .publication-date {
+      margin-bottom: 15px;
+      color: #8491a0;
+      font-size: .75rem;
+    }
+
+    .publication-abstract {
+      margin-bottom: 19px;
+      color: #657486;
+      font-size: .82rem;
+      line-height: 1.58;
+    }
+
+    .publication-link {
+      margin-top: auto;
+      align-self: flex-start;
+      color: #2864d7;
+      font-size: .8rem;
+      font-weight: 700;
+    }
+
+
+    /* =========================================================
+       NOTA ARCHIVIO
+    ========================================================= */
+
+    .archive-note {
+      padding: 0 0 66px;
+      background: #f7f9fc;
+    }
+
+    .archive-box {
+      padding: 28px 30px;
+      background: #ffffff;
+      border-left: 4px solid #d5a821;
+      border-top: 1px solid #dde5ed;
+      border-right: 1px solid #dde5ed;
+      border-bottom: 1px solid #dde5ed;
+    }
+
+    .archive-box h2 {
+      margin-bottom: 7px;
+      color: #17365f;
+      font-size: 1.05rem;
+    }
+
+    .archive-box p {
+      color: #59697b;
+      font-size: .86rem;
+    }
+
+
+    /* =========================================================
+       FOOTER
+    ========================================================= */
+
+    .site-footer {
+      position:relative;
+      width:100%;
+      height:clamp(300px,19.8vw,405px);
+      overflow:hidden;
+      background:#041529;
+    }
+
+    .bottom-banner-image {
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      object-position:top center;
+      display:block;
+    }
+
+    .footer-navigation {
+      position:absolute;
+      top:47%;
+      right:3%;
+      transform:translateY(-50%);
+      width:53%;
+      display:grid;
+      grid-template-columns:repeat(4,1fr);
+      gap:18px;
+      color:#fff;
+    }
+
+    .footer-column h3 {
+      margin-bottom:10px;
+      color:#fff;
+      font-size:.82rem;
+    }
+
+    .footer-column ul {
+      list-style:none;
+    }
+
+    .footer-column li {
+      margin-bottom:6px;
+    }
+
+    .footer-column a {
+      color:#bcc8d5;
+      font-size:.72rem;
+      transition:color .2s ease;
+    }
+
+    .footer-column a:hover {
+      color:#5eb5ff;
+    }
+
+    .footer-facebook {
+      width:38px;
+      height:38px;
+      display:grid;
+      place-items:center;
+      border-radius:50%;
+      background:#1877f2;
+      color:#fff;
+      font-size:1.25rem;
+      font-weight:700;
+      font-family:Arial,sans-serif;
+    }
+
+
+    /* =========================================================
+       RESPONSIVE
+    ========================================================= */
+
+    @media (max-width: 1100px) {
+
+      .main-navigation ul {
+        justify-content: flex-start;
+        overflow-x: auto;
+      }
+
+      .publications-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-navigation {
+        width:55%;
+        right:2%;
+        gap:12px;
+      }
+
+    }
+
+
+    @media (max-width: 850px) {
+
+      .top-banner {
+        height: clamp(210px,29vw,250px);
+      }
+
+      .banner-section-title {
+        left:54%;
+        max-width:43%;
+      }
+
+      .intro-grid {
+        grid-template-columns: 1fr;
+        gap:28px;
+      }
+
+      .site-footer {
+        height:auto;
+      }
+
+      .bottom-banner-image {
+        width:100%;
+        height:auto;
+        object-fit:initial;
+      }
+
+      .footer-navigation {
+        position:static;
+        width:100%;
+        transform:none;
+        grid-template-columns:repeat(2,1fr);
+        padding:30px 5%;
+        background:#041529;
+      }
+
+    }
+
+
+    @media (max-width: 650px) {
+
+      .top-banner {
+        height:auto;
+      }
+
+      .top-banner-image {
+        width:100%;
+        height:auto;
+        object-fit:initial;
+      }
+
+      .banner-section-title {
+        position:static;
+        transform:none;
+        max-width:none;
+        padding:18px 5%;
+        background:#07182d;
+      }
+
+      .banner-section-title h1 {
+        font-size:1.35rem;
+      }
+
+      .main-navigation ul {
+        justify-content:flex-start;
+        flex-wrap:nowrap;
+        overflow-x:auto;
+        padding:0 4%;
+      }
+
+      .section-heading {
+        grid-template-columns:48px 1fr;
+        gap:13px;
+      }
+
+      .section-number {
+        width:44px;
+        height:44px;
+      }
+
+      .section-description {
+        margin-left:61px;
+      }
+
+      .publication-card {
+        grid-template-columns:1fr;
+      }
+
+      .publication-preview {
+        min-height:190px;
+      }
+
+      .footer-navigation {
+        grid-template-columns:1fr;
+      }
+
+    }
+
+
+    /* Fotografia e contenuti nel riquadro introduttivo. */
+    .intro-box {
+      position: relative;
+      isolation: isolate;
+      background: url("assets/performance-20261202/pubblicazioni-archivio-editoriale.webp") center / cover no-repeat;
+    }
+    .intro-box::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      background: linear-gradient(rgba(6, 16, 28, 0.76), rgba(6, 16, 28, 0.86));
+      opacity: 1;
+      pointer-events: none;
+      z-index: -1;
+      transition: opacity 0.25s ease;
+    }
+    .intro-box > * {
+      transition: opacity 0.25s ease;
+    }
+    @media (hover: hover) and (pointer: fine) {
+      .intro-box::before,
+      .intro-box > * { opacity: 0; }
+      .intro-box:hover::before,
+      .intro-box:hover > *,
+      .intro-box:focus-within::before,
+      .intro-box:focus-within > * { opacity: 1; }
+    }
+
+
+    /* Banner inferiore comune: titoli leggibili, con margine superiore regolare. */
+    .site-footer{position:relative;width:100%;height:clamp(350px,22vw,510px);min-height:350px;overflow:hidden;background:#041529}
+    .site-footer .bottom-banner-image{display:block;width:100%;height:100%;object-fit:contain;object-position:left center}
+    .site-footer .footer-navigation{position:absolute;top:36px;right:3%;transform:none;width:53%;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;padding:0;background:transparent;color:#fff;align-items:start}
+    .site-footer .footer-column{min-width:0}
+    .site-footer .footer-column h3{margin:0 0 14px;color:#fff;font-size:.82rem;font-weight:700;line-height:1.4}
+    .site-footer .footer-column ul{list-style:none;margin:0;padding:0}
+    .site-footer .footer-column li{margin:0 0 7px;font-size:.76rem;line-height:1.5}
+    .site-footer .footer-column a{color:#bcc8d5;font-size:.76rem;line-height:1.5;text-decoration:none;transition:color .2s ease}
+    .site-footer .footer-column a:hover{color:#5eb5ff}
+    .site-footer .footer-column .footer-facebook{position:static;transform:none;margin:0;width:38px;height:38px;display:grid;place-items:center;border-radius:50%;background:#1877f2;color:#fff;font-size:1.25rem;font-weight:700;font-family:Arial,sans-serif}
+    @media(max-width:1100px) and (min-width:901px){.site-footer .footer-navigation{top:32px;right:2%;width:55%;gap:12px}.site-footer .footer-column h3{font-size:.75rem}.site-footer .footer-column a{font-size:.69rem}}
+    @media(max-width:900px){.site-footer{height:auto;min-height:0;overflow:visible}.site-footer .bottom-banner-image{width:100%;height:auto;object-fit:initial}.site-footer .footer-navigation{position:static;top:auto;right:auto;transform:none;width:100%;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 22px;padding:32px 5%;background:#041529}.site-footer .footer-column h3{font-size:.85rem}.site-footer .footer-column a{font-size:.8rem}}
+    @media(max-width:520px){.site-footer .footer-navigation{grid-template-columns:1fr;gap:26px;padding:30px 7%}}
+
+  </style>
+
+<link rel="stylesheet" href="assets/menu-persistente.css?v=20261124">
+
+
+
+<link rel="stylesheet" href="assets/provino-pubblicazioni-20261108/pubblicazioni.css">
+
+<style>
+#collabora{margin:2.1rem 0;padding:clamp(1.2rem,4vw,2.8rem);background:#faf7ef;border:1px solid #d9c9a9;border-top:4px solid #ad863f;border-radius:9px;color:#142e43;scroll-margin-top:7rem}
+#collabora h2{font:normal clamp(1.7rem,4vw,2.5rem)/1.14 Georgia,serif;margin:.3rem 0 .7rem;color:inherit}
+#collabora h3{font:normal 1.55rem Georgia,serif;margin:0 0 .55rem;color:inherit}
+#collabora p{max-width:65ch;line-height:1.65;color:inherit}
+.join-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.8rem 1.3rem;margin-top:1rem}
+#collabora a{color:#183d55;text-underline-offset:.23em}
+#collabora .join-primary{display:inline-block;background:#132f43;color:#fffaf1;border:1px solid #132f43;border-radius:4px;padding:.7rem 1rem;font:600 .94rem Arial,sans-serif;cursor:pointer}
+#collabora :focus-visible{outline:3px solid #94691d;outline-offset:3px}
+#join-proposal{border-top:1px solid #d9c9a9;margin-top:1.5rem;padding-top:1.5rem}
+.join-note{font-size:.89rem;margin-bottom:1.15rem}
+.join-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.join-wide{grid-column:1/-1}
+#collabora label{display:flex;flex-direction:column;gap:.4rem;min-width:0;font-weight:600;font-size:.92rem}
+#collabora input,#collabora textarea,#collabora select{width:100%;box-sizing:border-box;min-width:0;padding:.62rem;border:1px solid #b7aa91;border-radius:4px;background:#fffdf8;color:#142e43;font:400 .94rem Arial,sans-serif}
+#collabora textarea{resize:vertical}
+.join-materials{margin:1rem 0;padding:1rem;border:1px solid #d9c9a9;border-radius:4px}
+.join-materials summary{cursor:pointer;font-weight:600}
+.join-materials .join-grid{margin-top:1rem}
+#join-result:empty{display:none}
+main.pub-preview{background:#fff}
+.pub-preview .pub-intro{grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);align-items:center;gap:clamp(1.2rem,5vw,5rem)}
+.pub-preview .pub-intro h2{font-size:clamp(2rem,3.65vw,3.55rem);line-height:1.08}
+.pub-preview .pub-intro > p{max-width:44ch;justify-self:end}
+#collabora{width:100%;max-width:none;box-sizing:border-box;margin:1.7rem 0 0;padding:0;overflow:hidden;background:#fff}
+.join-heading{position:relative;isolation:isolate;box-sizing:border-box;padding:clamp(1rem,2.8vw,2rem);min-height:clamp(210px,22vw,300px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:.9rem;background:#f9f6ef}
+.join-heading::before{content:"";position:absolute;z-index:-1;inset:0 0 0 auto;width:54%;background:url('assets/provino-collabora/astronauta-alla-scrivania.jpg') right center / cover no-repeat;mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.03) 12%,rgba(0,0,0,.16) 27%,rgba(0,0,0,.41) 42%,rgba(0,0,0,.73) 56%,rgba(0,0,0,.95) 69%,#000 78%);pointer-events:none}
+
+#collabora .join-copy{width:56%}
+#collabora .join-copy h2{font-size:clamp(1.55rem,3vw,2.45rem);margin:.25rem 0 .45rem}
+#collabora .join-copy p{margin:0;line-height:1.48}
+#collabora .join-actions{margin:0;gap:.55rem .85rem;font-size:.87rem}
+#collabora .join-actions a{padding:.25rem .35rem;background:#f9f6eff5;border-radius:3px}
+#join-proposal{margin:0;padding:clamp(1rem,3vw,2rem)}
+@media(max-width:760px){
+  .pub-preview .pub-intro{grid-template-columns:1fr;gap:.8rem}
+  .pub-preview .pub-intro > p{max-width:none;justify-self:start}
+  .join-heading{padding-top:clamp(130px,48vw,250px);min-height:0}
+  .join-heading::before{inset:0 0 auto;width:100%;height:clamp(165px,58vw,300px);background-position:right top;mask-image:linear-gradient(180deg,#000 32%,rgba(0,0,0,.92) 48%,rgba(0,0,0,.62) 67%,rgba(0,0,0,.22) 85%,transparent 100%)}
+
+  #collabora .join-copy{width:100%}
+  .join-grid{grid-template-columns:minmax(0,1fr)}
+}
+</style>
+  <link rel="stylesheet" href="assets/banner-comuni.css">
+<link rel="stylesheet" href="assets/rimandi-editoriali.css">
+<style>.pub-personal-link{display:inline-block;padding:.8rem 1rem;border:1px solid #a7752a;border-radius:6px;color:#754a13;background:#fffaf0;font-weight:700;text-decoration:underline;text-underline-offset:3px}.pub-personal-link:hover{background:#f5e8cb}.pub-prototype-note{flex-wrap:wrap;gap:.7rem}</style>
+<link rel="stylesheet" href="assets/footer-comune.css?v=20261119">
+<link rel="stylesheet" href="assets/galatea/galatea.css?v=20261124">
+
+<!-- Identità editoriale e URL preferito -->
+
+<meta property="og:site_name" content="AD ASTRA – Raccontare mondi">
+<meta property="og:title" content="Blog e pubblicazioni | AD ASTRA">
+<meta property="og:description" content="Il blog AD ASTRA raccoglie articoli illustrati e approfondimenti di astronomia, con lettura sfogliabile, fonti e proposte di collaborazione.">
+<meta property="og:url" content="https://adastraraccontaremondi.com/pubblicazioni-ad-astra">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<style>.editorial-preview{max-width:1180px;width:92%;margin:30px auto;color:#15344b}.local-note{padding:10px 18px;background:#fff7e6;border:1px solid #d5bd85;border-radius:10px;margin-bottom:20px}.feature-blog{display:grid;grid-template-columns:1.1fr 1fr;background:#0c243a;color:#fff;border-radius:18px;overflow:hidden;box-shadow:0 12px 30px #102c4220;margin-bottom:28px}.feature-blog img{width:100%;height:100%;min-height:290px;object-fit:cover}.feature-blog>div{padding:30px}.feature-blog h2{font-size:clamp(1.7rem,3vw,2.4rem);line-height:1.15;margin:12px 0}.feature-blog a{color:#efc66c}.feature-blog p{margin:12px 0}.archive-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin:20px 0}.archive-grid a{padding:12px;background:white;border:1px solid #d0dbe4;border-radius:12px;color:#14344c}.archive-grid img{width:100%;aspect-ratio:1.5;object-fit:cover;border-radius:8px}.archive-grid h3{margin:12px 0;font-size:1.15rem}.blog-article{max-width:1120px;width:92%;margin:35px auto;color:#15344b}.blog-article h1{font-size:clamp(2rem,4vw,3rem);line-height:1.13;margin:15px 0}.blog-deck{font-size:1.2rem;max-width:850px;margin:12px 0 20px;font-weight:600}.blog-meta{font-size:.9rem;color:#596f80}.blog-columns{display:grid;grid-template-columns:minmax(0,760px) 260px;gap:40px;margin-top:30px}.blog-copy{font-size:1.08rem;line-height:1.8}.blog-copy p{margin:0 0 19px}.blog-copy h2{font-size:1.4rem;margin:30px 0 12px}.blog-copy a{color:#145c94;text-decoration:underline;text-underline-offset:3px}.blog-side{align-self:start;background:#eef3f6;border:1px solid #d6e0e6;border-radius:12px;padding:20px}.blog-side a{display:block;color:#175d91;margin:10px 0}.blog-gallery{margin:25px 0;border:1px solid #cbd9e3;border-radius:14px;overflow:hidden;background:#fff}.blog-gallery figure{margin:0}.blog-gallery figure[hidden]{display:none}.blog-gallery img{width:100%;height:450px;object-fit:contain;background:#0c243a}.blog-gallery figcaption{font-size:.85rem;line-height:1.6;padding:13px 20px;min-height:110px}.gallery-tools{display:flex;justify-content:center;align-items:center;gap:25px;padding:12px;background:#edf3f7}.gallery-tools button{padding:7px 20px;background:#14344b;color:#fff;border:0;border-radius:8px;cursor:pointer}.gallery-tools a{color:#165c91}.concept-box{border-left:3px solid #b68b3b;background:#f3f6f8;padding:18px;margin:25px 0}.source-list{font-size:.9rem;line-height:1.7;padding-left:22px}.source-list a{color:#165c91}.related-blog a{display:block;margin:10px 0}.pub-preview .pub-intro{margin-bottom:20px}@media(max-width:760px){.feature-blog,.blog-columns{grid-template-columns:1fr}.feature-blog img{min-height:200px;height:220px}.archive-grid{grid-template-columns:1fr 1fr}.blog-gallery img{height:310px}.blog-gallery figcaption{min-height:140px}.blog-side{order:2}}@media(max-width:420px){.archive-grid{grid-template-columns:1fr}.blog-gallery img{height:250px}}
+</style><link rel="canonical" href="https://adastraraccontaremondi.com/blog-energia-orbita">
+<meta name="ad-astra-editorial-status" content="approved">
+<meta name="ad-astra-content-type" content="articolo">
+<meta property="og:type" content="article">
+<meta name="author" content="Redazione AD ASTRA">
+</head>
+
+
+<body>
+
+
+  <!-- =====================================================
+       BANNER SUPERIORE
+  ====================================================== -->
+
+  <header class="top-banner banner-nebulosa">
+
+    <div class="sky"><img src="provini-testata-stellare/nebulosa-estesa.jpg" alt=""></div>
+    <img class="logo-originale logo-raggi" src="assets/performance-20261202/logo-fornito.webp" alt="">
+    <img class="logo-originale logo-interno" src="assets/performance-20261202/logo-fornito.webp" alt="">
+    <img class="wordmark" src="assets/performance-20261202/banner.webp" alt="">
+    <span class="rule" aria-hidden="true"></span>
+
+    <div class="banner-section-title">
+
+      <h1>
+        PUBBLICAZIONI
+      </h1>
+
+      <p>
+        Articoli, rubriche e contributi editoriali
+      </p>
+
+    </div>
+
+  </header>
+
+
+
+  <!-- =====================================================
+       MENU PRINCIPALE
+  ====================================================== -->
+
+  <nav
+    class="main-navigation"
+    aria-label="Navigazione principale"
+  >
+
+    <ul>
+
+      <li>
+        <a href="index.html">
+          HOME
+        </a>
+      </li>
+
+      <li>
+        <a href="scuola-astronomia.html">
+          SCUOLA DI ASTRONOMIA
+        </a>
+      </li>
+
+      <li>
+        <a href="guide.html">
+          GUIDE
+        </a>
+      </li>
+
+      <li>
+        <a href="strumentazione.html">
+          STRUMENTAZIONE
+        </a>
+      </li>
+
+      <li>
+        <a href="astrofotografia.html">
+          ASTROFOTOGRAFIA
+        </a>
+      </li>
+
+      <li>
+        <a href="poster.html">
+          POSTER
+        </a>
+      </li>
+
+      <li>
+        <a href="cielo-del-mese.html">
+          IL CIELO DEL MESE
+        </a>
+      </li>
+
+      <li>
+        <a href="effemeridi.html">
+          EFFEMERIDI
+        </a>
+      </li>
+
+      <li>
+        <a href="software.html">
+          SOFTWARE
+        </a>
+      </li>
+
+      <li>
+        <a href="biblioteca.html">
+          BIBLIOTECA
+        </a>
+      </li>
+
+      <li>
+        <a
+          class="active"
+          href="pubblicazioni-ad-astra.html"
+        >
+          PUBBLICAZIONI
+        </a>
+      </li>
+
+      <li>
+        <a href="notizie.html">
+          NOTIZIE
+        </a>
+      </li>
+
+      <li>
+        <a href="ventunesimo.html">
+          MAGAZINE
+        </a>
+      </li>
+
+    </ul>
+
+  </nav>
+
+
+
+  <main class="blog-article"><a href="pubblicazioni-ad-astra.html#pub-archive">← Archivio del blog</a><p class="pub-kicker">TECNOLOGIA SPAZIALE</p><h1>La luce diventa energia: i pannelli della ISS</h1><p class="blog-deck">Dalle celle solari all’accumulo: il percorso che mantiene acceso un laboratorio mentre viaggia attorno alla Terra.</p><p class="blog-meta">Redazione AD ASTRA · 4 minuti di lettura</p><section class="blog-gallery" tabindex="0" aria-label="Tre immagini scorribili"><figure><img src="assets/blog-20261203/energia-orbita-apertura-ia.png" alt="La luce che sostiene il laboratorio. Illustrazione generata con IA, non fotografia."><figcaption>La luce che sostiene il laboratorio. Illustrazione generata con IA, non fotografia.<br><strong>Illustrazione AD ASTRA · generata con IA.</strong></figcaption></figure><figure hidden><img src="assets/blog-20261203/energia-orbita-dettaglio-ia.png" alt="Celle e strutture fotovoltaiche: illustrazione concettuale, non disegno tecnico ISS."><figcaption>Celle e strutture fotovoltaiche: illustrazione concettuale, non disegno tecnico ISS.<br><strong>Illustrazione AD ASTRA · generata con IA.</strong></figcaption></figure><figure hidden><img src="assets/blog-20261203/energia-orbita-schema.png" alt="Dalla luce ai servizi di bordo: schema funzionale; il calcolo 100 W × 1 h è un esempio, non una misura dei consumi della ISS."><figcaption>Dalla luce ai servizi di bordo: schema funzionale; il calcolo 100 W × 1 h è un esempio, non una misura dei consumi della ISS.<br><strong>Diagramma originale AD ASTRA.</strong></figcaption></figure><div class="gallery-tools"><button type="button" class="previous" aria-label="Immagine precedente">←</button><output aria-live="polite">1 di 3</output><button type="button" class="next" aria-label="Immagine successiva">→</button><a class="large-image" href="assets/blog-20261203/energia-orbita-apertura-ia.png" target="_blank">Ingrandisci ↗</a></div></section><div class="blog-columns"><article class="blog-copy"><p>Nelle fotografie della Stazione Spaziale Internazionale le grandi ali solari sembrano una firma grafica. Sono invece parte di un sistema essenziale: senza elettricità non funzionerebbero strumenti, comunicazioni e servizi di bordo. Per leggere quelle immagini conviene seguire un percorso semplice, dalla luce che arriva ai pannelli fino ai dispositivi che la utilizzano.</p><h2>La luce non è ancora una presa elettrica</h2><p>Le celle fotovoltaiche trasformano una parte dell’<a href="glossario.html#energia">energia</a> della radiazione solare in energia elettrica. Non tutta la luce ricevuta diventa elettricità utilizzabile: il rendimento e le condizioni operative pongono limiti alla conversione. La superficie dei pannelli, da sola, non basta dunque per confrontare due sistemi. Contano anche celle, orientamento, temperatura e invecchiamento.</p><p>Un paragone domestico aiuta a distinguere due grandezze spesso confuse. La potenza indica quanto rapidamente un sistema fornisce energia; l’energia indica quanto ne viene trasferita in un intervallo di tempo. Un dispositivo da 100 watt acceso per un’ora richiede 100 wattora. È un esempio di calcolo, non un dato di consumo della ISS: mostra perché una potenza disponibile deve sempre essere letta insieme alla durata di utilizzo.</p><h2>Quando la Terra nasconde il Sole</h2><p>Lungo l’<a href="glossario.html#orbita">orbita</a> la stazione può attraversare l’ombra terrestre. In quella fase i pannelli non ricevono direttamente la luce del Sole, ma i servizi essenziali devono continuare. L’accumulo collega così i periodi illuminati a quelli in ombra: durante la produzione una parte dell’energia alimenta i carichi e una parte viene conservata nelle batterie.</p><p>La batteria non crea energia e non sostituisce la sorgente solare. Sposta nel tempo la disponibilità di una quota dell’energia raccolta, con limiti di capacità e perdite. Pensare soltanto alla superficie delle ali significa ignorare questo lavoro silenzioso. Anche distribuzione e gestione dei carichi fanno parte dell’impianto: produrre elettricità non equivale automaticamente a renderla disponibile a ogni apparecchiatura.</p><h2>Perché aggiungere pannelli che si srotolano</h2><p>Gli elementi originali della stazione invecchiano. Per aumentare la disponibilità di potenza sono stati introdotti gli iROSA, pannelli trasportati in una configurazione compatta e dispiegati dopo l’installazione. Il loro sviluppo deriva dalla dimostrazione ROSA svolta sulla ISS nel 2017. Le fotografie d’archivio raccontano diverse fasi di questo percorso, non necessariamente l’ultima attività extraveicolare.</p><p>La soluzione risponde a un problema tipico dell’ingegneria spaziale: un oggetto deve stare nel volume disponibile al lancio e poi offrire una superficie molto maggiore durante il funzionamento. Il dispiegamento è quindi parte del progetto, non un semplice gesto scenografico. Gli iROSA integrano il sistema esistente; non bisogna descriverli come la sostituzione integrale di tutte le vecchie ali.</p><p>La scheda NASA del 2021 racconta la configurazione inizialmente prevista per sei nuovi elementi; l’aggiornamento del 2026 descrive l’ampliamento a otto. Tenere separate queste date evita di accostare numeri riferiti a fasi diverse. In questo approfondimento interessa il principio del sistema, non una promessa di potenza costante in ogni istante.</p><h2>Energia che diventa tempo per la ricerca</h2><p>Un laboratorio richiede continuità. Un esperimento interrotto per mancanza di alimentazione non viene salvato dal fatto che qualche minuto prima la produzione fosse elevata. Il sistema elettrico va letto come una catena: raccolta, conversione, accumulo, distribuzione e utilizzo. Le prestazioni dipendono dalla collaborazione di questi passaggi.</p><p>Anche una bella fotografia può essere letta con questa domanda in mente. Dove arriva la luce? Quali strutture sostengono i pannelli? Che cosa accade durante l’ombra? Seguendo queste domande, le ali della ISS smettono di essere soltanto una silhouette: diventano il segno visibile dell’infrastruttura che rende possibile vivere e lavorare in orbita.</p><div class="concept-box"><strong>Una parola per approfondire</strong><p>L’energia è una grandezza fisica che permette di descrivere e confrontare trasformazioni e trasferimenti; non è sinonimo di potenza o temperatura.</p><a href="glossario.html#energia">Apri Energia nel Glossario →</a></div><h2>Fonti e approfondimenti</h2><ul class="source-list"><li><a href="https://www.nasa.gov/missions/station/new-solar-arrays-to-power-nasas-international-space-station-research/">NASA · Progetto iniziale e funzionamento del sistema ↗</a></li><li><a href="https://www.nasa.gov/missions/station/iss-research/power-up-roll-out-solar-arrays-boost-space-station-power-supply/">NASA · Aggiornamento sugli iROSA, 2026 ↗</a></li></ul><p class="blog-meta">Testo originale della Redazione AD ASTRA, preparato con supporto IA e confronto delle fonti istituzionali indicate.</p><p class="blog-meta">Nuovo approfondimento della Redazione AD ASTRA sul tema della proposta editoriale conservata. Nessuna attribuzione di questo testo a un post personale o a una sua data di pubblicazione.</p></article><aside class="blog-side"><h2>Collega i concetti</h2><a href="glossario.html#energia">Energia →</a><a href="glossario.html#fotone">Fotone →</a><a href="glossario.html#orbita">Orbita →</a><a href="glossario.html#conservazione-energia">Conservazione dell’energia →</a><a href="https://adastraraccontaremondi.com/biblioteca-online?q=energia#catalogo">Biblioteca Federata →</a><a href="pubblicazioni-ad-astra.html#pub-reader">Sfoglia nel leggio →</a><a href="assets/blog-20261203/energia-orbita-editoriale-v3.pdf" download>Scarica questo articolo in PDF ↓</a><a href="lezione-4-3.html">Approfondisci nella Scuola di Astronomia →</a><h2>Altre letture</h2><div class="related-blog"><a href="blog-oasis.html">OASIS: una stazione di servizio sulla Luna</a><a href="blog-eclissi.html">Perché non c’è un’eclissi ogni mese?</a><a href="blog-tre-corpi.html">Il problema dei tre corpi</a><a href="blog-cecilia-payne.html">Cecilia Payne: leggere la materia delle stelle</a><a href="blog-laboratorio-orbita.html">Vivere e fare ricerca in caduta libera</a></div><p class="blog-meta">Raccolta preparata il 3 dicembre 2026; riferimenti indicati per ciascun contributo. Pubblicato il 4 dicembre 2026.</p></aside></div></main>
+
+
+
+  <!-- =====================================================
+       FOOTER
+  ====================================================== -->
+
+  <footer id="footer-ad-astra" class="site-footer banner-eclissi footer-revised">
+
+    <div class="footer-sky" aria-hidden="true"><img src="provini-testata-stellare/eclissi-footer.jpg" alt="" width="640" height="1136" loading="lazy" decoding="async"></div>
+  <div class="footer-brand">
+    <a class="footer-signature footer-home-link" href="index.html" aria-label="RITORNA ALLA HOME">
+      <img class="footer-rays" src="assets/performance-20261202/logo-fornito.webp" alt="" width="738" height="712" loading="lazy" decoding="async">
+      <img class="footer-emblem" src="assets/performance-20261202/logo-fornito.webp" alt="" width="738" height="712" loading="lazy" decoding="async">
+      <img class="footer-name" src="assets/performance-20261202/banner.webp" alt="" width="2170" height="478" loading="lazy" decoding="async">
+    <span class="footer-home-tooltip" aria-hidden="true">RITORNA<br>ALLA<br>HOME</span>
+    </a>
+    <p>Astronomia, osservazione del cielo, astrofotografia e divulgazione scientifica.</p>
+  </div>
+
+
+    <nav class="footer-navigation" aria-label="Navigazione e contatti AD ASTRA"><section class="footer-column"><h3>Scuola di Astronomia</h3><ul><li><a href="scuola-astronomia.html">Scuola di Astronomia</a></li><li><a href="lezioni.html">Lezioni</a></li><li><a href="area-10.html">Approfondimenti</a></li><li><a href="laboratorio.html">Laboratorio</a></li><li><a href="quiz-astronomia.html">Quiz di astronomia</a></li><li><a href="glossario.html">Glossario scientifico</a></li></ul></section><section class="footer-column"><h3>Esplora</h3><ul><li><a href="index.html">Home</a></li><li><a href="guide.html">Guide</a></li><li><a href="strumentazione.html">Strumentazione</a></li><li><a href="astrofotografia.html">Astrofotografia</a></li><li><a href="cielo-del-mese.html">Il Cielo del Mese</a></li><li><a href="effemeridi.html">Effemeridi</a></li></ul></section><section class="footer-column"><h3>Risorse e letture</h3><ul><li><a href="biblioteca.html">Biblioteca</a></li><li><a href="poster.html">Poster</a></li><li><a href="pubblicazioni-ad-astra.html">Pubblicazioni</a></li><li><a href="ventunesimo.html">Magazine</a></li><li><a href="notizie.html">Notizie</a></li><li><a href="software.html">Software</a></li></ul></section><section class="footer-column footer-connections"><h3>Contatti e collaborazioni</h3><ul>
+<li><a href="chi-cura-ad-astra.html">Chi cura AD ASTRA</a></li>
+<li><a href="contatti.html">Contatti</a></li>
+<li><a class="facebook-group-link" href="https://www.facebook.com/groups/881040268371551?locale=it_IT" target="_blank" rel="noopener noreferrer"><span class="facebook-mini" aria-hidden="true">f</span>Gruppo Facebook</a></li>
+</ul><h4 class="footer-journals-label">RIVISTE IN COLLABORAZIONE</h4><ul class="footer-journals">
+<li><a href="https://www.urania-rivista.com/" target="_blank" rel="noopener noreferrer">Urania</a></li>
+<li><a href="https://www.adaa.it/spazio-magazine/" target="_blank" rel="noopener noreferrer">Spazio Magazine</a><small>Rubrica da gennaio 2027</small></li>
+<li><a href="https://www.uai.it/sito/la-rivista-astronomia-uai/" target="_blank" rel="noopener noreferrer">Astronomia <span class="journal-owner">· UAI</span></a><small>Rubrica da gennaio 2027</small></li>
+</ul></section></nav>
+</footer>
+
+
+<script defer src="assets/immagini-ottimizzate.js"></script>
+<script defer src="assets/menu-persistente.js?v=20261124"></script>
+
+
+
+
+
+
+
+
+
+<script defer src="assets/provino-collabora/scrivi-redazione.js"></script>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute" xmlns="http://www.w3.org/2000/svg">
+<defs><filter id="provino-scritta-opaca" color-interpolation-filters="sRGB">
+<feColorMatrix in="SourceGraphic" type="matrix" values="0 1 0 0 0  0 1 0 0 0  0 1 0 0 0  1 0 0 0 0"/>
+<feComponentTransfer><feFuncA type="linear" slope="10" intercept="-3.2"/></feComponentTransfer>
+</filter></defs></svg>
+<script defer src="assets/galatea/galatea.js?v=20261124c"></script>
+<script>document.querySelectorAll('.blog-gallery').forEach(g=>{const f=[...g.querySelectorAll('figure')];let i=0,x;function show(n){i=(n+f.length)%f.length;f.forEach((v,k)=>v.hidden=k!==i);g.querySelector('output').textContent=(i+1)+' di '+f.length;g.querySelector('.large-image').href=f[i].querySelector('img').getAttribute('src')}g.querySelector('.previous').onclick=()=>show(i-1);g.querySelector('.next').onclick=()=>show(i+1);g.onkeydown=e=>{if(e.key==='ArrowRight'){e.preventDefault();show(i+1)}if(e.key==='ArrowLeft'){e.preventDefault();show(i-1)}};g.addEventListener('touchstart',e=>x=e.changedTouches[0].clientX,{passive:true});g.addEventListener('touchend',e=>{if(x!=null&&Math.abs(e.changedTouches[0].clientX-x)>60)show(i+(e.changedTouches[0].clientX<x?1:-1));x=null},{passive:true})});</script></body>
+
+</html>
