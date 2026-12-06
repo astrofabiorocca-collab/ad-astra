@@ -69,3 +69,16 @@
 }
 
 .publication-anchor{display:block;height:0;scroll-margin-top:90px}
+
+/* Articolo ospitato su Urania Blog: copertina intera e testo HTML accessibile. */
+.parker-publication{margin-top:30px}
+.calendar-cover.blog-editorial-cover{aspect-ratio:2/3;background:#061525;border:2px solid #fff;isolation:isolate}
+.calendar-cover.blog-editorial-cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;max-width:100%}
+.blog-editorial-cover:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,#06152555,transparent 35%,#061525ee 85%);z-index:0}
+.blog-cover-copy{position:absolute;inset:7%;display:flex;flex-direction:column;justify-content:flex-end;color:#fff;z-index:1;font-family:Arial,sans-serif;line-height:1.2}
+.blog-cover-kicker{font-size:7px;letter-spacing:.07em;margin-bottom:auto;color:#ffda51}
+.blog-cover-copy strong{font-size:21px;line-height:1.05;color:#ffda51;margin-bottom:8px}
+.blog-cover-copy>span:not(.blog-cover-kicker){font-size:13px;font-weight:bold}
+.blog-cover-copy small{font-size:9px;margin-top:12px}
+@media(max-width:900px){.blog-cover-copy strong{font-size:16px}.blog-cover-copy>span:not(.blog-cover-kicker){font-size:10px}.blog-cover-kicker{font-size:6px}}
+@media(max-width:600px){.blog-cover-copy strong{font-size:10px}.blog-cover-copy>span:not(.blog-cover-kicker){font-size:7px}.blog-cover-copy small{font-size:6px;margin-top:5px}.blog-cover-kicker{font-size:5px}.blog-cover-copy strong{margin-bottom:4px}}
