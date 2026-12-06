@@ -56,7 +56,26 @@ document.getElementById('mag-reader-close').onclick=()=>dialog.close();dialog.ad
 document.getElementById('mag-reader-prev').onclick=()=>move(-1);document.getElementById('mag-reader-next').onclick=()=>move(1);
 document.getElementById('mag-reader-mode').onclick=()=>{single=!single;if(!single&&page>0)page=current.coverFirst?(page%2?page:page-1):Math.floor(page/2)*2;render()};
 document.getElementById('mag-reader-zoom').oninput=e=>{zoom=+e.target.value;render()};document.getElementById('mag-reader-fit').onclick=()=>{zoom=1;document.getElementById('mag-reader-zoom').value=1;render()};
-document.getElementById('mag-reader-full').onclick=()=>document.fullscreenElement?document.exitFullscreen():dialog.requestFullscreen();
+const fullButton=document.getElementById('mag-reader-full');
+let readerExpanded=false,ownsFullscreen=false;
+const fullStyle=document.createElement('style');fullStyle.textContent=`
+#mag-reader.reader-expanded{position:fixed;inset:0;margin:0;width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;border:0;border-radius:0;box-sizing:border-box;display:flex;flex-direction:column}
+#mag-reader.reader-expanded>header,#mag-reader.reader-expanded>footer{flex:0 0 auto}
+#mag-reader.reader-expanded .mg-reader-stage{flex:1 1 0;min-height:0;height:auto}
+`;document.head.append(fullStyle);
+function syncExpanded(){dialog.classList.toggle('reader-expanded',readerExpanded);fullButton.textContent=readerExpanded?'Esci da schermo intero':'Schermo intero';fullButton.setAttribute('aria-pressed',String(readerExpanded));if(dialog.open)requestAnimationFrame(render)}
+async function leaveExpanded(){readerExpanded=false;syncExpanded();if(ownsFullscreen&&document.fullscreenElement){try{await document.exitFullscreen()}catch(e){}}ownsFullscreen=false}
+fullButton.setAttribute('aria-pressed','false');
+fullButton.onclick=async()=>{
+ if(readerExpanded){await leaveExpanded();return}
+ readerExpanded=true;syncExpanded();
+ // A modal dialog cannot itself be a Fullscreen API target.
+ if(!document.fullscreenElement&&document.documentElement.requestFullscreen){try{await document.documentElement.requestFullscreen();ownsFullscreen=true}catch(e){/* Expanded viewport remains available when native fullscreen is denied. */}}
+ if(!dialog.open){await leaveExpanded();return}syncExpanded();
+};
+document.addEventListener('fullscreenchange',()=>{if(ownsFullscreen&&!document.fullscreenElement){ownsFullscreen=false;readerExpanded=false;syncExpanded()}});
+dialog.addEventListener('cancel',e=>{if(readerExpanded){e.preventDefault();leaveExpanded()}});
+dialog.addEventListener('close',()=>leaveExpanded());
 dialog.addEventListener('keydown',e=>{if(e.target.matches('input'))return;if(e.key==='ArrowRight'){e.preventDefault();move(1)}if(e.key==='ArrowLeft'){e.preventDefault();move(-1)}});
 let touch;stage.addEventListener('touchstart',e=>touch=e.changedTouches[0].clientX,{passive:true});stage.addEventListener('touchend',e=>{if(touch!=null&&Math.abs(e.changedTouches[0].clientX-touch)>60)move(e.changedTouches[0].clientX<touch?1:-1);touch=null},{passive:true});
 addEventListener('resize',()=>{if(dialog.open)render()});
