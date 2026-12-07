@@ -854,7 +854,7 @@ main.pub-preview{background:#fff}
     <div class="join-copy">
     <p class="pub-kicker">Scrivi per Pubblicazioni</p>
     <h2 id="join-title">Collabora con AD ASTRA</h2>
-    <p>Hai un’osservazione, una fotografia o una storia di astronomia da raccontare? Mandaci una breve proposta. Se hai già scritto il pezzo, puoi allegarlo insieme alle immagini.</p>
+    <p>Hai un’osservazione, una fotografia o una storia di astronomia da raccontare? Mandaci una breve proposta. Se hai già scritto l’articolo, puoi allegarlo insieme alle immagini.</p>
     </div>
     <div class="join-actions">
       <button type="button" class="join-primary" id="join-open" aria-expanded="false" aria-controls="join-proposal">Proponi un articolo</button>
@@ -873,17 +873,17 @@ main.pub-preview{background:#fff}
         <label class="join-wide">Di cosa vuoi parlare? <textarea name="proposta" required maxlength="1000" rows="4" placeholder="Raccontaci il tema in poche righe."></textarea></label>
       </div>
       <details class="join-materials">
-        <summary>Hai già il pezzo pronto? Aggiungi note per la redazione (facoltativo)</summary>
+        <summary>Hai già l’articolo pronto? Aggiungi note per la redazione (facoltativo)</summary>
         <div class="join-grid">
           <label>Uso dell’IA per la revisione del testo
-            <select name="revisione"><option value="">Da indicare per un pezzo pronto</option><option>Sì</option><option>No</option></select>
+            <select name="revisione"><option value="">Da indicare per un articolo pronto</option><option>Sì</option><option>No</option></select>
           </label>
           <label class="join-wide">Note sulle immagini e sull’autore
             <textarea name="note" rows="3" placeholder="Didascalie, tipo di immagine, crediti e fonti. Puoi aggiungere una breve nota biografica."></textarea>
           </label>
         </div>
       </details>
-      <button class="join-primary" type="submit">Prepara l’email</button>
+      <div class="join-materials"><label>Allega il tuo articolo e le immagini (facoltativo)<input type="file" name="allegati" multiple accept=".pdf,.doc,.docx,.odt,.txt,.rtf,.jpg,.jpeg,.png,.webp" style="display:block;max-width:100%;margin:12px 0"></label><p style="font-size:14px;line-height:1.6">Con allegati: scarica il messaggio email, aprilo nel programma di posta e invialo alla redazione. In alternativa, scrivi a adastra.redazione@gmail.com allegando i file.</p><p data-attachment-status role="status" aria-live="polite"></p></div><button class="join-primary" type="submit">Prepara l’email</button>
     </form>
   </div>
 </section>

@@ -1,0 +1,123 @@
+[
+  {
+    "id": "annoluce-01",
+    "title": "Il problema dei tre corpi",
+    "subtitle": "Quando la gravità incontra il caos",
+    "cover": "assets/magazine-annoluce/01/pagina-01-testata-D.webp",
+    "pages": [
+      "assets/magazine-annoluce/01/pagina-01-testata-D.webp",
+      "assets/magazine-annoluce/01/pagina-02.webp",
+      "assets/magazine-annoluce/01/pagina-03.webp",
+      "assets/magazine-annoluce/01/pagina-04.webp",
+      "assets/magazine-annoluce/01/pagina-05.webp",
+      "assets/magazine-annoluce/01/pagina-06.webp"
+    ],
+    "pdf": "assets/magazine-annoluce/01/articolo.pdf",
+    "text": "annoluce-01.html",
+    "coverFirst": true,
+    "status": "pubblicato",
+    "demo": false,
+    "version": "testata-D-20261207"
+  },
+  {
+    "id": "annoluce-02",
+    "title": "BepiColombo – Destinazione Mercurio",
+    "subtitle": "L’eredità di uno scienziato italiano e il difficile viaggio verso il pianeta più vicino al Sole.",
+    "cover": "assets/magazine-annoluce/02/pagina-01-testata-D.webp",
+    "pages": [
+      "assets/magazine-annoluce/02/pagina-01-testata-D.webp",
+      "assets/magazine-annoluce/02/pagina-02.webp",
+      "assets/magazine-annoluce/02/pagina-03.webp",
+      "assets/magazine-annoluce/02/pagina-04.webp",
+      "assets/magazine-annoluce/02/pagina-05.webp",
+      "assets/magazine-annoluce/02/pagina-06.webp",
+      "assets/magazine-annoluce/02/pagina-07.webp"
+    ],
+    "pdf": "assets/magazine-annoluce/02/articolo.pdf",
+    "text": "annoluce-02.html",
+    "coverFirst": true,
+    "status": "pubblicato",
+    "demo": false,
+    "version": "testata-D-20261207"
+  },
+  {
+    "id": "annoluce-03",
+    "title": "IceCube – L’Universo sotto il ghiaccio",
+    "subtitle": "L’astronomia dei neutrini dalle profondità dell’Antartide.",
+    "cover": "assets/magazine-annoluce/03/pagina-01-testata-D.webp",
+    "pages": [
+      "assets/magazine-annoluce/03/pagina-01-testata-D.webp",
+      "assets/magazine-annoluce/03/pagina-02.webp",
+      "assets/magazine-annoluce/03/pagina-03.webp",
+      "assets/magazine-annoluce/03/pagina-04.webp",
+      "assets/magazine-annoluce/03/pagina-05.webp",
+      "assets/magazine-annoluce/03/pagina-06.webp"
+    ],
+    "pdf": "assets/magazine-annoluce/03/articolo.pdf",
+    "text": "annoluce-03.html",
+    "coverFirst": true,
+    "status": "pubblicato",
+    "demo": false,
+    "version": "testata-D-20261207"
+  },
+  {
+    "id": "annoluce-04",
+    "title": "Kondratjuk – L’uomo che immaginò la strada per la Luna",
+    "subtitle": "Una vita tormentata e un’intuizione che anticipò l’architettura delle missioni Apollo.",
+    "cover": "assets/magazine-annoluce/04/pagina-01-testata-D.webp",
+    "pages": [
+      "assets/magazine-annoluce/04/pagina-01-testata-D.webp",
+      "assets/magazine-annoluce/04/pagina-02.webp",
+      "assets/magazine-annoluce/04/pagina-03.webp",
+      "assets/magazine-annoluce/04/pagina-04.webp",
+      "assets/magazine-annoluce/04/pagina-05.webp",
+      "assets/magazine-annoluce/04/pagina-06.webp"
+    ],
+    "pdf": "assets/magazine-annoluce/04/articolo.pdf",
+    "text": "annoluce-04.html",
+    "coverFirst": true,
+    "status": "pubblicato",
+    "demo": false,
+    "version": "testata-D-20261207"
+  },
+  {
+    "id": "annoluce-05",
+    "title": "Raggiungere le stelle",
+    "subtitle": "La distanza tra il sogno e le leggi della fisica.",
+    "cover": "assets/magazine-annoluce/05/pagina-01-testata-D.webp",
+    "pages": [
+      "assets/magazine-annoluce/05/pagina-01-testata-D.webp",
+      "assets/magazine-annoluce/05/pagina-02.webp",
+      "assets/magazine-annoluce/05/pagina-03.webp",
+      "assets/magazine-annoluce/05/pagina-04.webp",
+      "assets/magazine-annoluce/05/pagina-05.webp",
+      "assets/magazine-annoluce/05/pagina-06.webp"
+    ],
+    "pdf": "assets/magazine-annoluce/05/articolo.pdf",
+    "text": "annoluce-05.html",
+    "coverFirst": true,
+    "status": "pubblicato",
+    "demo": false,
+    "version": "testata-D-20261207"
+  },
+  {
+    "id": "annoluce-06",
+    "title": "Telescopi troppo grandi per un razzo",
+    "subtitle": "La robotica orbitale e la costruzione dei grandi osservatori spaziali del futuro.",
+    "cover": "assets/magazine-annoluce/06/pagina-01-testata-D.webp",
+    "pages": [
+      "assets/magazine-annoluce/06/pagina-01-testata-D.webp",
+      "assets/magazine-annoluce/06/pagina-02.webp",
+      "assets/magazine-annoluce/06/pagina-03.webp",
+      "assets/magazine-annoluce/06/pagina-04.webp",
+      "assets/magazine-annoluce/06/pagina-05.webp",
+      "assets/magazine-annoluce/06/pagina-06.webp"
+    ],
+    "pdf": "assets/magazine-annoluce/06/articolo.pdf",
+    "text": "annoluce-06.html",
+    "coverFirst": true,
+    "status": "pubblicato",
+    "demo": false,
+    "version": "testata-D-20261207"
+  }
+]
