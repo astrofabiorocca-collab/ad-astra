@@ -1,0 +1,28 @@
+{
+  "authorSource": "https://pcgiammarchi.mi.infn.it/giammarchi/",
+  "portrait": "Fotografia fornita da Fabio, originale conservato",
+  "coverSources": [
+    {
+      "isbn": "9791280325815",
+      "source": "https://libri.unimi.it/index.php/milanoup/it/catalog/book/65",
+      "note": "Copertina fornita da Fabio"
+    },
+    {
+      "isbn": "9791280185525",
+      "source": "https://opac.braidense.it/bid/MIL1089334",
+      "note": "Copertina fornita da Fabio"
+    },
+    {
+      "isbn": "9791280185846",
+      "source": "https://opac.braidense.it/bid/MIL1152289",
+      "note": "Copertina fornita da Fabio"
+    },
+    {
+      "isbn": "9791280185938",
+      "source": "https://www.ibs.it/images/9791280185938_0_0_536_0_75.jpg",
+      "note": "Copertina originale IBS"
+    }
+  ],
+  "status": "rilascio autorizzato da Fabio Rocca",
+  "releaseDate": "2026-12-09"
+}

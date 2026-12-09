@@ -121,5 +121,17 @@ window.AdAstraAuthorProfiles = {
     "booksHeading": "Opera presente nella Biblioteca",
     "image": "assets/biblioteca/autori/geo4map.webp",
     "imageAlt": "Immagine dell’atlante dal dossier Geo4Map"
+  },
+  "Marco Giammarchi": {
+    "role": "Fisico INFN · ricerca e divulgazione",
+    "bio": "Marco Giammarchi è un fisico dell’Istituto Nazionale di Fisica Nucleare, sezione di Milano. Laureato in Fisica all’Università degli Studi di Milano nel 1984, ha conseguito il dottorato nel 1989. La sua attività comprende la fisica delle particelle, i neutrini e lo studio dell’antimateria. Ha contribuito all’esperimento Borexino e alla collaborazione QUPLAS, dedicata all’interferometria quantistica con antiparticelle. Alla ricerca affianca l’insegnamento e la divulgazione, attraverso conferenze e libri che collegano fisica, storia delle idee e cultura.",
+    "image": "assets/biblioteca/giammarchi/marco-giammarchi.jpg",
+    "imageAlt": "Marco Giammarchi, fotografia fornita da Fabio",
+    "books": [
+      "Dalle stelle all’universo. Nascita della cosmologia moderna — Milano University Press, 2023 (con Luciano Mandelli, Lino Miramonti)",
+      "Spiegami la fisica. Dialoghi in pausa pranzo — Editoriale Delfino · L’Onda, 2023 (con Alberto Osella)",
+      "L’insostenibile leggerezza del neutrino. Viaggio insolito tra letteratura e scienza — Editoriale Delfino · L’Onda, 2025 (con Lino Miramonti)",
+      "Cacciatori del sole nero. Il fascino senza tempo delle eclissi solari — Editoriale Delfino · L’Onda, 2024 (con Fabio Peri)"
+    ]
   }
 };

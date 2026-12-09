@@ -108,6 +108,26 @@ for entry in glossary:
  for section in entry.get('sections',[]):texts.extend(section.get('paragraphs',[]))
  for i,text in enumerate(texts):
   rows.append({'section':entry['name'],'text':text,'terms':[entry['name'],*entry.get('aliases',[])] if i==0 else [],'page':'Glossario','href':'glossario.html#'+entry['id'],'kind':'glossario','concept':entry['id']})
+# Public print-library records and author biographies are original AD ASTRA
+# summaries, not external scientific sources or full texts of the books.
+books_path=ROOT/'assets/biblioteca/libri.json'
+books=json.loads(books_path.read_text(encoding='utf-8-sig'))
+author_destinations={}
+for book in books.values():
+ href='biblioteca.html#libro-'+book['isbn']
+ for name in book.get('author','').split(';'):
+  author_destinations.setdefault(name.strip(),href)
+ text=' '.join(str(book.get(k,'')) for k in ['title','author','publisher','year','description','function','limit'])
+ rows.append({'section':book['title'],'text':text,'terms':[book['title'],book.get('author','')],'page':'Biblioteca cartacea','href':href,'kind':'libro','coverage':'scheda bibliografica; non testo integrale'})
+authors=assignment('assets/biblioteca/autori-dossier.js')
+for name,profile in authors.items():
+ if name not in author_destinations:continue
+ rows.append({'section':name,'text':profile.get('bio',''),'terms':[name],'page':'Biblioteca cartacea · autori','href':author_destinations[name],'kind':'autore','coverage':'profilo biografico AD ASTRA'})
+# Index the public resource descriptions, keeping the linked source external.
+library=json.loads((ROOT/'assets/biblioteca/catalogo-online.json').read_text(encoding='utf-8-sig'))
+from urllib.parse import quote
+for resource in library['resources']:
+ rows.append({'section':resource['title'],'text':' '.join(str(resource.get(k,'')) for k in ['title','source','description','note','review']),'terms':[resource['title']],'page':'Biblioteca Federata','href':'biblioteca-online.html?q='+quote(resource['title'])+'#catalogo','kind':'risorsa','coverage':'scheda di orientamento; fonte esterna non importata'})
 # Repeated passages are kept once per page; no menu/footer/JavaScript is indexed.
 seen=set();rows=[r for r in rows if not ((r['href'],r['text']) in seen or seen.add((r['href'],r['text'])))]
 raw=(ROOT/'assets/biblioteca/video-indice.js').read_text(encoding='utf-8-sig')
@@ -116,7 +136,7 @@ videos=[{'id':k,'title':v,'href':'videoteca.html?video='+k} for k,v in titles.it
 transcripts_path=ROOT/'assets/biblioteca/trascrizioni-ricerca.json'
 transcripts=json.loads(transcripts_path.read_text(encoding='utf-8')) if transcripts_path.exists() else []
 rows.extend(transcripts)
-dependencies=[*files,*sorted(article_sources),'assets/scuola-attiva/glossario-dati.js','assets/biblioteca/video-indice.js','assets/biblioteca/trascrizioni-ricerca.json','assets/poster/revisioni-20261023/catalogo.json','assets/poster/testi-ricerca.json','tools/ricerca-concetti/costruisci-passaggi.py']
+dependencies=[*files,*sorted(article_sources),'assets/scuola-attiva/glossario-dati.js','assets/biblioteca/libri.json','assets/biblioteca/autori-dossier.js','assets/biblioteca/catalogo-online.json','assets/biblioteca/video-indice.js','assets/biblioteca/trascrizioni-ricerca.json','assets/poster/revisioni-20261023/catalogo.json','assets/poster/testi-ricerca.json','tools/ricerca-concetti/costruisci-passaggi.py']
 # Text sources have identical fingerprints on Windows and the publishing checkout.
 sources={name:hashlib.sha256((ROOT/name).read_text(encoding='utf-8-sig').replace('\r\n','\n').encode('utf-8')).hexdigest() for name in dependencies}
 data={'version':'20261125-corpus','pages':len(files),'passages':rows,'videos':videos,'concepts':concepts,'sources':sources,'excludedArticleDrafts':excluded_articles}

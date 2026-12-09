@@ -2790,7 +2790,8 @@ window.AdAstraGlossary = [
     "related": [
       "elettrone",
       "positrone",
-      "annichilazione"
+      "annichilazione",
+      "quplas"
     ],
     "checked": "2026-11-06",
     "editorialStatus": "scheda-estesa",
@@ -6150,6 +6151,64 @@ window.AdAstraGlossary = [
     ]
   },
   {
+    "id": "borexino",
+    "name": "Borexino",
+    "definition": "Borexino è stato un esperimento sotterraneo ai Laboratori Nazionali del Gran Sasso, progettato per studiare neutrini solari di bassa energia attraverso un rivelatore a scintillatore liquido con contaminazione radioattiva estremamente ridotta.",
+    "lesson": "lezione-4-1.html",
+    "related": [
+      "neutrino",
+      "neutrino-solare",
+      "ciclo-cno",
+      "scintillatore",
+      "geoneutrino"
+    ],
+    "aliases": [
+      "Esperimento Borexino"
+    ],
+    "checked": "2026-12-09",
+    "editorialStatus": "scheda-estesa",
+    "sections": [
+      {
+        "title": "Studiare il Sole sotto una montagna",
+        "paragraphs": [
+          "Borexino ha acquisito dati dal 2007 al 2021. La collocazione sotterranea riduceva il disturbo dei raggi cosmici, mentre la selezione e purificazione dei materiali limitava quello della radioattività. Non era un telescopio ottico rivolto al disco solare: la misura nasceva da interazioni rare nel liquido. Un neutrino poteva trasferire energia a un elettrone; l’energia depositata produceva lampi di scintillazione raccolti da sensori. Molti neutrini attraversavano l’apparato senza lasciare un evento riconoscibile."
+        ]
+      },
+      {
+        "title": "Dai lampi alle reazioni nucleari",
+        "paragraphs": [
+          "La ricerca confrontava distribuzioni di energia, frequenze degli eventi e fondi attesi. Nel 2020 la collaborazione presentò la prima evidenza sperimentale di neutrini del ciclo CNO prodotti nel Sole. Quel risultato riguardava la nostra stella, dove il contributo energetico del CNO è minoritario, pur essendo molto importante per capire stelle più massicce. Non era una ripresa diretta di reazioni nucleari, né la scoperta che il Sole produca energia prevalentemente attraverso questo ciclo."
+        ]
+      },
+      {
+        "title": "Una misura con controlli e limiti",
+        "paragraphs": [
+          "Borexino ha studiato anche geoneutrini e processi rari. L’interpretazione richiede distinguere segnali diversi, calibrare la risposta e quantificare le incertezze. La conclusione della raccolta dati non impedisce nuove analisi dei dati conservati: una pubblicazione recente non implica che l’apparato stia ancora acquisendo. Nel percorso AD ASTRA il suo esempio collega neutrino, fusione stellare, scintillatore e metodo sperimentale. La presenza di un evento non basta da sola a stabilirne origine ed energia senza una ricostruzione verificata.",
+          "Una domanda utile per il lettore è quale interazione abbia prodotto la luce registrata e quali altre sorgenti potrebbero generare un segnale simile: è il primo passo per capire la selezione degli eventi."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Borexino · apparato e radiopurezza",
+        "url": "https://borex.lngs.infn.it/about-borexino/"
+      },
+      {
+        "title": "INFN · neutrini e periodo operativo",
+        "url": "https://www.infn.it/fisica/fisica-delle-particelle/neutrini/"
+      },
+      {
+        "title": "Collaborazione Borexino · evidenza dei neutrini CNO, 2020",
+        "url": "https://arxiv.org/abs/2006.15115"
+      }
+    ],
+    "source": "https://borex.lngs.infn.it/about-borexino/",
+    "facts": [
+      "Borexino ha misurato segnali di particelle, non fotografie del nucleo solare."
+    ],
+    "example": "Borexino ha misurato segnali di particelle, non fotografie del nucleo solare."
+  },
+  {
     "id": "boro",
     "name": "Boro",
     "definition": "Il boro è l’elemento di numero atomico 5, simbolo B. La sua presenza cosmica contribuisce allo studio della produzione e trasformazione degli elementi leggeri.",
@@ -8963,7 +9022,8 @@ window.AdAstraGlossary = [
     "related": [
       "catena-protone-protone",
       "carbonio",
-      "azoto"
+      "azoto",
+      "borexino"
     ],
     "checked": "2026-11-07",
     "editorialStatus": "scheda-estesa",
@@ -22443,6 +22503,64 @@ window.AdAstraGlossary = [
     ]
   },
   {
+    "id": "geoneutrino",
+    "name": "Geoneutrino",
+    "definition": "Un geoneutrino è un neutrino o antineutrino di origine terrestre. Nelle misure di Borexino il segnale considerato proviene soprattutto da antineutrini elettronici emessi nelle catene di decadimento di uranio e torio presenti nella Terra.",
+    "lesson": "lezione-3-6.html",
+    "related": [
+      "neutrino",
+      "decadimento-beta",
+      "radioattivita",
+      "borexino"
+    ],
+    "aliases": [
+      "Geoneutrini",
+      "Geo-neutrino"
+    ],
+    "checked": "2026-12-09",
+    "editorialStatus": "scheda-estesa",
+    "sections": [
+      {
+        "title": "Un messaggero dall’interno del pianeta",
+        "paragraphs": [
+          "Alcuni nuclei radioattivi naturali si trasformano attraverso decadimenti che liberano energia e producono antineutrini. Una piccola parte di questi messaggeri può essere rivelata dopo aver attraversato le rocce. Il segnale collega fisica delle particelle e geoscienze: contribuisce a studiare la componente radiogenica del calore terrestre. Non descrive però ogni sorgente di calore del pianeta. Il calore residuo della formazione e altri contributi non si misurano semplicemente contando gli antineutrini di queste catene."
+        ]
+      },
+      {
+        "title": "Separare crosta e mantello",
+        "paragraphs": [
+          "Il rivelatore riceve contributi da regioni diverse, compresa la crosta vicina. Per stimare il contributo del mantello servono modelli geologici della distribuzione degli elementi radioattivi, confrontati con le incertezze del conteggio. Una misura non restituisce una mappa tridimensionale diretta di tutti i giacimenti e non dimostra che il mantello sia composto principalmente da uranio o torio. Anche quantità piccole di elementi radioattivi possono avere un ruolo importante nel bilancio energetico su tempi geologici."
+        ]
+      },
+      {
+        "title": "Che cosa si osserva e che cosa si ricostruisce",
+        "paragraphs": [
+          "Borexino ha pubblicato misure dei geoneutrini usando uno scintillatore liquido e l’identificazione di eventi compatibili con le interazioni cercate. Le analisi distinguono fondi, antineutrini dei reattori e componenti terrestri. L’interpretazione fisica non coincide con il semplice numero totale di lampi registrati. Per leggere un risultato bisogna chiedere quali catene radioattive siano accessibili alla soglia del metodo, quale volume di dati sia stato usato e quale modello geologico sostenga la stima finale. La scheda è un’introduzione, non una tecnica per localizzare materiali radioattivi.",
+          "Nel confronto fra pubblicazioni, inoltre, un valore centrale va sempre letto insieme al suo intervallo di incertezza: differenze numeriche apparenti possono essere compatibili entro gli errori dichiarati."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Borexino · analisi dei geoneutrini",
+        "url": "https://arxiv.org/abs/1909.02257"
+      },
+      {
+        "title": "Borexino · presentazione del risultato del 2020",
+        "url": "https://borex.lngs.infn.it/papers/articles/comprehensive-geoneutrino-analysis-with-borexino/"
+      },
+      {
+        "title": "LNGS · geoneutrini e calore terrestre",
+        "url": "https://www.lngs.infn.it/it/news-fisica/geoneutrini"
+      }
+    ],
+    "source": "https://arxiv.org/abs/1909.02257",
+    "facts": [
+      "Il segnale dei geoneutrini richiede modelli della crosta per interpretare il contributo del mantello."
+    ],
+    "example": "Il segnale dei geoneutrini richiede modelli della crosta per interpretare il contributo del mantello."
+  },
+  {
     "id": "ghiaccio-amorfo",
     "name": "Ghiaccio amorfo",
     "definition": "Il ghiaccio amorfo è acqua solida senza l’ordine cristallino a lungo raggio del ghiaccio ordinario.",
@@ -35540,7 +35658,10 @@ window.AdAstraGlossary = [
     "related": [
       "fusione-nucleare",
       "sole",
-      "supernova"
+      "supernova",
+      "borexino",
+      "oscillazioni-neutrini",
+      "geoneutrino"
     ],
     "checked": "2026-11-05",
     "editorialStatus": "scheda-estesa",
@@ -35599,7 +35720,9 @@ window.AdAstraGlossary = [
     "related": [
       "neutrino",
       "catena-protone-protone",
-      "interazione-debole"
+      "interazione-debole",
+      "borexino",
+      "oscillazioni-neutrini"
     ],
     "checked": "2026-11-07",
     "editorialStatus": "scheda-estesa",
@@ -38459,6 +38582,65 @@ window.AdAstraGlossary = [
     "aliases": [
       "BAO"
     ]
+  },
+  {
+    "id": "oscillazioni-neutrini",
+    "name": "Oscillazioni dei neutrini",
+    "definition": "Le oscillazioni dei neutrini sono il fenomeno quantistico per cui cambia, durante la propagazione, la probabilità di rivelare un neutrino con un determinato sapore: elettronico, muonico o tauonico.",
+    "lesson": "lezione-4-1.html",
+    "related": [
+      "neutrino",
+      "neutrino-solare",
+      "leptone",
+      "interazione-debole"
+    ],
+    "aliases": [
+      "Oscillazione dei neutrini",
+      "Oscillazione di neutrino",
+      "Neutrino oscillation"
+    ],
+    "checked": "2026-12-09",
+    "editorialStatus": "scheda-estesa",
+    "sections": [
+      {
+        "title": "Sapore e massa non sono la stessa etichetta",
+        "paragraphs": [
+          "Il sapore è legato al modo in cui un neutrino viene prodotto o riconosciuto nelle interazioni deboli. Nel quadro a tre neutrini, uno stato di sapore è una combinazione quantistica di tre stati con masse definite. Questi contributi evolvono con fasi differenti e possono interferire. Il risultato è una probabilità di rivelazione che dipende dal percorso e dall’energia. Non si tratta di una particella che cambi colore, gusto oppure massa secondo una successione di trasformazioni classiche."
+        ]
+      },
+      {
+        "title": "Che cosa ci dicono sulle masse",
+        "paragraphs": [
+          "Le misure delle oscillazioni richiedono differenze non nulle fra i quadrati delle masse. Nel quadro standard a tre neutrini, almeno due stati hanno massa diversa da zero; le oscillazioni, da sole, non fissano la scala assoluta delle masse. Per questo servono osservazioni complementari. È scorretto assegnare semplicemente una massa distinta a ciascun sapore: sapore e massa sono due descrizioni collegate, ma non una corrispondenza uno a uno come fra tre palline di peso differente."
+        ]
+      },
+      {
+        "title": "Confrontare produzione e rivelazione",
+        "paragraphs": [
+          "Gli esperimenti possono cercare la scomparsa di un sapore o la comparsa di un altro, confrontando conteggi e distribuzioni con modelli della sorgente e del rivelatore. La propagazione nella materia modifica le probabilità rispetto al vuoto, aspetto importante per i neutrini solari. Il fenomeno aiuta a comprendere il problema storico dei neutrini del Sole. Le incertezze sperimentali e i fondi restano essenziali: una differenza fra due conteggi non dimostra automaticamente un’oscillazione senza controllare le altre possibili cause.",
+          "Un semplice grafico di probabilità deve specificare energia, distanza e ipotesi del modello. Una curva illustrativa senza questi riferimenti non costituisce una previsione utilizzabile per interpretare un esperimento."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Fermilab · masse e stati di sapore",
+        "url": "https://neutrinos.fnal.gov/types/masses/"
+      },
+      {
+        "title": "INFN ScienzaPerTutti · oscillazioni",
+        "url": "https://scienzapertutti.infn.it/17-le-oscillazioni-di-neutrino"
+      },
+      {
+        "title": "Fermilab · quadro sperimentale",
+        "url": "https://www.fnal.gov/pub/science/particle-physics/experiments/neutrinos.html"
+      }
+    ],
+    "source": "https://neutrinos.fnal.gov/types/masses/",
+    "facts": [
+      "Le oscillazioni misurano differenze fra masse; non determinano da sole la massa assoluta."
+    ],
+    "example": "Le oscillazioni misurano differenze fra masse; non determinano da sole la massa assoluta."
   },
   {
     "id": "oscuramento-al-bordo",
@@ -41333,7 +41515,8 @@ window.AdAstraGlossary = [
     "related": [
       "antimateria",
       "elettrone",
-      "raggi-gamma"
+      "raggi-gamma",
+      "quplas"
     ],
     "checked": "2026-11-06",
     "editorialStatus": "scheda-estesa",
@@ -43283,6 +43466,58 @@ window.AdAstraGlossary = [
         "url": "https://www.treccani.it/enciclopedia/quasar/"
       }
     ]
+  },
+  {
+    "id": "quplas",
+    "name": "QUPLAS",
+    "definition": "QUPLAS è una collaborazione sperimentale che studia proprietà quantistiche dell’antimateria. Il nome richiama interferometria e gravità con positroni e laser; un risultato del 2019 riguarda l’interferenza di singoli positroni.",
+    "lesson": "lezione-10-3.html",
+    "related": [
+      "antimateria",
+      "positrone",
+      "interferometria"
+    ],
+    "aliases": [
+      "Quantum interferometry and gravitation with Positrons and LASers"
+    ],
+    "checked": "2026-12-09",
+    "editorialStatus": "scheda-estesa",
+    "sections": [
+      {
+        "title": "Dall’antiparticella alla misura",
+        "paragraphs": [
+          "Il positrone è l’antiparticella dell’elettrone e possiede proprietà quantistiche ondulatorie. Nell’esperimento del 2019 si seguiva la distribuzione degli arrivi di positroni dopo il passaggio attraverso reticoli. L’accumulo degli eventi permetteva di riconoscere una figura di interferenza. Non si osservava una grande onda luminosa fatta di antimateria: la figura emergeva dalle posizioni registrate nel rivelatore, confrontate con le previsioni e con i controlli dell’apparato. Questo lega il singolo evento al comportamento statistico complessivo."
+        ]
+      },
+      {
+        "title": "Il significato del risultato",
+        "paragraphs": [
+          "L’interferometria permette confronti quantitativi con la descrizione quantistica. Il lavoro della collaborazione coinvolge istituzioni di Milano e Berna e si inserisce nello studio sperimentale delle antiparticelle. Marco Giammarchi è associato a questa attività di ricerca. La dimostrazione di interferenza con positroni non equivale però a una misura già conclusa della gravità su qualsiasi forma di antimateria. Nel presentare un esperimento occorre distinguere il risultato effettivamente ottenuto dalle motivazioni generali del programma e dagli sviluppi ancora da realizzare."
+        ]
+      },
+      {
+        "title": "Il collegamento con la Biblioteca",
+        "paragraphs": [
+          "QUPLAS aiuta a contestualizzare la biografia di Giammarchi e i richiami alla fisica moderna, ma non è un rivelatore di neutrini come Borexino. Neutrino e positrone appartengono alla famiglia dei leptoni, con proprietà e metodi sperimentali differenti. Non è corretto attribuire a un apparato i risultati dell’altro soltanto perché condividono ricercatori o istituzioni. La voce collega antimateria, positrone e interferometria e invita a consultare le fonti della collaborazione. Un’illustrazione divulgativa dell’interferenza rimane uno schema esplicativo: la prova deriva dai dati sperimentali e dalla loro analisi.",
+          "Il positrone ha la stessa massa dell’elettrone e carica opposta; il prefisso anti non significa massa negativa né consente di anticipare il risultato di una misura."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "INFN Milano · QUPLAS e interferometria, 2019",
+        "url": "https://www.mi.infn.it/it/news-eventi/news/1518-l-interferometria-di-antimateria-nella-top-10-delle-scoperte-di-fisica-del-2019.html"
+      },
+      {
+        "title": "Università di Berna · interferenza di singoli positroni",
+        "url": "https://mediarelations.unibe.ch/media_releases/2019/medienmitteilungen_2019/first_demonstration_of_antimatter_wave_interferometry/index_eng.html"
+      }
+    ],
+    "source": "https://www.mi.infn.it/it/news-eventi/news/1518-l-interferometria-di-antimateria-nella-top-10-delle-scoperte-di-fisica-del-2019.html",
+    "facts": [
+      "QUPLAS studia antimateria e interferometria; non è un rivelatore di neutrini."
+    ],
+    "example": "QUPLAS studia antimateria e interferometria; non è un rivelatore di neutrini."
   },
   {
     "id": "radiante-meteorico",
@@ -47127,6 +47362,64 @@ window.AdAstraGlossary = [
     ]
   },
   {
+    "id": "scintillatore",
+    "name": "Scintillatore",
+    "definition": "Uno scintillatore è un materiale che emette luce quando riceve energia da radiazione ionizzante. Nei rivelatori, i fotoni prodotti vengono raccolti da sensori e trasformati in segnali elettrici da analizzare.",
+    "lesson": "lezione-10-4.html",
+    "related": [
+      "borexino",
+      "neutrino",
+      "scintillazione",
+      "effetto-cherenkov"
+    ],
+    "aliases": [
+      "Scintillazione nei rivelatori",
+      "Scintillatore liquido"
+    ],
+    "checked": "2026-12-09",
+    "editorialStatus": "scheda-estesa",
+    "sections": [
+      {
+        "title": "Da energia depositata a luce misurabile",
+        "paragraphs": [
+          "Quando una particella carica attraversa un materiale adatto, può eccitarne atomi o molecole. Il ritorno verso stati di energia inferiore produce parte della luce osservata. Sensori come i fotomoltiplicatori permettono di raccogliere segnali molto deboli. Quantità di luce, tempi e posizione dei sensori aiutano a ricostruire gli eventi dopo una calibrazione. Non tutta l’energia depositata diventa luce visibile e non ogni particella produce lo stesso segnale: la risposta dipende dal materiale e dal processo."
+        ]
+      },
+      {
+        "title": "Perché serve nella ricerca dei neutrini",
+        "paragraphs": [
+          "Un neutrino normalmente attraversa il materiale senza interagire. Quando avviene un’interazione appropriata, l’energia trasferita a particelle cariche può produrre il segnale di scintillazione. Si osservano quindi conseguenze dell’interazione, non un neutrino che diventa una piccola lampadina. Borexino usava uno scintillatore liquido e un controllo accurato della radioattività per studiare segnali rari. Fondi e contaminazioni possono produrre eventi che vanno separati da quelli cercati attraverso criteri sperimentali e analisi statistiche."
+        ]
+      },
+      {
+        "title": "Due fenomeni da non confondere",
+        "paragraphs": [
+          "La scintillazione astronomica è il tremolio apparente delle stelle dovuto alla propagazione della luce nell’atmosfera: è un fenomeno differente. Anche l’effetto Cherenkov, usato da altri rivelatori, ha una causa fisica distinta e può richiedere condizioni diverse. Il nome scintillatore descrive un materiale e il suo impiego, non una particolare stella. Nel confronto fra esperimenti è utile seguire la catena completa: interazione iniziale, particelle secondarie, emissione di fotoni, sensori e ricostruzione. Questa sequenza aiuta a capire perché due apparati sensibili ai neutrini possano avere immagini e modalità di misura molto diverse.",
+          "La pulizia ottica del liquido e la sua radiopurezza sono requisiti distinti: un materiale trasparente può comunque contenere contaminanti che producono fondo."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Borexino · scintillatore e radiopurezza",
+        "url": "https://borex.lngs.infn.it/about-borexino/"
+      },
+      {
+        "title": "Borexino · prototipo CTF e raccolta dei fotoni",
+        "url": "https://borex.lngs.infn.it/about-borexino/ctf/"
+      },
+      {
+        "title": "Borexino · descrizione scientifica del rivelatore",
+        "url": "https://arxiv.org/abs/2006.15115"
+      }
+    ],
+    "source": "https://borex.lngs.infn.it/about-borexino/",
+    "facts": [
+      "Scintillazione del materiale e scintillazione atmosferica delle stelle sono fenomeni diversi."
+    ],
+    "example": "Scintillazione del materiale e scintillazione atmosferica delle stelle sono fenomeni diversi."
+  },
+  {
     "id": "scintillazione",
     "name": "Scintillazione",
     "definition": "La scintillazione astronomica è la rapida variazione apparente della luce di una sorgente, prodotta dalla propagazione attraverso un mezzo irregolare. Nelle stelle osservate da terra dipende soprattutto dall’atmosfera.",
@@ -47136,7 +47429,8 @@ window.AdAstraGlossary = [
     "related": [
       "seeing",
       "stella",
-      "pianeta"
+      "pianeta",
+      "scintillatore"
     ],
     "checked": "2026-11-05",
     "editorialStatus": "scheda-estesa",

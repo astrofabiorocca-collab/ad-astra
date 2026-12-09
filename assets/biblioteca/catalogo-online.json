@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "18 ottobre 2026",
+  "updated": "9 dicembre 2026",
   "areas": [
     {
       "id": "01",
@@ -22073,6 +22073,116 @@
       "acquired": "2026-11-19",
       "linkState": "ok",
       "linkLabel": "Fonte consultata il 19 novembre 2026"
+    },
+    {
+      "id": "neutrini-infn",
+      "title": "Neutrini: proprietà, oscillazioni e ricerca",
+      "url": "https://www.infn.it/fisica/fisica-delle-particelle/neutrini/",
+      "type": "Approfondimenti",
+      "source": "INFN",
+      "language": "Italiano",
+      "areas": [
+        "04",
+        "10"
+      ],
+      "level": "Facile",
+      "year": "",
+      "description": "Introduzione istituzionale ai neutrini e ai principali filoni sperimentali. Distingue sorgenti solari, astrofisiche e di laboratorio.",
+      "note": "",
+      "sourcePage": "https://www.infn.it/fisica/fisica-delle-particelle/neutrini/",
+      "scope": "Pagina divulgativa istituzionale",
+      "review": "Sintesi originale e collegamento alla fonte; non importazione integrale",
+      "acquired": "2026-12-09",
+      "linkState": "ok",
+      "linkLabel": "Consultato il 9 dicembre 2026"
+    },
+    {
+      "id": "borexino-apparato",
+      "title": "Borexino: apparato, neutrini solari e radiopurezza",
+      "url": "https://borex.lngs.infn.it/about-borexino/",
+      "type": "Approfondimenti",
+      "source": "Collaborazione Borexino · LNGS",
+      "language": "Inglese",
+      "areas": [
+        "02",
+        "04",
+        "10"
+      ],
+      "level": "Medio",
+      "year": "",
+      "description": "Presentazione del rivelatore a scintillatore liquido e del controllo dei fondi. Pagina in inglese, utile per collegare il principio di misura ai risultati.",
+      "note": "",
+      "sourcePage": "https://borex.lngs.infn.it/about-borexino/",
+      "scope": "Pagina divulgativa istituzionale",
+      "review": "Sintesi originale e collegamento alla fonte; non importazione integrale",
+      "acquired": "2026-12-09",
+      "linkState": "ok",
+      "linkLabel": "Consultato il 9 dicembre 2026"
+    },
+    {
+      "id": "oscillazioni-infn",
+      "title": "Le oscillazioni di neutrino",
+      "url": "https://scienzapertutti.infn.it/17-le-oscillazioni-di-neutrino",
+      "type": "Approfondimenti",
+      "source": "INFN · ScienzaPerTutti",
+      "language": "Italiano",
+      "areas": [
+        "04",
+        "10"
+      ],
+      "level": "Medio",
+      "year": "",
+      "description": "Introduzione al fenomeno quantistico delle oscillazioni. La spiegazione semplificata a due sapori va distinta dal quadro fisico a tre sapori.",
+      "note": "",
+      "sourcePage": "https://scienzapertutti.infn.it/17-le-oscillazioni-di-neutrino",
+      "scope": "Pagina divulgativa istituzionale",
+      "review": "Sintesi originale e collegamento alla fonte; non importazione integrale",
+      "acquired": "2026-12-09",
+      "linkState": "ok",
+      "linkLabel": "Consultato il 9 dicembre 2026"
+    },
+    {
+      "id": "geoneutrini-borexino",
+      "title": "Geoneutrini: analisi Borexino e calore terrestre",
+      "url": "https://arxiv.org/abs/1909.02257",
+      "type": "Approfondimenti",
+      "source": "Collaborazione Borexino · arXiv",
+      "language": "Inglese",
+      "areas": [
+        "03",
+        "10"
+      ],
+      "level": "Avanzato",
+      "year": "2020",
+      "description": "Articolo scientifico sui geoneutrini da uranio e torio e sul ruolo dei modelli della crosta. Scheda e abstract consultati; articolo integrale non revisionato in questa integrazione.",
+      "note": "",
+      "sourcePage": "https://arxiv.org/abs/1909.02257",
+      "scope": "Scheda e abstract",
+      "review": "Sintesi originale e collegamento alla fonte; non importazione integrale",
+      "acquired": "2026-12-09",
+      "linkState": "ok",
+      "linkLabel": "Consultato il 9 dicembre 2026"
+    },
+    {
+      "id": "quplas-infn",
+      "title": "QUPLAS: interferenza di singole antiparticelle",
+      "url": "https://www.mi.infn.it/it/news-eventi/news/1518-l-interferometria-di-antimateria-nella-top-10-delle-scoperte-di-fisica-del-2019.html",
+      "type": "Approfondimenti",
+      "source": "INFN Milano",
+      "language": "Italiano",
+      "areas": [
+        "10"
+      ],
+      "level": "Medio",
+      "year": "2019",
+      "description": "Presentazione del risultato del 2019 sull’interferenza di positroni. Non riguarda una rivelazione di neutrini né una misura definitiva della gravità sull’antimateria.",
+      "note": "",
+      "sourcePage": "https://www.mi.infn.it/it/news-eventi/news/1518-l-interferometria-di-antimateria-nella-top-10-delle-scoperte-di-fisica-del-2019.html",
+      "scope": "Pagina divulgativa istituzionale",
+      "review": "Sintesi originale e collegamento alla fonte; non importazione integrale",
+      "acquired": "2026-12-09",
+      "linkState": "ok",
+      "linkLabel": "Consultato il 9 dicembre 2026"
     }
   ]
 }

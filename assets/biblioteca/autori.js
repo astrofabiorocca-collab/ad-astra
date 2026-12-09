@@ -10,11 +10,12 @@ window.AdAstraImageUrl=window.AdAstraImageUrl||function(value){return value;};
  const books = dialog.querySelector('ul');
  let opener;
  for (const byline of document.querySelectorAll('.book-author')) {
-  const names = byline.textContent.trim().split(' e ');
-  if (!names.every(name => Object.hasOwn(profiles, name))) continue;
+  const names = byline.dataset.authors ? JSON.parse(byline.dataset.authors) : byline.textContent.trim().split(' e ');
+  if (!names.some(name => Object.hasOwn(profiles, name))) continue;
   byline.replaceChildren();
   names.forEach((name, index) => {
-   if (index) byline.append(' e ');
+   if (index) byline.append(index === names.length - 1 ? ' e ' : ', ');
+   if (!Object.hasOwn(profiles, name)) { byline.append(name); return; }
    const button = document.createElement('button');
    button.type = 'button';
    button.className = 'author-profile-trigger';

@@ -299,5 +299,150 @@
     ],
     "preview_link": null,
     "cover_source": "https://i.harperapps.com/hcity/covers/9791259855152/x648.jpg"
+  },
+  "giammarchi1": {
+    "key": "giammarchi1",
+    "title": "Dalle stelle all’universo. Nascita della cosmologia moderna",
+    "author": "Luciano Mandelli; Marco Giammarchi; Lino Miramonti",
+    "publisher": "Milano University Press",
+    "year": 2023,
+    "isbn": "9791280325815",
+    "level": "Divulgazione / cosmologia",
+    "cover": "assets/biblioteca/giammarchi/stelle-universo.jpg",
+    "official": "https://libri.unimi.it/index.php/milanoup/it/catalog/book/65",
+    "short": "Dallo spettacolo del cielo alle domande sull’origine e sull’evoluzione dell’Universo: un percorso nella nascita della cosmologia moderna.",
+    "lesson": "lezioni.html#area-06",
+    "description": "Dallo spettacolo del cielo alle domande sull’origine e sull’evoluzione dell’Universo: un percorso nella nascita della cosmologia moderna.",
+    "function": "Una lettura da affiancare alle lezioni di AD ASTRA, con rimandi a Glossario, Biblioteca Federata e approfondimenti del Magazine.",
+    "limit": "Presentazione sintetica basata sulle fonti bibliografiche, non su una lettura integrale del volume. Dati riferiti all’edizione cartacea indicata.",
+    "language": "Italiano",
+    "bio": null,
+    "cover_source": "https://libri.unimi.it/index.php/milanoup/it/catalog/book/65",
+    "coverMarkup": "<img class=\"book-cover\" src=\"assets/biblioteca/giammarchi/stelle-universo.jpg\" alt=\"Copertina: Dalle stelle all’universo. Nascita della cosmologia moderna\">",
+    "section": "ASTROFISICA E COSMOLOGIA",
+    "preview_link": null,
+    "relatedLinks": [
+      {
+        "title": "Ciclo CNO",
+        "url": "glossario.html#ciclo-cno"
+      },
+      {
+        "title": "Neutrino solare",
+        "url": "glossario.html#neutrino-solare"
+      },
+      {
+        "title": "Borexino",
+        "url": "glossario.html#borexino"
+      }
+    ]
+  },
+  "giammarchi2": {
+    "key": "giammarchi2",
+    "title": "Spiegami la fisica. Dialoghi in pausa pranzo",
+    "author": "Marco Giammarchi; Alberto Osella",
+    "publisher": "Editoriale Delfino · L’Onda",
+    "year": 2023,
+    "isbn": "9791280185525",
+    "level": "Introduzione divulgativa",
+    "cover": "assets/biblioteca/giammarchi/spiegami-fisica-originale.jpg",
+    "official": "https://opac.braidense.it/bid/MIL1089334",
+    "short": "La forma del dialogo invita ad avvicinarsi alla fisica attraverso domande e spiegazioni, costruendo un ponte fra curiosità quotidiana e ricerca.",
+    "lesson": "lezioni.html#area-01",
+    "crop": "fisica",
+    "description": "La forma del dialogo invita ad avvicinarsi alla fisica attraverso domande e spiegazioni, costruendo un ponte fra curiosità quotidiana e ricerca.",
+    "function": "Una lettura da affiancare alle lezioni di AD ASTRA, con rimandi a Glossario, Biblioteca Federata e approfondimenti del Magazine.",
+    "limit": "Presentazione sintetica basata sulle fonti bibliografiche, non su una lettura integrale del volume. Dati riferiti all’edizione cartacea indicata.",
+    "language": "Italiano",
+    "bio": null,
+    "cover_source": "https://opac.braidense.it/bid/MIL1089334",
+    "coverMarkup": "<span class=\"cover-crop fisica\"><img class=\"book-cover\" src=\"assets/biblioteca/giammarchi/spiegami-fisica-originale.jpg\" alt=\"Copertina: Spiegami la fisica. Dialoghi in pausa pranzo\"></span>",
+    "section": "DIVULGAZIONE SCIENTIFICA",
+    "preview_link": null,
+    "relatedLinks": [
+      {
+        "title": "Interazione debole",
+        "url": "glossario.html#interazione-debole"
+      },
+      {
+        "title": "Scintillatore",
+        "url": "glossario.html#scintillatore"
+      },
+      {
+        "title": "QUPLAS",
+        "url": "glossario.html#quplas"
+      }
+    ]
+  },
+  "giammarchi3": {
+    "key": "giammarchi3",
+    "title": "L’insostenibile leggerezza del neutrino. Viaggio insolito tra letteratura e scienza",
+    "author": "Marco Giammarchi; Lino Miramonti",
+    "publisher": "Editoriale Delfino · L’Onda",
+    "year": 2025,
+    "isbn": "9791280185846",
+    "level": "Divulgazione / fisica delle particelle",
+    "cover": "assets/biblioteca/giammarchi/neutrino-originale.jpg",
+    "official": "https://opac.braidense.it/bid/MIL1152289",
+    "short": "Una lettura sul neutrino che accosta scienza e letteratura, per esplorare una particella elusiva e le domande che suscita.",
+    "lesson": "lezioni.html#area-10",
+    "crop": "neutrino",
+    "description": "Una lettura sul neutrino che accosta scienza e letteratura, per esplorare una particella elusiva e le domande che suscita.",
+    "function": "Una lettura da affiancare alle lezioni di AD ASTRA, con rimandi a Glossario, Biblioteca Federata e approfondimenti del Magazine.",
+    "limit": "Presentazione sintetica basata sulle fonti bibliografiche, non su una lettura integrale del volume. Dati riferiti all’edizione cartacea indicata.",
+    "language": "Italiano",
+    "bio": null,
+    "cover_source": "https://opac.braidense.it/bid/MIL1152289",
+    "coverMarkup": "<span class=\"cover-crop neutrino\"><img class=\"book-cover\" src=\"assets/biblioteca/giammarchi/neutrino-originale.jpg\" alt=\"Copertina: L’insostenibile leggerezza del neutrino. Viaggio insolito tra letteratura e scienza\"></span>",
+    "section": "DIVULGAZIONE SCIENTIFICA",
+    "preview_link": null,
+    "relatedLinks": [
+      {
+        "title": "Neutrino",
+        "url": "glossario.html#neutrino"
+      },
+      {
+        "title": "Oscillazioni dei neutrini",
+        "url": "glossario.html#oscillazioni-neutrini"
+      },
+      {
+        "title": "Geoneutrini",
+        "url": "glossario.html#geoneutrino"
+      },
+      {
+        "title": "Borexino",
+        "url": "glossario.html#borexino"
+      }
+    ]
+  },
+  "giammarchi4": {
+    "key": "giammarchi4",
+    "title": "Cacciatori del sole nero. Il fascino senza tempo delle eclissi solari",
+    "author": "Marco Giammarchi; Fabio Peri",
+    "publisher": "Editoriale Delfino · L’Onda",
+    "year": 2024,
+    "isbn": "9791280185938",
+    "language": "Italiano",
+    "level": "Divulgazione / eclissi solari",
+    "cover": "assets/biblioteca/giammarchi/cacciatori-sole-nero.jpg",
+    "official": "https://www.ibs.it/cacciatori-del-sole-nero-fascino-libro-marco-giammarchi-fabio-peri/e/9791280185938",
+    "cover_source": "https://www.ibs.it/images/9791280185938_0_0_536_0_75.jpg",
+    "description": "Un percorso nella storia e nel fascino delle eclissi solari, fra interpretazioni antiche, osservazione astronomica e ricerca scientifica. Il volume collega cultura, conoscenza del Sole ed esperienza degli osservatori.",
+    "short": "Storia, scienza e passione osservativa delle eclissi: il Sole che scompare e la corona che si rivela.",
+    "function": "Da affiancare alle lezioni sulle eclissi e alle carte del cielo, distinguendo il racconto storico dalla preparazione pratica di un’osservazione.",
+    "limit": "Presentazione basata sulla scheda bibliografica e sulla descrizione editoriale, non sulla lettura integrale. L’edizione indicata da IBS è del 2024. Per l’osservazione del Sole occorrono filtri solari certificati e procedure appropriate.",
+    "lesson": "lezioni.html#area-08",
+    "bio": null,
+    "preview_link": null,
+    "section": "OSSERVAZIONE DEL CIELO",
+    "relatedLinks": [
+      {
+        "title": "Sole",
+        "url": "glossario.html#sole"
+      },
+      {
+        "title": "Eclissi solare",
+        "url": "glossario.html#eclissi"
+      }
+    ]
   }
 }

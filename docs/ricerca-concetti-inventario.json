@@ -1,20 +1,25 @@
 {
   "date": "2026-11-21",
-  "entries": 1021,
+  "entries": 1026,
   "indexedLessons": 58,
-  "aliases": 990,
-  "relations": 5782,
+  "aliases": 1000,
+  "relations": 5818,
   "newDefinitions": [
     "bolometria",
+    "borexino",
     "cosmologia",
     "effetto-cherenkov",
     "fotometro",
+    "geoneutrino",
     "interferometro",
     "invarianza-di-lorentz",
+    "oscillazioni-neutrini",
     "polarimetria",
+    "quplas",
+    "scintillatore",
     "spettrometria",
     "spettrometro",
     "spettroscopio"
   ],
-  "bytes": 2269333
+  "bytes": 2280942
 }
