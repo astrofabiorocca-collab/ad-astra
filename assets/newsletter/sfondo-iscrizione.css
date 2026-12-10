@@ -1,0 +1,9 @@
+.signup-scene{position:relative;isolation:isolate;padding:36px;border:1px solid #d5dee6;border-radius:20px;overflow:hidden;margin-top:24px;background:#f5f6f8}.signup-scene::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(245,246,248,.94) 0%,rgba(245,246,248,.80) 42%,rgba(245,246,248,.38) 100%),url("newsletter-scrivania.webp") center right/cover no-repeat;opacity:.82;pointer-events:none}.signup-scene .intro{margin-top:0}.signup-scene .panel{background:rgba(255,255,255,.94)}.signup-scene .grid{margin-bottom:20px}.signup-scene .grid>section:last-child{padding:24px;border-radius:10px;background:rgba(245,246,248,.82)}.background-credit{font-size:11px;color:#50697c;margin:8px 0 0;text-align:right}@media(max-width:700px){.signup-scene{padding:24px 18px}.signup-scene::before{background-position:center;opacity:.52}.signup-scene .grid>section:last-child{padding:20px}.background-credit{text-align:left}}
+/* Larghezza del riquadro allineata ai margini ampi del sito, senza tetto fisso desktop. */
+body>header>div,body>main,body>footer>div{width:84%;max-width:none;padding-left:0;padding-right:0}
+.signup-scene{padding:clamp(28px,3vw,64px)}
+.signup-scene .grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,80px);align-items:start}
+.signup-scene #newsletter-form{max-width:640px}
+.signup-scene .grid>section:last-child h3{margin:24px 0 10px;font-size:19px;line-height:1.35}
+@media(max-width:1000px){body>header>div,body>main,body>footer>div{width:92%}}
+@media(max-width:700px){body>header>div,body>main,body>footer>div{width:calc(100% - 32px)}.signup-scene{padding:24px 18px}.signup-scene .grid{grid-template-columns:1fr;gap:20px}}

@@ -59,3 +59,17 @@
   else window.addEventListener('resize', measure);
   if (document.fonts) document.fonts.ready.then(measure);
 })();
+
+// Collegamento comune alla newsletter nel banner inferiore.
+(() => {
+  const footer = document.querySelector('#footer-ad-astra');
+  const list = footer?.querySelector('.footer-connections > ul');
+  if (!list || list.querySelector('[data-newsletter-link]')) return;
+  const item = document.createElement('li');
+  const link = document.createElement('a');
+  const script = Array.from(document.scripts).find(s => /assets\/menu-persistente\.js/.test(s.src));
+  link.href = script ? new URL('../newsletter.html', script.src).href : 'newsletter.html';
+  link.textContent = 'Newsletter';
+  link.dataset.newsletterLink = '';
+  item.append(link); list.append(item);
+})();
