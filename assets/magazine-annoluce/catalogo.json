@@ -1,5 +1,26 @@
 [
   {
+    "id": "annoluce-07",
+    "number": 7,
+    "title": "Roman — La nuova frontiera dell’astronomia spaziale",
+    "subtitle": "L’eredità di Hubble e una nuova prospettiva sull’Universo.",
+    "cover": "assets/magazine-annoluce/07/pagina-01.webp",
+    "pages": [
+      "assets/magazine-annoluce/07/pagina-01.webp",
+      "assets/magazine-annoluce/07/pagina-02.webp",
+      "assets/magazine-annoluce/07/pagina-03.webp",
+      "assets/magazine-annoluce/07/pagina-04.webp",
+      "assets/magazine-annoluce/07/pagina-05.webp",
+      "assets/magazine-annoluce/07/pagina-06.webp"
+    ],
+    "pdf": "assets/magazine-annoluce/07/articolo.pdf",
+    "text": "annoluce-07.html",
+    "coverFirst": true,
+    "status": "pubblicato",
+    "demo": false,
+    "version": "roman-20261211"
+  },
+  {
     "id": "annoluce-01",
     "title": "Il problema dei tre corpi",
     "subtitle": "Quando la gravità incontra il caos",
