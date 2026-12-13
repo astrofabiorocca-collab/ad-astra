@@ -80,4 +80,7 @@ dialog.addEventListener('keydown',e=>{if(e.target.matches('input'))return;if(e.k
 let touch;stage.addEventListener('touchstart',e=>touch=e.changedTouches[0].clientX,{passive:true});stage.addEventListener('touchend',e=>{if(touch!=null&&Math.abs(e.changedTouches[0].clientX-touch)>60)move(e.changedTouches[0].clientX<touch?1:-1);touch=null},{passive:true});
 addEventListener('resize',()=>{if(dialog.open)render()});
 const cover=document.getElementById('mag-cover'),button=document.createElement('button');button.className='mag-cover-open';button.type='button';button.setAttribute('aria-label','Apri il leggio della copertina in evidenza');cover.before(button);button.append(cover);button.onclick=()=>window.openMagazineReader();button.disabled=false;
+// Richiamo diretto da Notizie: usa esclusivamente articoli del catalogo esistente.
+const requestedArticle=new URLSearchParams(location.search).get('articolo');
+if(requestedArticle&&editions[requestedArticle])window.openMagazineReader(requestedArticle);
 })();

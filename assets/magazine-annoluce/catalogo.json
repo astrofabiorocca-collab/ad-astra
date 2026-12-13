@@ -1,5 +1,25 @@
 [
   {
+    "id": "annoluce-08",
+    "number": 8,
+    "title": "Prima che nascano i mondi",
+    "subtitle": "I meccanismi invisibili della formazione planetaria. V1094 Sco: anelli, solchi e nuove ipotesi.",
+    "cover": "assets/magazine-annoluce/08/pagina-01.webp",
+    "pages": [
+      "assets/magazine-annoluce/08/pagina-01.webp",
+      "assets/magazine-annoluce/08/pagina-02.webp",
+      "assets/magazine-annoluce/08/pagina-03.webp",
+      "assets/magazine-annoluce/08/pagina-04.webp",
+      "assets/magazine-annoluce/08/pagina-05.webp"
+    ],
+    "pdf": "assets/magazine-annoluce/08/articolo.pdf",
+    "text": "annoluce-08.html",
+    "coverFirst": true,
+    "status": "pubblicato",
+    "demo": false,
+    "version": "v1094-20261213"
+  },
+  {
     "id": "annoluce-07",
     "number": 7,
     "title": "Roman — La nuova frontiera dell’astronomia spaziale",
