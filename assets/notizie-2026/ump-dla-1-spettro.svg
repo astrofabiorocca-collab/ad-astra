@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" role="img" aria-labelledby="titolo desc">
+  <title id="titolo">Come il gas imprime righe nello spettro di un quasar</title>
+  <desc id="desc">La luce va dal quasar alla nube e raggiunge Gemini South. Nello spettro schematico appaiono tre diminuzioni di intensità.</desc>
+  <rect width="760" height="420" rx="18" fill="#061525"/>
+  <g fill="#f5f6f8" font-family="Arial,sans-serif" text-anchor="middle">
+    <text x="380" y="52" font-size="29" font-weight="bold">Come si legge l’ombra di una nube</text>
+    <circle cx="128" cy="128" r="16" fill="#ffcb05"/>
+    <ellipse cx="380" cy="128" rx="40" ry="25" fill="#47718d"/>
+    <path d="M624 142v-24l20-13v37z" fill="#d9e8f0"/>
+    <path d="M159 128h167m-12-8 12 8-12 8m116-8h164m-12-8 12 8-12 8" stroke="#ffcb05" stroke-width="3" fill="none"/>
+    <text x="128" y="190" font-size="22">Quasar</text>
+    <text x="380" y="190" font-size="22">Nube di gas</text>
+    <text x="634" y="190" font-size="22">Gemini South</text>
+    <text x="380" y="246" font-size="22">Righe di assorbimento nello spettro</text>
+    <path d="M95 335V270m0 65h575" stroke="#7ea0b8" stroke-width="2" fill="none"/>
+    <path d="M100 285h108l14 39 15-39h106l13 24 13-24h111l18 42 17-42h151" stroke="#ffcb05" stroke-width="4" fill="none"/>
+    <text x="380" y="368" font-size="18">Lunghezza d’onda →</text>
+    <text x="380" y="401" font-size="16" fill="#b9cfde">Schema originale AD ASTRA · dati e distanze non in scala</text>
+  </g>
+</svg>

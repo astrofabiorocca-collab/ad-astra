@@ -1,0 +1,1037 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>Il gas quasi primordiale che un quasar ha illuminato | AD ASTRA</title>
+
+  
+
+
+  <style>
+
+    /* =========================================================
+       RESET E BASE
+    ========================================================= */
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f7f9fc;
+      color: #102342;
+      line-height: 1.65;
+    }
+
+    body.modal-open {
+      overflow: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font: inherit;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    .container {
+      width: min(1180px, 92%);
+      margin: 0 auto;
+    }
+
+
+    /* =========================================================
+       BANNER SUPERIORE
+    ========================================================= */
+
+    .top-banner {
+      position: relative;
+      width: 100%;
+      height: clamp(270px, 16.6vw, 340px);
+      overflow: hidden;
+      background: #07152a;
+    }
+
+    .top-banner-image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      display: block;
+    }
+
+    .banner-section-title {
+      position: absolute;
+      left: 55%;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 2;
+      max-width: 42%;
+      color: #ffffff;
+    }
+
+    .banner-section-title h1 {
+      margin-bottom: 5px;
+      color: #f4c84e;
+      font-size: clamp(1.45rem, 2.6vw, 2.55rem);
+      line-height: 1.15;
+      font-weight: 700;
+      text-shadow: 0 2px 8px rgba(0,0,0,.55);
+    }
+
+    .banner-section-title p {
+      color:#fff;
+      font-size:clamp(.78rem,1.35vw,1.08rem);
+      text-shadow:0 2px 6px rgba(0,0,0,.65);
+    }
+
+
+    /* =========================================================
+       MENU PRINCIPALE
+    ========================================================= */
+
+    .main-navigation {
+      width:100%;
+      background:linear-gradient(180deg,#07182d 0%,#041326 100%);
+      border-top:1px solid rgba(255,255,255,.08);
+      border-bottom:1px solid rgba(255,255,255,.12);
+    }
+
+    .main-navigation ul {
+      min-height:54px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      flex-wrap:nowrap;
+      gap:0;
+      list-style:none;
+    }
+
+    .main-navigation li {
+      position:relative;
+      flex-shrink:0;
+    }
+
+    .main-navigation li + li::before {
+      content:"";
+      position:absolute;
+      left:0;
+      top:50%;
+      width:1px;
+      height:22px;
+      transform:translateY(-50%);
+      background:rgba(255,255,255,.28);
+    }
+
+    .main-navigation a {
+      display:block;
+      padding:14px 9px 12px;
+      color:#e6edf5;
+      font-size:.64rem;
+      white-space:nowrap;
+      font-weight:600;
+      transition:color .2s ease,background .2s ease;
+    }
+
+    .main-navigation a:hover {
+      color:#5eb5ff;
+    }
+
+    .main-navigation a.active {
+      color:#fff;
+      box-shadow:inset 0 -3px 0 #4aa7ff;
+    }
+
+
+    /* =========================================================
+       INTRODUZIONE
+    ========================================================= */
+
+    .intro {
+      padding: 54px 0 50px;
+      background: #ffffff;
+      border-bottom: 1px solid #dde5ed;
+    }
+
+    .intro-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 360px;
+      gap: 46px;
+      align-items: stretch;
+    }
+
+    .intro-lead {
+      margin-bottom: 11px;
+      color: #174fb9;
+      font-size: 1.17rem;
+      font-weight: 700;
+    }
+
+    .intro-line {
+      width: 72px;
+      height: 3px;
+      margin-bottom: 22px;
+      background: #2864d7;
+    }
+
+    .intro-text {
+      color: #48596c;
+      font-size: .96rem;
+    }
+
+    .intro-text p {
+      margin-bottom: 15px;
+      text-align: justify;
+    }
+
+    .intro-text p:last-child {
+      margin-bottom: 0;
+    }
+
+    .intro-box {
+      padding: 30px;
+      border-radius: 9px;
+      background:
+        linear-gradient(
+          145deg,
+          #102b4d,
+          #07182d
+        );
+      color: #ffffff;
+      box-shadow:
+        0 10px 28px rgba(9,30,55,.16);
+    }
+
+    .intro-box-symbol {
+      margin-bottom: 14px;
+      color: #f4c84e;
+      font-size: 2.45rem;
+      line-height: 1;
+    }
+
+    .intro-box h2 {
+      margin-bottom: 11px;
+      font-size: 1.05rem;
+    }
+
+    .intro-box p {
+      color: #d8e2ed;
+      font-size: .86rem;
+    }
+
+
+    /* =========================================================
+       IN EVIDENZA
+    ========================================================= */
+
+    .featured-section {
+      padding: 62px 0 66px;
+      background: #f7f9fc;
+    }
+
+    .section-heading {
+      display: grid;
+      grid-template-columns: 62px minmax(0,1fr);
+      gap: 18px;
+      align-items: center;
+      margin-bottom: 12px;
+    }
+
+    .section-number {
+      width: 52px;
+      height: 52px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: #2864d7;
+      color: #ffffff;
+      font-size: .82rem;
+      font-weight: 700;
+    }
+
+    .section-heading h2 {
+      color: #102342;
+      font-size: clamp(1.45rem,2.4vw,1.95rem);
+      line-height: 1.2;
+    }
+
+    .section-description {
+      max-width: 850px;
+      margin: 0 0 30px 80px;
+      color: #58687a;
+      font-size: .92rem;
+    }
+
+    .featured-card {
+      display: grid;
+      grid-template-columns: 1.12fr .88fr;
+      min-height: 390px;
+      overflow: hidden;
+      background: #ffffff;
+      border: 1px solid #dce4ed;
+      border-radius: 9px;
+      box-shadow:
+        0 6px 20px rgba(18,39,67,.06);
+    }
+
+    .featured-image {
+      min-height: 390px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 30px;
+      background:
+        linear-gradient(
+          145deg,
+          #17365f,
+          #07182d
+        );
+      color: #dce8f5;
+      text-align: center;
+      font-weight: 700;
+      letter-spacing: .03em;
+    }
+
+    .featured-content {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 38px 40px;
+    }
+
+    .news-category {
+      margin-bottom: 7px;
+      color: #2864d7;
+      font-size: .72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .06em;
+    }
+
+    .news-date {
+      margin-bottom: 13px;
+      color: #8996a5;
+      font-size: .76rem;
+    }
+
+    .featured-content h3 {
+      margin-bottom: 15px;
+      color: #17365f;
+      font-size: clamp(1.45rem,2.4vw,2rem);
+      line-height: 1.25;
+    }
+
+    .featured-content p {
+      margin-bottom: 16px;
+      color: #5e6d7f;
+      font-size: .92rem;
+    }
+
+    .why-relevant {
+      margin-bottom: 20px;
+      padding-left: 15px;
+      border-left: 3px solid #d5a821;
+      color: #536477;
+      font-size: .84rem;
+    }
+
+    .news-open {
+      align-self: flex-start;
+      border: 0;
+      padding: 0;
+      background: transparent;
+      color: #2864d7;
+      font-size: .82rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+
+    /* =========================================================
+       NOTIZIE RECENTI
+    ========================================================= */
+
+    .recent-section {
+      padding: 62px 0 70px;
+      background: #ffffff;
+      border-top: 1px solid #e0e7ee;
+      border-bottom: 1px solid #e0e7ee;
+    }
+
+    .news-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .news-card {
+      overflow: hidden;
+      background: #ffffff;
+      border: 1px solid #dce4ed;
+      border-radius: 8px;
+      box-shadow:
+        0 5px 16px rgba(18,39,67,.05);
+    }
+
+    .news-image {
+      height: 185px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      background:
+        linear-gradient(
+          145deg,
+          #18395f,
+          #0a1d32
+        );
+      color: #dce8f5;
+      text-align: center;
+      font-size: .76rem;
+      font-weight: 700;
+    }
+
+    .news-card-content {
+      padding: 22px 22px 23px;
+    }
+
+    .news-card h3 {
+      margin-bottom: 9px;
+      color: #17365f;
+      font-size: 1.05rem;
+      line-height: 1.35;
+    }
+
+    .news-card p {
+      margin-bottom: 13px;
+      color: #657486;
+      font-size: .82rem;
+      line-height: 1.55;
+    }
+
+    .news-card .why-relevant {
+      margin-bottom: 15px;
+      font-size: .77rem;
+    }
+
+
+    /* =========================================================
+       ARCHIVIO
+    ========================================================= */
+
+    .archive-section {
+      padding: 58px 0 66px;
+      background: #f1f5f9;
+    }
+
+    .archive-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin-top: 28px;
+    }
+
+    .archive-item {
+      padding: 19px 21px;
+      background: #ffffff;
+      border: 1px solid #dbe4ec;
+      border-radius: 7px;
+    }
+
+    .archive-item strong {
+      display: block;
+      margin-bottom: 4px;
+      color: #17365f;
+      font-size: .9rem;
+    }
+
+    .archive-item span {
+      color: #6d7b8c;
+      font-size: .76rem;
+    }
+
+
+    /* =========================================================
+       MODALE NOTIZIE
+    ========================================================= */
+
+    .news-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 3000;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 26px;
+      background: rgba(3,12,24,.79);
+    }
+
+    .news-modal.is-open {
+      display: flex;
+    }
+
+    .news-modal-window {
+      position: relative;
+      width: min(760px, 96%);
+      max-height: 90vh;
+      overflow-y: auto;
+      padding: 37px 40px 40px;
+      border-radius: 10px;
+      background: #ffffff;
+      color: #102342;
+      box-shadow:
+        0 24px 70px rgba(0,0,0,.38);
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 13px;
+      right: 17px;
+      width: 38px;
+      height: 38px;
+      display: grid;
+      place-items: center;
+      border: 0;
+      background: transparent;
+      color: #526174;
+      font-size: 1.8rem;
+      line-height: 1;
+      cursor: pointer;
+    }
+
+    .modal-close:hover {
+      color: #102342;
+    }
+
+    .modal-category {
+      margin-bottom: 5px;
+      color: #2864d7;
+      font-size: .7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .06em;
+    }
+
+    .modal-date {
+      margin-bottom: 12px;
+      color: #8793a2;
+      font-size: .76rem;
+    }
+
+    .modal-title {
+      margin-bottom: 17px;
+      padding-right: 32px;
+      color: #17365f;
+      font-size: 1.55rem;
+      line-height: 1.25;
+    }
+
+    .modal-content {
+      color: #516173;
+      font-size: .91rem;
+      line-height: 1.72;
+    }
+
+    .modal-content p {
+      margin-bottom: 15px;
+    }
+
+    .modal-content h3 {
+      margin: 22px 0 8px;
+      color: #17365f;
+      font-size: .98rem;
+    }
+
+    .source-list {
+      margin-top: 10px;
+      list-style: none;
+    }
+
+    .source-list li {
+      margin-bottom: 8px;
+    }
+
+    .source-list a {
+      color: #2864d7;
+      font-size: .82rem;
+      font-weight: 700;
+    }
+
+
+    /* =========================================================
+       FOOTER
+    ========================================================= */
+
+    .site-footer {
+      position:relative;
+      width:100%;
+      height:clamp(300px,19.8vw,405px);
+      overflow:hidden;
+      background:#041529;
+    }
+
+    .bottom-banner-image {
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      object-position:top center;
+      display:block;
+    }
+
+    .footer-navigation {
+      position:absolute;
+      top:47%;
+      right:3%;
+      transform:translateY(-50%);
+      width:53%;
+      display:grid;
+      grid-template-columns:repeat(4,1fr);
+      gap:18px;
+      color:#fff;
+    }
+
+    .footer-column h3 {
+      margin-bottom:10px;
+      color:#fff;
+      font-size:.82rem;
+    }
+
+    .footer-column ul {
+      list-style:none;
+    }
+
+    .footer-column li {
+      margin-bottom:6px;
+    }
+
+    .footer-column a {
+      color:#bcc8d5;
+      font-size:.72rem;
+      transition:color .2s ease;
+    }
+
+    .footer-column a:hover {
+      color:#5eb5ff;
+    }
+
+    .footer-facebook {
+      width:38px;
+      height:38px;
+      display:grid;
+      place-items:center;
+      border-radius:50%;
+      background:#1877f2;
+      color:#fff;
+      font-size:1.25rem;
+      font-weight:700;
+      font-family:Arial,sans-serif;
+    }
+
+
+    /* =========================================================
+       RESPONSIVE
+    ========================================================= */
+
+    @media (max-width: 1100px) {
+
+      .main-navigation ul {
+        justify-content:flex-start;
+        overflow-x:auto;
+      }
+
+      .news-grid {
+        grid-template-columns: repeat(2,1fr);
+      }
+
+      .archive-grid {
+        grid-template-columns: repeat(2,1fr);
+      }
+
+      .footer-navigation {
+        width:55%;
+        right:2%;
+        gap:12px;
+      }
+
+    }
+
+
+    @media (max-width: 850px) {
+
+      .top-banner {
+        height:clamp(210px,29vw,250px);
+      }
+
+      .banner-section-title {
+        left:54%;
+        max-width:43%;
+      }
+
+      .intro-grid {
+        grid-template-columns:1fr;
+        gap:28px;
+      }
+
+      .featured-card {
+        grid-template-columns:1fr;
+      }
+
+      .featured-image {
+        min-height:250px;
+      }
+
+      .site-footer {
+        height:auto;
+      }
+
+      .bottom-banner-image {
+        width:100%;
+        height:auto;
+        object-fit:initial;
+      }
+
+      .footer-navigation {
+        position:static;
+        width:100%;
+        transform:none;
+        grid-template-columns:repeat(2,1fr);
+        padding:30px 5%;
+        background:#041529;
+      }
+
+    }
+
+
+    @media (max-width: 650px) {
+
+      .top-banner {
+        height:auto;
+      }
+
+      .top-banner-image {
+        width:100%;
+        height:auto;
+        object-fit:initial;
+      }
+
+      .banner-section-title {
+        position:static;
+        transform:none;
+        max-width:none;
+        padding:18px 5%;
+        background:#07182d;
+      }
+
+      .banner-section-title h1 {
+        font-size:1.35rem;
+      }
+
+      .main-navigation ul {
+        justify-content:flex-start;
+        flex-wrap:nowrap;
+        overflow-x:auto;
+        padding:0 4%;
+      }
+
+      .section-heading {
+        grid-template-columns:48px 1fr;
+        gap:13px;
+      }
+
+      .section-number {
+        width:44px;
+        height:44px;
+      }
+
+      .section-description {
+        margin-left:61px;
+      }
+
+      .news-grid {
+        grid-template-columns:1fr;
+      }
+
+      .archive-grid {
+        grid-template-columns:1fr;
+      }
+
+      .featured-content {
+        padding:28px 24px;
+      }
+
+      .news-modal {
+        padding:14px;
+      }
+
+      .news-modal-window {
+        padding:32px 23px 30px;
+      }
+
+      .modal-title {
+        font-size:1.32rem;
+      }
+
+      .footer-navigation {
+        grid-template-columns:1fr;
+      }
+
+    }
+
+
+    /* Fotografia e contenuti nel riquadro introduttivo. */
+    .intro-box {
+      position: relative;
+      isolation: isolate;
+      background: url("assets/performance-20261202/notizie-selezione-scientifica.webp") center / cover no-repeat;
+    }
+    .intro-box::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      background: linear-gradient(rgba(6, 16, 28, 0.76), rgba(6, 16, 28, 0.86));
+      opacity: 1;
+      pointer-events: none;
+      z-index: -1;
+      transition: opacity 0.25s ease;
+    }
+    .intro-box > * {
+      transition: opacity 0.25s ease;
+    }
+    @media (hover: hover) and (pointer: fine) {
+      .intro-box::before,
+      .intro-box > * { opacity: 0; }
+      .intro-box:hover::before,
+      .intro-box:hover > *,
+      .intro-box:focus-within::before,
+      .intro-box:focus-within > * { opacity: 1; }
+    }
+
+
+    /* Banner inferiore comune: titoli leggibili, con margine superiore regolare. */
+    .site-footer{position:relative;width:100%;height:clamp(350px,22vw,510px);min-height:350px;overflow:hidden;background:#041529}
+    .site-footer .bottom-banner-image{display:block;width:100%;height:100%;object-fit:contain;object-position:left center}
+    .site-footer .footer-navigation{position:absolute;top:36px;right:3%;transform:none;width:53%;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;padding:0;background:transparent;color:#fff;align-items:start}
+    .site-footer .footer-column{min-width:0}
+    .site-footer .footer-column h3{margin:0 0 14px;color:#fff;font-size:.82rem;font-weight:700;line-height:1.4}
+    .site-footer .footer-column ul{list-style:none;margin:0;padding:0}
+    .site-footer .footer-column li{margin:0 0 7px;font-size:.76rem;line-height:1.5}
+    .site-footer .footer-column a{color:#bcc8d5;font-size:.76rem;line-height:1.5;text-decoration:none;transition:color .2s ease}
+    .site-footer .footer-column a:hover{color:#5eb5ff}
+    .site-footer .footer-column .footer-facebook{position:static;transform:none;margin:0;width:38px;height:38px;display:grid;place-items:center;border-radius:50%;background:#1877f2;color:#fff;font-size:1.25rem;font-weight:700;font-family:Arial,sans-serif}
+    @media(max-width:1100px) and (min-width:901px){.site-footer .footer-navigation{top:32px;right:2%;width:55%;gap:12px}.site-footer .footer-column h3{font-size:.75rem}.site-footer .footer-column a{font-size:.69rem}}
+    @media(max-width:900px){.site-footer{height:auto;min-height:0;overflow:visible}.site-footer .bottom-banner-image{width:100%;height:auto;object-fit:initial}.site-footer .footer-navigation{position:static;top:auto;right:auto;transform:none;width:100%;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 22px;padding:32px 5%;background:#041529}.site-footer .footer-column h3{font-size:.85rem}.site-footer .footer-column a{font-size:.8rem}}
+    @media(max-width:520px){.site-footer .footer-navigation{grid-template-columns:1fr;gap:26px;padding:30px 7%}}
+
+  </style>
+
+<link rel="stylesheet" href="assets/menu-persistente.css?v=20261124">
+  <link rel="stylesheet" href="assets/banner-comuni.css">
+<link rel="stylesheet" href="assets/rimandi-editoriali.css">
+<link rel="stylesheet" href="assets/footer-comune.css?v=20261119">
+<link rel="stylesheet" href="assets/galatea/galatea.css?v=20261124">
+<link rel="stylesheet" href="assets/provino-notizia-20261124-v3.css"><link rel="stylesheet" href="assets/notizie-2026/bozze.css"><link rel="stylesheet" href="assets/notizie-2026/gallerie.css"><script defer src="assets/immagini-ottimizzate.js"></script>
+<script defer src="assets/notizie-2026/gallerie.js"></script><link rel="stylesheet" href="assets/notizie-2026/pagina-notizie.css"><link rel="stylesheet" href="assets/notizie-2026/presentazione-editoriale.css"><meta name="author" content="Redazione AD ASTRA"><meta name="ad-astra-content-type" content="notizia"><meta name="ad-astra-editorial-status" content="approved">
+<meta name="description" content="Lo spettro di un quasar ha rivelato gas eccezionalmente povero di carbonio e ossigeno in UMP-DLA-1, nell’Universo giovane.">
+
+<!-- Identità editoriale e URL preferito -->
+<link rel="canonical" href="https://adastraraccontaremondi.com/notizia-2026-45">
+<meta property="og:site_name" content="AD ASTRA – Raccontare mondi">
+<meta property="og:title" content="Il gas quasi primordiale che un quasar ha illuminato | AD ASTRA">
+<meta property="og:description" content="Lo spettro di un quasar ha rivelato gas eccezionalmente povero di carbonio e ossigeno in UMP-DLA-1, nell’Universo giovane.">
+<meta property="og:url" content="https://adastraraccontaremondi.com/notizia-2026-45">
+<meta property="og:image" content="https://adastraraccontaremondi.com/assets/notizie-2026/ump-dla-1-gemini.jpg">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="it_IT">
+</head>
+
+
+<body>
+
+
+  <!-- =====================================================
+       BANNER SUPERIORE
+  ====================================================== -->
+
+  <header class="top-banner banner-nebulosa">
+
+    <div class="sky"><img src="provini-testata-stellare/nebulosa-estesa.jpg" alt=""></div>
+    <img class="logo-originale logo-raggi" src="assets/performance-20261202/logo-fornito.webp" alt="">
+    <img class="logo-originale logo-interno" src="assets/performance-20261202/logo-fornito.webp" alt="">
+    <img class="wordmark" src="assets/performance-20261202/banner.webp" alt="">
+    <span class="rule" aria-hidden="true"></span>
+
+    <div class="banner-section-title">
+
+      <div class="np-masthead-title">NOTIZIE</div>
+
+      <p>
+        Una selezione ragionata dal mondo dell'astronomia e della ricerca
+      </p>
+
+    </div>
+
+  </header>
+
+
+
+  <!-- =====================================================
+       MENU PRINCIPALE
+  ====================================================== -->
+
+  <nav
+    class="main-navigation"
+    aria-label="Navigazione principale"
+  >
+
+    <ul>
+
+      <li>
+        <a href="index.html">
+          HOME
+        </a>
+      </li>
+
+      <li>
+        <a href="scuola-astronomia.html">
+          SCUOLA DI ASTRONOMIA
+        </a>
+      </li>
+
+      <li>
+        <a href="guide.html">
+          GUIDE
+        </a>
+      </li>
+
+      <li>
+        <a href="strumentazione.html">
+          STRUMENTAZIONE
+        </a>
+      </li>
+
+      <li>
+        <a href="astrofotografia.html">
+          ASTROFOTOGRAFIA
+        </a>
+      </li>
+
+      <li>
+        <a href="poster.html">
+          POSTER
+        </a>
+      </li>
+
+      <li>
+        <a href="cielo-del-mese.html">
+          IL CIELO DEL MESE
+        </a>
+      </li>
+
+      <li>
+        <a href="effemeridi.html">
+          EFFEMERIDI
+        </a>
+      </li>
+
+      <li>
+        <a href="software.html">
+          SOFTWARE
+        </a>
+      </li>
+
+      <li>
+        <a href="biblioteca.html">
+          BIBLIOTECA
+        </a>
+      </li>
+
+      <li>
+        <a href="pubblicazioni-ad-astra.html">
+          PUBBLICAZIONI
+        </a>
+      </li>
+
+      <li>
+        <a
+          class="active"
+          href="notizie.html"
+        >
+          NOTIZIE
+        </a>
+      </li>
+
+      <li>
+        <a href="ventunesimo.html">
+          MAGAZINE
+        </a>
+      </li>
+
+    </ul>
+
+  </nav>
+
+
+
+
+<main class="news-article-preview" id="contenuto" style="--draft-image:url('assets/notizie-2026/ump-dla-1-gemini.jpg')">
+<nav class="np-breadcrumb" aria-label="Percorso"><a href="notizie.html#archivio">Notizie</a><span>/</span><a class="news-month-return" href="notizie.html#mese-12">Dicembre 2026</a></nav>
+<article aria-labelledby="np-title">
+<header class="np-heading"><p class="np-eyebrow">Cosmologia</p><h1 id="np-title">Il gas quasi primordiale che un quasar ha illuminato</h1><div class="np-meta"><span class="np-byline">Redazione AD ASTRA</span><span>Studio · 16 dicembre 2026</span></div></header>
+<div class="np-news-opening"><div class="np-opening-copy"><p class="np-deck">Nello spettro di una sorgente lontana, Gemini South ha trovato la traccia di una nube eccezionalmente povera di carbonio e ossigeno. La scoperta aiuta a capire in quali condizioni potevano nascere le prime stelle.</p><p class="np-opening">Quando la luce del quasar J1941−4500 ha attraversato il gas di UMP-DLA-1, una piccola parte è stata assorbita. Per gli astronomi quella luce mancante è diventata una misura. Il gas si vede com’era quando l’Universo aveva circa 1,1 miliardi di anni, e contiene, in rapporto all’idrogeno, circa un undicimillesimo del carbonio presente nel Sole. A quell’epoca molte stelle avevano già prodotto e disperso elementi pesanti. Come ha fatto questa regione a conservarne così pochi?</p><aside class="np-opening-card"><p class="np-label">LA NOTIZIA IN BREVE</p><ul><li>Il gas è stato studiato attraverso la luce di un quasar.</li><li>Il rapporto carbonio/idrogeno è circa un undicimillesimo di quello solare.</li><li>La galassia associata resta da individuare direttamente.</li></ul><a href="#metodo">Come è stata fatta la misura</a></aside></div>
+<div class="article-gallery" role="region" aria-roledescription="carosello" aria-label="Tre immagini della notizia">
+<p class="gallery-heading">La notizia in tre immagini</p>
+<figure class="gallery-slide"><div class="gallery-image"><img src="assets/notizie-2026/ump-dla-1-gemini.jpg" alt="Fotografia dell’interno della cupola del telescopio Gemini South."><button type="button" data-enlarge aria-label="Ingrandisci Gemini South">Ingrandisci ⤢</button></div><figcaption><strong>1 · Gemini South</strong>Foto documentaria del telescopio che ospita GHOST. <a href="https://www.nature.com/articles/s41586-026-11349-y/figures/1">Consulta lo spettro originale su Nature</a>.<span>NOIRLab/NSF/AURA/T. Matsopoulos · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Gemini_South_Interior_(GS-pic-2-CC).jpg">Fonte</a></span></figcaption></figure><figure class="gallery-slide" hidden><div class="gallery-image"><img src="assets/notizie-2026/ump-dla-1-illustrazione.jpg" alt="Illustrazione della nube davanti al quasar luminoso."><button type="button" data-enlarge aria-label="Ingrandisci Ricostruzione artistica">Ingrandisci ⤢</button></div><figcaption><strong>2 · Ricostruzione artistica</strong>UMP-DLA-1 in primo piano e il quasar sullo sfondo, come li immagina l’illustratore.<span>International Gemini Observatory/NOIRLab/NSF/AURA/M. Garlick · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Artist%27s_illustration_of_pristine_galaxy_UMP-DLA-1_%28noirlab2632a%29.jpg">Fonte</a></span></figcaption></figure><figure class="gallery-slide" hidden><div class="gallery-image"><img src="assets/notizie-2026/ump-dla-1-spettro.svg" alt="La luce del quasar attraversa la nube e raggiunge il telescopio. Nel grafico schematico appaiono tre righe di assorbimento."><button type="button" data-enlarge aria-label="Ingrandisci Come si legge lo spettro">Ingrandisci ⤢</button></div><figcaption><strong>3 · Come si legge lo spettro</strong>Le righe indicano le lunghezze d’onda assorbite dal gas. Le curve e le distanze sono schematiche.<span>Infografica originale AD ASTRA</span></figcaption></figure>
+<div class="gallery-controls"><button type="button" data-prev aria-label="Immagine precedente">←</button><span class="gallery-counter" role="status" aria-live="polite">1 di 3</span><button type="button" data-next aria-label="Immagine successiva">→</button></div>
+<div class="gallery-tabs" aria-label="Scegli immagine"><button type="button" data-slide="0" aria-pressed="true">1 · Fotografia</button><button type="button" data-slide="1" aria-pressed="false">2 · Illustrazione</button><button type="button" data-slide="2" aria-pressed="false">3 · Infografica</button></div></div></div>
+<div class="np-reading-layout"><aside class="np-toc np-context"><section><p class="np-label">NELL’ARTICOLO</p><a href="#metodo">Come si legge l’ombra di una nube</a><a href="#raffreddamento">Perché carbonio e ossigeno contano</a><a href="#prime-stelle">Una traccia delle prime generazioni stellari</a><a href="#fonti">Fonti e approfondimenti</a></section><section class="np-context-source"><p class="np-label">LA FONTE DI PARTENZA</p><strong>Lo studio di Bosman e collaboratori</strong><p>Nature · 16 dicembre 2026</p><a href="https://www.nature.com/articles/s41586-026-11349-y">Consulta lo studio</a></section></aside>
+<div class="np-body"><section id="metodo"><h2>Come si legge l’ombra di una nube</h2><p>Un quasar è il nucleo luminosissimo di una galassia attiva. In questo caso si trova dietro la nube lungo la nostra linea di vista. Gli atomi e gli ioni del gas assorbono la luce a lunghezze d’onda caratteristiche. Nello spettro, cioè nella luce separata per lunghezza d’onda, l’assorbimento appare come una diminuzione di intensità. La posizione delle righe, corretta per lo spostamento verso il rosso, aiuta a riconoscere gli elementi. La loro intensità e forma contribuiscono a stimarne le abbondanze.</p><p>Il gruppo guidato da Sarah Bosman e Frederick Davies ha usato GHOST, lo spettrografo ad alta risoluzione di Gemini South, in Cile. L’idrogeno neutro lungo quella linea di vista lascia una forte impronta nella riga Lyman-alfa. È da questa caratteristica che viene la sigla DLA, usata per gli assorbitori con una grande quantità di idrogeno neutro lungo il cammino della luce. Le righe più deboli di altri elementi permettono di risalire alla composizione del gas. La misura riguarda dunque la materia attraversata dal fascio di luce del quasar. Per capire dove si trovi la nube nel sistema e quanto sia rappresentativa, occorre individuare direttamente la galassia associata.</p></section><section id="raffreddamento"><h2>Perché carbonio e ossigeno contano</h2><p>In astronomia la <em>metallicità</em> descrive l’abbondanza degli elementi più pesanti dell’elio. Carbonio e ossigeno sono interessanti anche per il loro effetto sulla nascita delle stelle. Quando una nube si contrae per gravità, tende a riscaldarsi. Alcune transizioni degli atomi e degli ioni permettono al gas di cedere energia sotto forma di radiazione. Se il raffreddamento è efficiente, la nube può frammentarsi in condensazioni più piccole. Il processo dipende anche dalle condizioni fisiche del gas e dagli altri meccanismi che lo raffreddano.</p><p>In UMP-DLA-1 le abbondanze di carbonio e ossigeno sono così basse che, secondo i modelli discussi nello studio, il loro contributo al raffreddamento sarebbe insufficiente a favorire in modo efficiente la formazione di stelle di massa solare o inferiore. Il risultato rende questa nube un caso concreto per mettere alla prova quei modelli. La distribuzione delle masse delle eventuali stelle del sistema resta da misurare.</p></section><section id="prime-stelle"><h2>Una traccia delle prime generazioni stellari</h2><p>Il gas contiene già piccole quantità di elementi prodotti dalle stelle. Le loro proporzioni potrebbero conservare la firma di esplosioni di stelle di Popolazione III, la prima generazione stellare, oppure di una generazione successiva ancora molto povera di metalli. Il confronto con i modelli restringe le possibilità, ma l’interpretazione dipende da come il materiale prodotto dalle stelle si è mescolato con il gas circostante.</p><p>Una possibilità è che la nube si trovi alla periferia della galassia, dove l’arricchimento chimico potrebbe essere stato meno intenso. Cercare la luce delle stelle del sistema e misurare altri elementi nel gas aiuterebbe a ricostruire quella storia. Per ora sappiamo che una regione con pochissimo carbonio e ossigeno è sopravvissuta fino a circa 1,1 miliardi di anni dopo il Big Bang. È un indizio su quanto irregolarmente le prime stelle abbiano distribuito nello spazio gli elementi che avevano prodotto.</p></section><section id="fonti"><h2>Fonti e approfondimenti</h2><ul><li>Studio di Bosman e collaboratori, pubblicato il 16 dicembre 2026. <a href="https://www.nature.com/articles/s41586-026-11349-y">Nature</a></li><li>Comunicato dei ricercatori del 16 dicembre. <a href="https://www.mpia.de/news/science/2026-12-pristine-galaxy">Max Planck Institute for Astronomy</a></li><li>Resoconto del 17 dicembre e contributo italiano alla ricerca. <a href="https://www.media.inaf.it/2026/12/17/galassia-ump-dla-1/">Media INAF</a></li><li>Rimandi al portale. <a href="glossario.html#quasar">Quasar</a> · <a href="glossario.html#redshift">Redshift</a> · <a href="glossario.html#spettroscopia">Spettroscopia</a> · <a href="glossario.html#metallicita">Metallicità</a> · <a href="lezione-6-3.html">Misurare le distanze cosmiche</a> · <a href="biblioteca-online.html?q=nucleosintesi#catalogo">Biblioteca Federata: nucleosintesi</a></li><li>Domanda per Galatea. Come si può misurare la composizione di una nube lontana usando la luce di un quasar?</li></ul></section></div></div>
+</article>
+<nav class="np-bottom" aria-label="Navigazione"><a href="notizie.html#mese-12">Torna alle notizie di dicembre</a></nav>
+</main>
+  <footer id="footer-ad-astra" class="site-footer banner-eclissi footer-revised">
+
+    <div class="footer-sky" aria-hidden="true"><img src="provini-testata-stellare/eclissi-footer.jpg" alt="" width="640" height="1136" loading="lazy" decoding="async"></div>
+  <div class="footer-brand">
+    <a class="footer-signature footer-home-link" href="index.html" aria-label="RITORNA ALLA HOME">
+      <img class="footer-rays" src="assets/performance-20261202/logo-fornito.webp" alt="" width="738" height="712" loading="lazy" decoding="async">
+      <img class="footer-emblem" src="assets/performance-20261202/logo-fornito.webp" alt="" width="738" height="712" loading="lazy" decoding="async">
+      <img class="footer-name" src="assets/performance-20261202/banner.webp" alt="" width="2170" height="478" loading="lazy" decoding="async">
+    <span class="footer-home-tooltip" aria-hidden="true">RITORNA<br>ALLA<br>HOME</span>
+    </a>
+    <p>Astronomia, osservazione del cielo, astrofotografia e divulgazione scientifica.</p>
+  </div>
+
+
+    <nav class="footer-navigation" aria-label="Navigazione e contatti AD ASTRA"><section class="footer-column"><h3>Scuola di Astronomia</h3><ul><li><a href="scuola-astronomia.html">Scuola di Astronomia</a></li><li><a href="lezioni.html">Lezioni</a></li><li><a href="area-10.html">Approfondimenti</a></li><li><a href="laboratorio.html">Laboratorio</a></li><li><a href="quiz-astronomia.html">Quiz di astronomia</a></li><li><a href="glossario.html">Glossario scientifico</a></li></ul></section><section class="footer-column"><h3>Esplora</h3><ul><li><a href="index.html">Home</a></li><li><a href="guide.html">Guide</a></li><li><a href="strumentazione.html">Strumentazione</a></li><li><a href="astrofotografia.html">Astrofotografia</a></li><li><a href="cielo-del-mese.html">Il Cielo del Mese</a></li><li><a href="effemeridi.html">Effemeridi</a></li></ul></section><section class="footer-column"><h3>Risorse e letture</h3><ul><li><a href="biblioteca.html">Biblioteca</a></li><li><a href="poster.html">Poster</a></li><li><a href="pubblicazioni-ad-astra.html">Pubblicazioni</a></li><li><a href="ventunesimo.html">Magazine</a></li><li><a href="notizie.html">Notizie</a></li><li><a href="software.html">Software</a></li></ul></section><section class="footer-column footer-connections"><h3>Contatti e collaborazioni</h3><ul>
+<li><a href="chi-cura-ad-astra.html">Chi cura AD ASTRA</a></li>
+<li><a href="contatti.html">Contatti</a></li>
+<li><a class="facebook-group-link" href="https://www.facebook.com/groups/881040268371551?locale=it_IT" target="_blank" rel="noopener noreferrer"><span class="facebook-mini" aria-hidden="true">f</span>Gruppo Facebook</a></li>
+</ul><h4 class="footer-journals-label">RIVISTE IN COLLABORAZIONE</h4><ul class="footer-journals">
+<li><a href="https://www.urania-rivista.com/" target="_blank" rel="noopener noreferrer">Urania</a></li>
+<li><a href="https://www.adaa.it/spazio-magazine/" target="_blank" rel="noopener noreferrer">Spazio Magazine</a><small>Rubrica da gennaio 2027</small></li>
+<li><a href="https://www.uai.it/sito/la-rivista-astronomia-uai/" target="_blank" rel="noopener noreferrer">Astronomia <span class="journal-owner">· UAI</span></a><small>Rubrica da gennaio 2027</small></li>
+</ul></section></nav>
+</footer><script defer src="assets/menu-persistente.js?v=20261124"></script><script defer src="assets/scuola-attiva/glossario-dati.js"></script><script defer src="assets/notizie-2026/rimandi-bozze.js"></script><script defer src="assets/galatea/galatea.js?v=20261124"></script></body></html>

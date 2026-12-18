@@ -1,7 +1,7 @@
 /* Ritorno al mese: apre il dettaglio corretto, mantenendo accessibili gli altri. */
 (()=>{'use strict';
  function revealMonth(){
-  if(!/^#mese-(?:[1-9]|1[01])$/.test(location.hash))return;
+  if(!/^#mese-(?:[1-9]|1[0-2])$/.test(location.hash))return;
   const month=document.getElementById(location.hash.slice(1));
   if(!month||!month.matches('details.edition-month'))return;
   month.open=true;
