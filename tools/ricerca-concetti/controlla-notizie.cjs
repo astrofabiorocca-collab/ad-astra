@@ -1,7 +1,7 @@
 /* Controllo dei collegamenti delle notizie senza dipendenze o richieste esterne. */
 const fs=require('fs'),path=require('path'),assert=require('assert'),root=path.resolve(__dirname,'../..');
 const files=fs.readdirSync(root).filter(n=>/^notizia-2026-\d{2}\.html$/.test(n));
-assert.equal(files.length,45);let links=0;
+assert.equal(files.length,46);let links=0;
 for(const name of ['notizie.html',...files]){
  const html=fs.readFileSync(path.join(root,name),'utf8');
  assert(!/\.\.\/github-sync|href="n26-|src="assets\/N26-/.test(html),name+' percorso privato');
@@ -25,5 +25,5 @@ for(const name of ['notizie.html',...files]){
 const index=fs.readFileSync(path.join(root,'notizie.html'),'utf8');
 assert.equal([...index.matchAll(/class="edition-month"/g)].length,12);
 assert.equal([...index.matchAll(/class="edition-card"/g)].length,3);
-assert.equal([...index.matchAll(/class="archive-news-icon"/g)].length,45);
+assert.equal([...index.matchAll(/class="archive-news-icon"/g)].length,46);
 console.log(JSON.stringify({articles:files.length,months:12,recentCards:3,localReferences:links,status:'PASS'}));
