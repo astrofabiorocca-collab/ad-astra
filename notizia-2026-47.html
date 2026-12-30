@@ -1,0 +1,1035 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head><meta name="ad-astra-editorial-status" content="approved">
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>Hera prosegue: rotta verso l’asteroide Benguella | AD ASTRA</title>
+
+
+
+
+  <style>
+
+    /* =========================================================
+       RESET E BASE
+    ========================================================= */
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f7f9fc;
+      color: #102342;
+      line-height: 1.65;
+    }
+
+    body.modal-open {
+      overflow: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font: inherit;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    .container {
+      width: min(1180px, 92%);
+      margin: 0 auto;
+    }
+
+
+    /* =========================================================
+       BANNER SUPERIORE
+    ========================================================= */
+
+    .top-banner {
+      position: relative;
+      width: 100%;
+      height: clamp(270px, 16.6vw, 340px);
+      overflow: hidden;
+      background: #07152a;
+    }
+
+    .top-banner-image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      display: block;
+    }
+
+    .banner-section-title {
+      position: absolute;
+      left: 55%;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 2;
+      max-width: 42%;
+      color: #ffffff;
+    }
+
+    .banner-section-title h1 {
+      margin-bottom: 5px;
+      color: #f4c84e;
+      font-size: clamp(1.45rem, 2.6vw, 2.55rem);
+      line-height: 1.15;
+      font-weight: 700;
+      text-shadow: 0 2px 8px rgba(0,0,0,.55);
+    }
+
+    .banner-section-title p {
+      color:#fff;
+      font-size:clamp(.78rem,1.35vw,1.08rem);
+      text-shadow:0 2px 6px rgba(0,0,0,.65);
+    }
+
+
+    /* =========================================================
+       MENU PRINCIPALE
+    ========================================================= */
+
+    .main-navigation {
+      width:100%;
+      background:linear-gradient(180deg,#07182d 0%,#041326 100%);
+      border-top:1px solid rgba(255,255,255,.08);
+      border-bottom:1px solid rgba(255,255,255,.12);
+    }
+
+    .main-navigation ul {
+      min-height:54px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      flex-wrap:nowrap;
+      gap:0;
+      list-style:none;
+    }
+
+    .main-navigation li {
+      position:relative;
+      flex-shrink:0;
+    }
+
+    .main-navigation li + li::before {
+      content:"";
+      position:absolute;
+      left:0;
+      top:50%;
+      width:1px;
+      height:22px;
+      transform:translateY(-50%);
+      background:rgba(255,255,255,.28);
+    }
+
+    .main-navigation a {
+      display:block;
+      padding:14px 9px 12px;
+      color:#e6edf5;
+      font-size:.64rem;
+      white-space:nowrap;
+      font-weight:600;
+      transition:color .2s ease,background .2s ease;
+    }
+
+    .main-navigation a:hover {
+      color:#5eb5ff;
+    }
+
+    .main-navigation a.active {
+      color:#fff;
+      box-shadow:inset 0 -3px 0 #4aa7ff;
+    }
+
+
+    /* =========================================================
+       INTRODUZIONE
+    ========================================================= */
+
+    .intro {
+      padding: 54px 0 50px;
+      background: #ffffff;
+      border-bottom: 1px solid #dde5ed;
+    }
+
+    .intro-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 360px;
+      gap: 46px;
+      align-items: stretch;
+    }
+
+    .intro-lead {
+      margin-bottom: 11px;
+      color: #174fb9;
+      font-size: 1.17rem;
+      font-weight: 700;
+    }
+
+    .intro-line {
+      width: 72px;
+      height: 3px;
+      margin-bottom: 22px;
+      background: #2864d7;
+    }
+
+    .intro-text {
+      color: #48596c;
+      font-size: .96rem;
+    }
+
+    .intro-text p {
+      margin-bottom: 15px;
+      text-align: justify;
+    }
+
+    .intro-text p:last-child {
+      margin-bottom: 0;
+    }
+
+    .intro-box {
+      padding: 30px;
+      border-radius: 9px;
+      background:
+        linear-gradient(
+          145deg,
+          #102b4d,
+          #07182d
+        );
+      color: #ffffff;
+      box-shadow:
+        0 10px 28px rgba(9,30,55,.16);
+    }
+
+    .intro-box-symbol {
+      margin-bottom: 14px;
+      color: #f4c84e;
+      font-size: 2.45rem;
+      line-height: 1;
+    }
+
+    .intro-box h2 {
+      margin-bottom: 11px;
+      font-size: 1.05rem;
+    }
+
+    .intro-box p {
+      color: #d8e2ed;
+      font-size: .86rem;
+    }
+
+
+    /* =========================================================
+       IN EVIDENZA
+    ========================================================= */
+
+    .featured-section {
+      padding: 62px 0 66px;
+      background: #f7f9fc;
+    }
+
+    .section-heading {
+      display: grid;
+      grid-template-columns: 62px minmax(0,1fr);
+      gap: 18px;
+      align-items: center;
+      margin-bottom: 12px;
+    }
+
+    .section-number {
+      width: 52px;
+      height: 52px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: #2864d7;
+      color: #ffffff;
+      font-size: .82rem;
+      font-weight: 700;
+    }
+
+    .section-heading h2 {
+      color: #102342;
+      font-size: clamp(1.45rem,2.4vw,1.95rem);
+      line-height: 1.2;
+    }
+
+    .section-description {
+      max-width: 850px;
+      margin: 0 0 30px 80px;
+      color: #58687a;
+      font-size: .92rem;
+    }
+
+    .featured-card {
+      display: grid;
+      grid-template-columns: 1.12fr .88fr;
+      min-height: 390px;
+      overflow: hidden;
+      background: #ffffff;
+      border: 1px solid #dce4ed;
+      border-radius: 9px;
+      box-shadow:
+        0 6px 20px rgba(18,39,67,.06);
+    }
+
+    .featured-image {
+      min-height: 390px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 30px;
+      background:
+        linear-gradient(
+          145deg,
+          #17365f,
+          #07182d
+        );
+      color: #dce8f5;
+      text-align: center;
+      font-weight: 700;
+      letter-spacing: .03em;
+    }
+
+    .featured-content {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 38px 40px;
+    }
+
+    .news-category {
+      margin-bottom: 7px;
+      color: #2864d7;
+      font-size: .72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .06em;
+    }
+
+    .news-date {
+      margin-bottom: 13px;
+      color: #8996a5;
+      font-size: .76rem;
+    }
+
+    .featured-content h3 {
+      margin-bottom: 15px;
+      color: #17365f;
+      font-size: clamp(1.45rem,2.4vw,2rem);
+      line-height: 1.25;
+    }
+
+    .featured-content p {
+      margin-bottom: 16px;
+      color: #5e6d7f;
+      font-size: .92rem;
+    }
+
+    .why-relevant {
+      margin-bottom: 20px;
+      padding-left: 15px;
+      border-left: 3px solid #d5a821;
+      color: #536477;
+      font-size: .84rem;
+    }
+
+    .news-open {
+      align-self: flex-start;
+      border: 0;
+      padding: 0;
+      background: transparent;
+      color: #2864d7;
+      font-size: .82rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+
+    /* =========================================================
+       NOTIZIE RECENTI
+    ========================================================= */
+
+    .recent-section {
+      padding: 62px 0 70px;
+      background: #ffffff;
+      border-top: 1px solid #e0e7ee;
+      border-bottom: 1px solid #e0e7ee;
+    }
+
+    .news-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .news-card {
+      overflow: hidden;
+      background: #ffffff;
+      border: 1px solid #dce4ed;
+      border-radius: 8px;
+      box-shadow:
+        0 5px 16px rgba(18,39,67,.05);
+    }
+
+    .news-image {
+      height: 185px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      background:
+        linear-gradient(
+          145deg,
+          #18395f,
+          #0a1d32
+        );
+      color: #dce8f5;
+      text-align: center;
+      font-size: .76rem;
+      font-weight: 700;
+    }
+
+    .news-card-content {
+      padding: 22px 22px 23px;
+    }
+
+    .news-card h3 {
+      margin-bottom: 9px;
+      color: #17365f;
+      font-size: 1.05rem;
+      line-height: 1.35;
+    }
+
+    .news-card p {
+      margin-bottom: 13px;
+      color: #657486;
+      font-size: .82rem;
+      line-height: 1.55;
+    }
+
+    .news-card .why-relevant {
+      margin-bottom: 15px;
+      font-size: .77rem;
+    }
+
+
+    /* =========================================================
+       ARCHIVIO
+    ========================================================= */
+
+    .archive-section {
+      padding: 58px 0 66px;
+      background: #f1f5f9;
+    }
+
+    .archive-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin-top: 28px;
+    }
+
+    .archive-item {
+      padding: 19px 21px;
+      background: #ffffff;
+      border: 1px solid #dbe4ec;
+      border-radius: 7px;
+    }
+
+    .archive-item strong {
+      display: block;
+      margin-bottom: 4px;
+      color: #17365f;
+      font-size: .9rem;
+    }
+
+    .archive-item span {
+      color: #6d7b8c;
+      font-size: .76rem;
+    }
+
+
+    /* =========================================================
+       MODALE NOTIZIE
+    ========================================================= */
+
+    .news-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 3000;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 26px;
+      background: rgba(3,12,24,.79);
+    }
+
+    .news-modal.is-open {
+      display: flex;
+    }
+
+    .news-modal-window {
+      position: relative;
+      width: min(760px, 96%);
+      max-height: 90vh;
+      overflow-y: auto;
+      padding: 37px 40px 40px;
+      border-radius: 10px;
+      background: #ffffff;
+      color: #102342;
+      box-shadow:
+        0 24px 70px rgba(0,0,0,.38);
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 13px;
+      right: 17px;
+      width: 38px;
+      height: 38px;
+      display: grid;
+      place-items: center;
+      border: 0;
+      background: transparent;
+      color: #526174;
+      font-size: 1.8rem;
+      line-height: 1;
+      cursor: pointer;
+    }
+
+    .modal-close:hover {
+      color: #102342;
+    }
+
+    .modal-category {
+      margin-bottom: 5px;
+      color: #2864d7;
+      font-size: .7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .06em;
+    }
+
+    .modal-date {
+      margin-bottom: 12px;
+      color: #8793a2;
+      font-size: .76rem;
+    }
+
+    .modal-title {
+      margin-bottom: 17px;
+      padding-right: 32px;
+      color: #17365f;
+      font-size: 1.55rem;
+      line-height: 1.25;
+    }
+
+    .modal-content {
+      color: #516173;
+      font-size: .91rem;
+      line-height: 1.72;
+    }
+
+    .modal-content p {
+      margin-bottom: 15px;
+    }
+
+    .modal-content h3 {
+      margin: 22px 0 8px;
+      color: #17365f;
+      font-size: .98rem;
+    }
+
+    .source-list {
+      margin-top: 10px;
+      list-style: none;
+    }
+
+    .source-list li {
+      margin-bottom: 8px;
+    }
+
+    .source-list a {
+      color: #2864d7;
+      font-size: .82rem;
+      font-weight: 700;
+    }
+
+
+    /* =========================================================
+       FOOTER
+    ========================================================= */
+
+    .site-footer {
+      position:relative;
+      width:100%;
+      height:clamp(300px,19.8vw,405px);
+      overflow:hidden;
+      background:#041529;
+    }
+
+    .bottom-banner-image {
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      object-position:top center;
+      display:block;
+    }
+
+    .footer-navigation {
+      position:absolute;
+      top:47%;
+      right:3%;
+      transform:translateY(-50%);
+      width:53%;
+      display:grid;
+      grid-template-columns:repeat(4,1fr);
+      gap:18px;
+      color:#fff;
+    }
+
+    .footer-column h3 {
+      margin-bottom:10px;
+      color:#fff;
+      font-size:.82rem;
+    }
+
+    .footer-column ul {
+      list-style:none;
+    }
+
+    .footer-column li {
+      margin-bottom:6px;
+    }
+
+    .footer-column a {
+      color:#bcc8d5;
+      font-size:.72rem;
+      transition:color .2s ease;
+    }
+
+    .footer-column a:hover {
+      color:#5eb5ff;
+    }
+
+    .footer-facebook {
+      width:38px;
+      height:38px;
+      display:grid;
+      place-items:center;
+      border-radius:50%;
+      background:#1877f2;
+      color:#fff;
+      font-size:1.25rem;
+      font-weight:700;
+      font-family:Arial,sans-serif;
+    }
+
+
+    /* =========================================================
+       RESPONSIVE
+    ========================================================= */
+
+    @media (max-width: 1100px) {
+
+      .main-navigation ul {
+        justify-content:flex-start;
+        overflow-x:auto;
+      }
+
+      .news-grid {
+        grid-template-columns: repeat(2,1fr);
+      }
+
+      .archive-grid {
+        grid-template-columns: repeat(2,1fr);
+      }
+
+      .footer-navigation {
+        width:55%;
+        right:2%;
+        gap:12px;
+      }
+
+    }
+
+
+    @media (max-width: 850px) {
+
+      .top-banner {
+        height:clamp(210px,29vw,250px);
+      }
+
+      .banner-section-title {
+        left:54%;
+        max-width:43%;
+      }
+
+      .intro-grid {
+        grid-template-columns:1fr;
+        gap:28px;
+      }
+
+      .featured-card {
+        grid-template-columns:1fr;
+      }
+
+      .featured-image {
+        min-height:250px;
+      }
+
+      .site-footer {
+        height:auto;
+      }
+
+      .bottom-banner-image {
+        width:100%;
+        height:auto;
+        object-fit:initial;
+      }
+
+      .footer-navigation {
+        position:static;
+        width:100%;
+        transform:none;
+        grid-template-columns:repeat(2,1fr);
+        padding:30px 5%;
+        background:#041529;
+      }
+
+    }
+
+
+    @media (max-width: 650px) {
+
+      .top-banner {
+        height:auto;
+      }
+
+      .top-banner-image {
+        width:100%;
+        height:auto;
+        object-fit:initial;
+      }
+
+      .banner-section-title {
+        position:static;
+        transform:none;
+        max-width:none;
+        padding:18px 5%;
+        background:#07182d;
+      }
+
+      .banner-section-title h1 {
+        font-size:1.35rem;
+      }
+
+      .main-navigation ul {
+        justify-content:flex-start;
+        flex-wrap:nowrap;
+        overflow-x:auto;
+        padding:0 4%;
+      }
+
+      .section-heading {
+        grid-template-columns:48px 1fr;
+        gap:13px;
+      }
+
+      .section-number {
+        width:44px;
+        height:44px;
+      }
+
+      .section-description {
+        margin-left:61px;
+      }
+
+      .news-grid {
+        grid-template-columns:1fr;
+      }
+
+      .archive-grid {
+        grid-template-columns:1fr;
+      }
+
+      .featured-content {
+        padding:28px 24px;
+      }
+
+      .news-modal {
+        padding:14px;
+      }
+
+      .news-modal-window {
+        padding:32px 23px 30px;
+      }
+
+      .modal-title {
+        font-size:1.32rem;
+      }
+
+      .footer-navigation {
+        grid-template-columns:1fr;
+      }
+
+    }
+
+
+    /* Fotografia e contenuti nel riquadro introduttivo. */
+    .intro-box {
+      position: relative;
+      isolation: isolate;
+      background: url("assets/performance-20261202/notizie-selezione-scientifica.webp") center / cover no-repeat;
+    }
+    .intro-box::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      background: linear-gradient(rgba(6, 16, 28, 0.76), rgba(6, 16, 28, 0.86));
+      opacity: 1;
+      pointer-events: none;
+      z-index: -1;
+      transition: opacity 0.25s ease;
+    }
+    .intro-box > * {
+      transition: opacity 0.25s ease;
+    }
+    @media (hover: hover) and (pointer: fine) {
+      .intro-box::before,
+      .intro-box > * { opacity: 0; }
+      .intro-box:hover::before,
+      .intro-box:hover > *,
+      .intro-box:focus-within::before,
+      .intro-box:focus-within > * { opacity: 1; }
+    }
+
+
+    /* Banner inferiore comune: titoli leggibili, con margine superiore regolare. */
+    .site-footer{position:relative;width:100%;height:clamp(350px,22vw,510px);min-height:350px;overflow:hidden;background:#041529}
+    .site-footer .bottom-banner-image{display:block;width:100%;height:100%;object-fit:contain;object-position:left center}
+    .site-footer .footer-navigation{position:absolute;top:36px;right:3%;transform:none;width:53%;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;padding:0;background:transparent;color:#fff;align-items:start}
+    .site-footer .footer-column{min-width:0}
+    .site-footer .footer-column h3{margin:0 0 14px;color:#fff;font-size:.82rem;font-weight:700;line-height:1.4}
+    .site-footer .footer-column ul{list-style:none;margin:0;padding:0}
+    .site-footer .footer-column li{margin:0 0 7px;font-size:.76rem;line-height:1.5}
+    .site-footer .footer-column a{color:#bcc8d5;font-size:.76rem;line-height:1.5;text-decoration:none;transition:color .2s ease}
+    .site-footer .footer-column a:hover{color:#5eb5ff}
+    .site-footer .footer-column .footer-facebook{position:static;transform:none;margin:0;width:38px;height:38px;display:grid;place-items:center;border-radius:50%;background:#1877f2;color:#fff;font-size:1.25rem;font-weight:700;font-family:Arial,sans-serif}
+    @media(max-width:1100px) and (min-width:901px){.site-footer .footer-navigation{top:32px;right:2%;width:55%;gap:12px}.site-footer .footer-column h3{font-size:.75rem}.site-footer .footer-column a{font-size:.69rem}}
+    @media(max-width:900px){.site-footer{height:auto;min-height:0;overflow:visible}.site-footer .bottom-banner-image{width:100%;height:auto;object-fit:initial}.site-footer .footer-navigation{position:static;top:auto;right:auto;transform:none;width:100%;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 22px;padding:32px 5%;background:#041529}.site-footer .footer-column h3{font-size:.85rem}.site-footer .footer-column a{font-size:.8rem}}
+    @media(max-width:520px){.site-footer .footer-navigation{grid-template-columns:1fr;gap:26px;padding:30px 7%}}
+
+  </style>
+
+<link rel="stylesheet" href="assets/menu-persistente.css?v=20261124">
+  <link rel="stylesheet" href="assets/banner-comuni.css">
+<link rel="stylesheet" href="assets/rimandi-editoriali.css">
+<link rel="stylesheet" href="assets/footer-comune.css?v=20261119">
+<link rel="stylesheet" href="assets/galatea/galatea.css?v=20261124">
+<link rel="stylesheet" href="assets/provino-notizia-20261124-v3.css"><link rel="stylesheet" href="assets/notizie-2026/bozze.css"><link rel="stylesheet" href="assets/notizie-2026/gallerie.css"><script defer src="assets/immagini-ottimizzate.js"></script>
+<script defer src="assets/notizie-2026/gallerie.js"></script><link rel="stylesheet" href="assets/notizie-2026/pagina-notizie.css"><link rel="stylesheet" href="assets/notizie-2026/presentazione-editoriale.css"><meta name="author" content="Redazione AD ASTRA"><meta name="ad-astra-content-type" content="notizia">
+
+
+<!-- Identità editoriale e URL preferito -->
+
+
+
+
+
+
+
+
+<style>
+    .private-note{margin:18px 0;padding:10px 15px;border-left:3px solid #b68b3b;background:#fff7e6;font:14px/1.6 Arial,sans-serif;color:#654c20}
+    .article-gallery .gallery-image img{width:100%!important;height:auto!important;max-height:none!important;object-fit:contain!important}
+    .article-gallery .gallery-image{height:auto!important;min-height:0!important}
+    .blog-gallery img{height:450px;object-fit:contain}.blog-gallery strong{display:block}
+    .source-ref{font:13px/1.6 Arial,sans-serif;color:#54718a;margin-top:8px}.source-ref a{text-decoration:underline}
+    .np-body section{scroll-margin-top:85px}.blog-copy section{scroll-margin-top:85px}
+    .source-list{overflow-wrap:anywhere}.gallery-dialog img{object-fit:contain}
+    .edition-art:before{display:none}.edition-card .edition-art{height:190px;background:#102342}
+    .edition-card .edition-art img{height:100%;width:100%;object-fit:contain}
+    @media(max-width:760px){.blog-gallery img{height:auto;max-height:none}.blog-columns{gap:20px}.blog-side{width:100%}.blog-article h1{overflow-wrap:anywhere}}
+    @media print{.top-banner,.main-navigation,.site-footer,.private-note,.blog-side,.gallery-tools{display:none}.blog-columns{display:block}.blog-article{width:100%;max-width:none}.blog-gallery img{max-height:300px}.blog-copy h2{break-after:avoid}}
+    </style><link rel="canonical" href="https://adastraraccontaremondi.com/notizia-2026-47"><meta property="og:type" content="article"><meta property="og:url" content="https://adastraraccontaremondi.com/notizia-2026-47"><meta property="article:published_time" content="2026-12-30"><meta name="description" content="L’ESA approva l’estensione della missione: un sorvolo nel 2028 e il ritorno al sistema Didymos–Dimorphos."><meta name="ad-astra-content-type" content="notizia"></head>
+
+
+<body>
+
+
+  <!-- =====================================================
+       BANNER SUPERIORE
+  ====================================================== -->
+
+  <header class="top-banner banner-nebulosa">
+
+    <div class="sky"><img src="provini-testata-stellare/nebulosa-estesa.jpg" alt=""></div>
+    <img class="logo-originale logo-raggi" src="assets/performance-20261202/logo-fornito.webp" alt="">
+    <img class="logo-originale logo-interno" src="assets/performance-20261202/logo-fornito.webp" alt="">
+    <img class="wordmark" src="assets/performance-20261202/banner.webp" alt="">
+    <span class="rule" aria-hidden="true"></span>
+
+    <div class="banner-section-title">
+
+      <div class="np-masthead-title">NOTIZIE</div>
+
+      <p>
+        Una selezione ragionata dal mondo dell'astronomia e della ricerca
+      </p>
+
+    </div>
+
+  </header>
+
+
+
+  <!-- =====================================================
+       MENU PRINCIPALE
+  ====================================================== -->
+
+  <nav
+    class="main-navigation"
+    aria-label="Navigazione principale"
+  >
+
+    <ul>
+
+      <li>
+        <a href="index.html">
+          HOME
+        </a>
+      </li>
+
+      <li>
+        <a href="scuola-astronomia.html">
+          SCUOLA DI ASTRONOMIA
+        </a>
+      </li>
+
+      <li>
+        <a href="guide.html">
+          GUIDE
+        </a>
+      </li>
+
+      <li>
+        <a href="strumentazione.html">
+          STRUMENTAZIONE
+        </a>
+      </li>
+
+      <li>
+        <a href="astrofotografia.html">
+          ASTROFOTOGRAFIA
+        </a>
+      </li>
+
+      <li>
+        <a href="poster.html">
+          POSTER
+        </a>
+      </li>
+
+      <li>
+        <a href="cielo-del-mese.html">
+          IL CIELO DEL MESE
+        </a>
+      </li>
+
+      <li>
+        <a href="effemeridi.html">
+          EFFEMERIDI
+        </a>
+      </li>
+
+      <li>
+        <a href="software.html">
+          SOFTWARE
+        </a>
+      </li>
+
+      <li>
+        <a href="biblioteca.html">
+          BIBLIOTECA
+        </a>
+      </li>
+
+      <li>
+        <a href="pubblicazioni-ad-astra.html">
+          PUBBLICAZIONI
+        </a>
+      </li>
+
+      <li>
+        <a
+          class="active"
+          href="notizie.html"
+        >
+          NOTIZIE
+        </a>
+      </li>
+
+      <li>
+        <a href="ventunesimo.html">
+          MAGAZINE
+        </a>
+      </li>
+
+    </ul>
+
+  </nav>
+
+
+
+
+<main class="news-article-preview" id="contenuto"><nav class="np-breadcrumb" aria-label="Percorso"><a href="notizie.html">Notizie</a><span>/</span><a class="news-month-return" href="notizie.html#mese-12">Dicembre 2026</a></nav><article aria-labelledby="np-title"><header class="np-heading"><p class="np-eyebrow">MISSIONI SPAZIALI · DIFESA PLANETARIA</p><h1 id="np-title">Hera prosegue: rotta verso l’asteroide Benguella</h1><div class="np-meta"><span class="np-byline">Redazione AD ASTRA</span><span>Annuncio ESA · 22 dicembre 2026</span></div></header><div class="np-news-opening"><div class="np-opening-copy"><p class="np-deck">L’ESA approva l’estensione della missione: un sorvolo nel 2028 e il ritorno al sistema Didymos–Dimorphos.</p><p>Una missione può continuare a fare scienza anche dopo il suo obiettivo iniziale. L’ESA ha approvato l’estensione di Hera, impegnata nello studio di Didymos e della sua piccola luna Dimorphos. Il nuovo programma aggiunge un incontro con Benguella, un asteroide di circa dodici chilometri, e una successiva visita al sistema già esplorato. Il sorvolo è previsto per l’8 maggio 2028: si tratta di un appuntamento futuro, non di immagini o risultati già ottenuti a destinazione.</p><aside class="np-opening-card"><p class="np-label">LA NOTIZIA IN BREVE</p><ul><li>Estensione annunciata dall’ESA il 22 dicembre 2026.</li><li>Sorvolo di Benguella previsto l’8 maggio 2028.</li><li>Ritorno a Didymos e Dimorphos alla fine del 2028.</li></ul><a href="notizia-2026-47.html#programma">Il programma della missione</a></aside></div><div class="article-gallery" tabindex="0" role="region" aria-roledescription="carosello" aria-label="Tre immagini della notizia"><p class="gallery-heading">La notizia in tre immagini</p><figure class="gallery-slide"><div class="gallery-image"><img src="assets/editoriali-20261230/hera-reale.webp" alt="Didymos a sinistra e la piccola luna Dimorphos a destra, ripresi da Hera."><button type="button" data-enlarge aria-label="Ingrandisci Ripresa autentica">Ingrandisci ⤢</button></div><figcaption><strong>1 · Ripresa autentica</strong>Didymos e Dimorphos, dalla documentazione ESA di Hera. Credito: ESA. Questa immagine non mostra Benguella.</figcaption></figure><figure class="gallery-slide" hidden><div class="gallery-image"><img src="assets/editoriali-20261230/hera-evocativa.webp" alt="Tavola ESA della missione estesa di Hera verso Benguella e del ritorno a Didymos."><button type="button" data-enlarge aria-label="Ingrandisci Itinerario illustrato">Ingrandisci ⤢</button></div><figcaption><strong>2 · Itinerario illustrato</strong>Rappresentazione ESA del programma esteso. Il disegno di Benguella è illustrativo, non una fotografia né una forma misurata dalla sonda. Credito: ESA; la fonte dichiara che questa tavola è stata preparata con IA.</figcaption></figure><figure class="gallery-slide" hidden><div class="gallery-image"><img src="assets/editoriali-20261230/hera-schema.svg" alt="Programma: operazioni nel 2027, sorvolo l’8 maggio 2028 e ritorno alla fine del 2028."><button type="button" data-enlarge aria-label="Ingrandisci Spiegazione">Ingrandisci ⤢</button></div><figcaption><strong>3 · Spiegazione</strong>Tappe previste secondo l’annuncio ESA del 22 dicembre 2026. Schema originale AD ASTRA; date future, non risultati già ottenuti.</figcaption></figure><div class="gallery-controls"><button type="button" data-prev aria-label="Immagine precedente">←</button><span class="gallery-counter" role="status" aria-live="polite">1 di 3</span><button type="button" data-next aria-label="Immagine successiva">→</button></div><div class="gallery-tabs" aria-label="Scegli immagine"><button type="button" data-slide="0" aria-pressed="true">1 · Autentica</button><button type="button" data-slide="1" aria-pressed="false">2 · Itinerario</button><button type="button" data-slide="2" aria-pressed="false">3 · Spiegazione</button></div></div></div><div class="np-reading-layout"><aside class="np-toc np-context"><section><p class="np-label">NELL’ARTICOLO</p><a href="notizia-2026-47.html#programma">Una nuova destinazione, poi il ritorno</a><a href="notizia-2026-47.html#sconosciuto">Dodici chilometri di domande aperte</a><a href="notizia-2026-47.html#dart">Perché DART e Hera sono due parti dello stesso esperimento</a><a href="notizia-2026-47.html#misura">Misurare un cambiamento richiede un riferimento</a><a href="notizia-2026-47.html#limiti">Le immagini raccontano ciò che sappiamo oggi</a><a href="notizia-2026-47.html#fonti">Fonti e approfondimenti</a></section><section><p class="np-label">COLLEGA I CONCETTI</p><a href="glossario.html#asteroide">Asteroide →</a><a href="glossario.html#orbita">Orbita →</a><a href="glossario.html#quantita-di-moto">Quantità di moto →</a><a href="biblioteca-online.html?q=asteroidi#catalogo">Biblioteca Federata: asteroidi →</a></section><section><p class="np-label">NOTIZIE DI DICEMBRE</p><a class="news-month-link" href="notizia-2026-46.html">Haumea: un mondo a strati</a><a class="news-month-link" href="notizia-2026-45.html">Il gas quasi primordiale illuminato da un quasar</a><a href="notizie.html#mese-12">Tutte le notizie di dicembre</a></section></aside><div class="np-body"><section id="programma"><h2>Una nuova destinazione, poi il ritorno</h2><p>Secondo il programma comunicato dall’ESA, dopo le operazioni ravvicinate nel 2027 Hera partirà verso Benguella. La visita sarà un sorvolo, non una permanenza in orbita. Raggiungere un corpo non significa necessariamente poterlo accompagnare: traiettoria, velocità relativa e propellente disponibile determinano quale tipo di incontro sia possibile.</p><p>La sonda tornerà poi a Didymos e Dimorphos alla fine del 2028. Rivedere gli stessi oggetti dopo un intervallo noto permette un confronto temporale: una superficie e il materiale circostante possono essere osservati di nuovo per cercare cambiamenti. Il piano esteso è stato approvato, ma le osservazioni e le loro conclusioni appartengono ancora al futuro.</p><p class="source-ref">Riferimento: <a href="https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/extended-hera-mission-will-go-on-to-unknown-asteroid">ESA · Estensione della missione Hera, 22 dicembre 2026</a>.</p></section><section id="sconosciuto"><h2>Dodici chilometri di domande aperte</h2><p>Il resoconto di Media INAF presenta Benguella come un obiettivo poco conosciuto, molto più grande dei due corpi attualmente studiati dalla sonda. Un incontro ravvicinato può trasformare un oggetto osservato come punto luminoso in un corpo del quale distinguere contorno, rilievi e regioni superficiali. Il valore della visita dipenderà anche dalla geometria di osservazione e dalle misure effettivamente raccolte.</p><p>Una forma non è una composizione, e un colore non è automaticamente un minerale. Illuminazione, angolo di ripresa e proprietà della superficie influenzano ciò che vedono gli strumenti. Per questo una missione affianca immagini e misure diverse, confrontandole con modelli. Anche una mancata conferma di un’aspettativa è informazione utile: restringe le spiegazioni compatibili con i dati.</p><p class="source-ref">Riferimento: <a href="https://www.media.inaf.it/2026/12/24/benguella-terra-incognita-per-hera/">Media INAF · Benguella, terra incognita per Hera, 24 dicembre 2026</a>.</p></section><section id="dart"><h2>Perché DART e Hera sono due parti dello stesso esperimento</h2><p>Nel 2022 la sonda DART della NASA ha colpito Dimorphos e ne ha modificato il moto attorno a Didymos. Il sistema non costituisce una minaccia per la Terra: è stato scelto per provare una tecnica di deviazione. L’esperimento non consiste nel distruggere un asteroide, ma nel modificarne il moto attraverso un impatto controllato.</p><p>La risposta dipende dalla struttura del bersaglio e dal materiale espulso. Un corpo compatto e un aggregato di frammenti non devono reagire allo stesso modo. La NASA sottolinea che occorre ancora ricerca per trasferire quanto imparato da Dimorphos ad altri tipi di oggetti. Studiare il bersaglio dopo l’urto serve proprio a capire il risultato, invece di considerare ogni asteroide equivalente.</p><p class="source-ref">Riferimento: <a href="https://science.nasa.gov/planetary-defense-dart/">NASA · L’esperimento DART e i limiti della tecnica</a>.</p></section><section id="misura"><h2>Misurare un cambiamento richiede un riferimento</h2><p>Il concetto di <a href="glossario.html#orbita">orbita</a> non riguarda soltanto la traiettoria disegnata in una figura. Comprende un moto che evolve nel tempo: posizioni, velocità e periodo possono essere confrontati fra osservazioni successive. La precisione delle misure e la conoscenza delle condizioni precedenti all’evento stabiliscono quanto piccolo sia il cambiamento riconoscibile.</p><p>Il confronto prima e dopo è quindi una parte della prova, non un dettaglio. In termini fisici l’impatto trasferisce <a href="glossario.html#quantita-di-moto">quantità di moto</a>, mentre i frammenti espulsi possono modificare la risposta complessiva. Capire come è distribuita la materia aiuta a collegare il moto misurato alla natura del corpo.</p><p class="source-ref">Riferimento: <a href="https://science.nasa.gov/planetary-defense-dart/">NASA · L’esperimento DART e i limiti della tecnica</a>.</p></section><section id="limiti"><h2>Le immagini raccontano ciò che sappiamo oggi</h2><p>La prima immagine della galleria mostra Didymos e Dimorphos, i bersagli già osservati da Hera: non è una fotografia di Benguella. La seconda è la rappresentazione ESA dell’itinerario pianificato; le forme degli asteroidi nella parte futura sono illustrative. Lo schema in italiano distingue le tappe del programma dai risultati che restano da raccogliere.</p><p>Questa distinzione vale anche per il titolo della notizia. L’annuncio riguarda una decisione sulla missione e un programma di osservazioni. La scoperta di nuove caratteristiche di Benguella potrà arrivare dalle misure del sorvolo: anticiparla oggi significherebbe trasformare un obiettivo scientifico in un risultato inesistente.</p><p class="source-ref">Riferimento: <a href="https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/extended-hera-mission-will-go-on-to-unknown-asteroid">ESA · Estensione della missione Hera, 22 dicembre 2026</a>.</p></section><section id="fonti"><h2>Fonti e approfondimenti</h2><ul class="source-list"><li><a href="https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/extended-hera-mission-will-go-on-to-unknown-asteroid">ESA · Estensione della missione Hera, 22 dicembre 2026</a></li><li><a href="https://www.media.inaf.it/2026/12/24/benguella-terra-incognita-per-hera/">Media INAF · Benguella, terra incognita per Hera, 24 dicembre 2026</a></li><li><a href="https://science.nasa.gov/planetary-defense-dart/">NASA · L’esperimento DART e i limiti della tecnica</a></li></ul></section></div></div><p><a href="notizie.html#mese-12">Torna alle notizie di dicembre</a></p></article></main>
+  <footer id="footer-ad-astra" class="site-footer banner-eclissi footer-revised">
+
+    <div class="footer-sky" aria-hidden="true"><img src="provini-testata-stellare/eclissi-footer.jpg" alt="" width="640" height="1136" loading="lazy" decoding="async"></div>
+  <div class="footer-brand">
+    <a class="footer-signature footer-home-link" href="index.html" aria-label="RITORNA ALLA HOME">
+      <img class="footer-rays" src="assets/performance-20261202/logo-fornito.webp" alt="" width="738" height="712" loading="lazy" decoding="async">
+      <img class="footer-emblem" src="assets/performance-20261202/logo-fornito.webp" alt="" width="738" height="712" loading="lazy" decoding="async">
+      <img class="footer-name" src="assets/performance-20261202/banner.webp" alt="" width="2170" height="478" loading="lazy" decoding="async">
+    <span class="footer-home-tooltip" aria-hidden="true">RITORNA<br>ALLA<br>HOME</span>
+    </a>
+    <p>Astronomia, osservazione del cielo, astrofotografia e divulgazione scientifica.</p>
+  </div>
+
+
+    <nav class="footer-navigation" aria-label="Navigazione e contatti AD ASTRA"><section class="footer-column"><h3>Scuola di Astronomia</h3><ul><li><a href="scuola-astronomia.html">Scuola di Astronomia</a></li><li><a href="lezioni.html">Lezioni</a></li><li><a href="area-10.html">Approfondimenti</a></li><li><a href="laboratorio.html">Laboratorio</a></li><li><a href="quiz-astronomia.html">Quiz di astronomia</a></li><li><a href="glossario.html">Glossario scientifico</a></li></ul></section><section class="footer-column"><h3>Esplora</h3><ul><li><a href="index.html">Home</a></li><li><a href="guide.html">Guide</a></li><li><a href="strumentazione.html">Strumentazione</a></li><li><a href="astrofotografia.html">Astrofotografia</a></li><li><a href="cielo-del-mese.html">Il Cielo del Mese</a></li><li><a href="effemeridi.html">Effemeridi</a></li></ul></section><section class="footer-column"><h3>Risorse e letture</h3><ul><li><a href="biblioteca.html">Biblioteca</a></li><li><a href="poster.html">Poster</a></li><li><a href="pubblicazioni-ad-astra.html">Pubblicazioni</a></li><li><a href="ventunesimo.html">Magazine</a></li><li><a href="notizie.html">Notizie</a></li><li><a href="software.html">Software</a></li></ul></section><section class="footer-column footer-connections"><h3>Contatti e collaborazioni</h3><ul>
+<li><a href="chi-cura-ad-astra.html">Chi cura AD ASTRA</a></li>
+<li><a href="contatti.html">Contatti</a></li>
+<li><a class="facebook-group-link" href="https://www.facebook.com/groups/881040268371551?locale=it_IT" target="_blank" rel="noopener noreferrer"><span class="facebook-mini" aria-hidden="true">f</span>Gruppo Facebook</a></li>
+</ul><h4 class="footer-journals-label">RIVISTE IN COLLABORAZIONE</h4><ul class="footer-journals">
+<li><a href="https://www.urania-rivista.com/" target="_blank" rel="noopener noreferrer">Urania</a></li>
+<li><a href="https://www.adaa.it/spazio-magazine/" target="_blank" rel="noopener noreferrer">Spazio Magazine</a><small>Rubrica da gennaio 2027</small></li>
+<li><a href="https://www.uai.it/sito/la-rivista-astronomia-uai/" target="_blank" rel="noopener noreferrer">Astronomia <span class="journal-owner">· UAI</span></a><small>Rubrica da gennaio 2027</small></li>
+</ul></section></nav>
+</footer><script defer src="assets/menu-persistente.js?v=20261124"></script><script defer src="assets/scuola-attiva/glossario-dati.js"></script><script defer src="assets/notizie-2026/rimandi-bozze.js"></script><script defer src="assets/galatea/galatea.js?v=20261124"></script></body></html>

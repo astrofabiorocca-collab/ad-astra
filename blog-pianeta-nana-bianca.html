@@ -1,0 +1,910 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head><meta name="ad-astra-editorial-status" content="approved">
+
+
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>Un pianeta nato dopo la sua stella? | AD ASTRA</title>
+
+
+
+
+  <style>
+
+    /* =========================================================
+       RESET E BASE
+    ========================================================= */
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f7f9fc;
+      color: #102342;
+      line-height: 1.65;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    .container {
+      width: min(1180px, 92%);
+      margin: 0 auto;
+    }
+
+
+    /* =========================================================
+       BANNER SUPERIORE
+    ========================================================= */
+
+    .top-banner {
+      position: relative;
+      width: 100%;
+      height: clamp(270px, 16.6vw, 340px);
+      overflow: hidden;
+      background: #07152a;
+    }
+
+    .top-banner-image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      display: block;
+    }
+
+    .banner-section-title {
+      position: absolute;
+      left: 55%;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 2;
+      max-width: 42%;
+      color: #ffffff;
+    }
+
+    .banner-section-title h1 {
+      margin-bottom: 5px;
+      color: #f4c84e;
+      font-size: clamp(1.45rem, 2.6vw, 2.55rem);
+      line-height: 1.15;
+      font-weight: 700;
+      text-shadow: 0 2px 8px rgba(0,0,0,.55);
+    }
+
+    .banner-section-title p {
+      color: #ffffff;
+      font-size: clamp(.78rem,1.35vw,1.08rem);
+      text-shadow: 0 2px 6px rgba(0,0,0,.65);
+    }
+
+
+    /* =========================================================
+       MENU PRINCIPALE
+    ========================================================= */
+
+    .main-navigation {
+      width:100%;
+      background:linear-gradient(180deg,#07182d 0%,#041326 100%);
+      border-top:1px solid rgba(255,255,255,.08);
+      border-bottom:1px solid rgba(255,255,255,.12);
+    }
+
+    .main-navigation ul {
+      min-height:54px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      flex-wrap:nowrap;
+      gap:0;
+      list-style:none;
+    }
+
+    .main-navigation li {
+      position:relative;
+      flex-shrink:0;
+    }
+
+    .main-navigation li + li::before {
+      content:"";
+      position:absolute;
+      left:0;
+      top:50%;
+      width:1px;
+      height:22px;
+      transform:translateY(-50%);
+      background:rgba(255,255,255,.28);
+    }
+
+    .main-navigation a {
+      display:block;
+      padding:14px 9px 12px;
+      color:#e6edf5;
+      font-size:.64rem;
+      white-space:nowrap;
+      font-weight:600;
+      transition:color .2s ease,background .2s ease;
+    }
+
+    .main-navigation a:hover {
+      color:#5eb5ff;
+    }
+
+    .main-navigation a.active {
+      color:#fff;
+      box-shadow:inset 0 -3px 0 #4aa7ff;
+    }
+
+
+    /* =========================================================
+       INTRODUZIONE
+    ========================================================= */
+
+    .intro {
+      padding: 56px 0 52px;
+      background: #ffffff;
+      border-bottom: 1px solid #dde5ed;
+    }
+
+    .intro-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 360px;
+      gap: 46px;
+      align-items: stretch;
+    }
+
+    .intro-lead {
+      margin-bottom: 11px;
+      color: #174fb9;
+      font-size: 1.17rem;
+      font-weight: 700;
+    }
+
+    .intro-line {
+      width: 72px;
+      height: 3px;
+      margin-bottom: 22px;
+      background: #2864d7;
+    }
+
+    .intro-text {
+      color: #48596c;
+      font-size: .96rem;
+    }
+
+    .intro-text p {
+      margin-bottom: 15px;
+      text-align: justify;
+    }
+
+    .intro-text p:last-child {
+      margin-bottom: 0;
+    }
+
+    .intro-box {
+      padding: 30px;
+      border-radius: 9px;
+      background:
+        linear-gradient(
+          145deg,
+          #102b4d,
+          #07182d
+        );
+      color: #ffffff;
+      box-shadow: 0 10px 28px rgba(9,30,55,.16);
+    }
+
+    .intro-box-symbol {
+      margin-bottom: 14px;
+      color: #f4c84e;
+      font-size: 2.45rem;
+      line-height: 1;
+    }
+
+    .intro-box h2 {
+      margin-bottom: 11px;
+      font-size: 1.05rem;
+    }
+
+    .intro-box p {
+      color: #d8e2ed;
+      font-size: .86rem;
+    }
+
+
+    /* =========================================================
+       PUBBLICAZIONI
+    ========================================================= */
+
+    .publications-section {
+      padding: 62px 0 70px;
+      background: #f7f9fc;
+    }
+
+    .section-heading {
+      display: grid;
+      grid-template-columns: 62px minmax(0,1fr);
+      gap: 18px;
+      align-items: center;
+      margin-bottom: 12px;
+    }
+
+    .section-number {
+      width: 52px;
+      height: 52px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: #2864d7;
+      color: #ffffff;
+      font-size: .82rem;
+      font-weight: 700;
+    }
+
+    .section-heading h2 {
+      color: #102342;
+      font-size: clamp(1.45rem,2.4vw,1.95rem);
+      line-height: 1.2;
+    }
+
+    .section-description {
+      max-width: 850px;
+      margin: 0 0 31px 80px;
+      color: #58687a;
+      font-size: .92rem;
+    }
+
+
+    /* =========================================================
+       CARD PUBBLICAZIONI
+    ========================================================= */
+
+    .publications-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+
+    .publication-card {
+      min-height: 305px;
+      display: grid;
+      grid-template-columns: 165px minmax(0, 1fr);
+      overflow: hidden;
+      background: #ffffff;
+      border: 1px solid #dce4ed;
+      border-radius: 8px;
+      box-shadow:
+        0 5px 17px rgba(18,39,67,.05);
+    }
+
+    .publication-preview {
+      min-height: 305px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      background:
+        linear-gradient(
+          145deg,
+          #17365f,
+          #08182b
+        );
+      color: #dce8f5;
+      text-align: center;
+      font-size: .78rem;
+      line-height: 1.5;
+      font-weight: 700;
+    }
+
+    .publication-content {
+      display: flex;
+      flex-direction: column;
+      padding: 25px 25px 23px;
+    }
+
+    .publication-type {
+      margin-bottom: 6px;
+      color: #2864d7;
+      font-size: .69rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .05em;
+    }
+
+    .publication-title {
+      margin-bottom: 8px;
+      color: #17365f;
+      font-size: 1.1rem;
+      line-height: 1.32;
+    }
+
+    .publication-source {
+      margin-bottom: 5px;
+      color: #526579;
+      font-size: .81rem;
+      font-weight: 700;
+    }
+
+    .publication-date {
+      margin-bottom: 15px;
+      color: #8491a0;
+      font-size: .75rem;
+    }
+
+    .publication-abstract {
+      margin-bottom: 19px;
+      color: #657486;
+      font-size: .82rem;
+      line-height: 1.58;
+    }
+
+    .publication-link {
+      margin-top: auto;
+      align-self: flex-start;
+      color: #2864d7;
+      font-size: .8rem;
+      font-weight: 700;
+    }
+
+
+    /* =========================================================
+       NOTA ARCHIVIO
+    ========================================================= */
+
+    .archive-note {
+      padding: 0 0 66px;
+      background: #f7f9fc;
+    }
+
+    .archive-box {
+      padding: 28px 30px;
+      background: #ffffff;
+      border-left: 4px solid #d5a821;
+      border-top: 1px solid #dde5ed;
+      border-right: 1px solid #dde5ed;
+      border-bottom: 1px solid #dde5ed;
+    }
+
+    .archive-box h2 {
+      margin-bottom: 7px;
+      color: #17365f;
+      font-size: 1.05rem;
+    }
+
+    .archive-box p {
+      color: #59697b;
+      font-size: .86rem;
+    }
+
+
+    /* =========================================================
+       FOOTER
+    ========================================================= */
+
+    .site-footer {
+      position:relative;
+      width:100%;
+      height:clamp(300px,19.8vw,405px);
+      overflow:hidden;
+      background:#041529;
+    }
+
+    .bottom-banner-image {
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      object-position:top center;
+      display:block;
+    }
+
+    .footer-navigation {
+      position:absolute;
+      top:47%;
+      right:3%;
+      transform:translateY(-50%);
+      width:53%;
+      display:grid;
+      grid-template-columns:repeat(4,1fr);
+      gap:18px;
+      color:#fff;
+    }
+
+    .footer-column h3 {
+      margin-bottom:10px;
+      color:#fff;
+      font-size:.82rem;
+    }
+
+    .footer-column ul {
+      list-style:none;
+    }
+
+    .footer-column li {
+      margin-bottom:6px;
+    }
+
+    .footer-column a {
+      color:#bcc8d5;
+      font-size:.72rem;
+      transition:color .2s ease;
+    }
+
+    .footer-column a:hover {
+      color:#5eb5ff;
+    }
+
+    .footer-facebook {
+      width:38px;
+      height:38px;
+      display:grid;
+      place-items:center;
+      border-radius:50%;
+      background:#1877f2;
+      color:#fff;
+      font-size:1.25rem;
+      font-weight:700;
+      font-family:Arial,sans-serif;
+    }
+
+
+    /* =========================================================
+       RESPONSIVE
+    ========================================================= */
+
+    @media (max-width: 1100px) {
+
+      .main-navigation ul {
+        justify-content: flex-start;
+        overflow-x: auto;
+      }
+
+      .publications-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-navigation {
+        width:55%;
+        right:2%;
+        gap:12px;
+      }
+
+    }
+
+
+    @media (max-width: 850px) {
+
+      .top-banner {
+        height: clamp(210px,29vw,250px);
+      }
+
+      .banner-section-title {
+        left:54%;
+        max-width:43%;
+      }
+
+      .intro-grid {
+        grid-template-columns: 1fr;
+        gap:28px;
+      }
+
+      .site-footer {
+        height:auto;
+      }
+
+      .bottom-banner-image {
+        width:100%;
+        height:auto;
+        object-fit:initial;
+      }
+
+      .footer-navigation {
+        position:static;
+        width:100%;
+        transform:none;
+        grid-template-columns:repeat(2,1fr);
+        padding:30px 5%;
+        background:#041529;
+      }
+
+    }
+
+
+    @media (max-width: 650px) {
+
+      .top-banner {
+        height:auto;
+      }
+
+      .top-banner-image {
+        width:100%;
+        height:auto;
+        object-fit:initial;
+      }
+
+      .banner-section-title {
+        position:static;
+        transform:none;
+        max-width:none;
+        padding:18px 5%;
+        background:#07182d;
+      }
+
+      .banner-section-title h1 {
+        font-size:1.35rem;
+      }
+
+      .main-navigation ul {
+        justify-content:flex-start;
+        flex-wrap:nowrap;
+        overflow-x:auto;
+        padding:0 4%;
+      }
+
+      .section-heading {
+        grid-template-columns:48px 1fr;
+        gap:13px;
+      }
+
+      .section-number {
+        width:44px;
+        height:44px;
+      }
+
+      .section-description {
+        margin-left:61px;
+      }
+
+      .publication-card {
+        grid-template-columns:1fr;
+      }
+
+      .publication-preview {
+        min-height:190px;
+      }
+
+      .footer-navigation {
+        grid-template-columns:1fr;
+      }
+
+    }
+
+
+    /* Fotografia e contenuti nel riquadro introduttivo. */
+    .intro-box {
+      position: relative;
+      isolation: isolate;
+      background: url("assets/performance-20261202/pubblicazioni-archivio-editoriale.webp") center / cover no-repeat;
+    }
+    .intro-box::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      background: linear-gradient(rgba(6, 16, 28, 0.76), rgba(6, 16, 28, 0.86));
+      opacity: 1;
+      pointer-events: none;
+      z-index: -1;
+      transition: opacity 0.25s ease;
+    }
+    .intro-box > * {
+      transition: opacity 0.25s ease;
+    }
+    @media (hover: hover) and (pointer: fine) {
+      .intro-box::before,
+      .intro-box > * { opacity: 0; }
+      .intro-box:hover::before,
+      .intro-box:hover > *,
+      .intro-box:focus-within::before,
+      .intro-box:focus-within > * { opacity: 1; }
+    }
+
+
+    /* Banner inferiore comune: titoli leggibili, con margine superiore regolare. */
+    .site-footer{position:relative;width:100%;height:clamp(350px,22vw,510px);min-height:350px;overflow:hidden;background:#041529}
+    .site-footer .bottom-banner-image{display:block;width:100%;height:100%;object-fit:contain;object-position:left center}
+    .site-footer .footer-navigation{position:absolute;top:36px;right:3%;transform:none;width:53%;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;padding:0;background:transparent;color:#fff;align-items:start}
+    .site-footer .footer-column{min-width:0}
+    .site-footer .footer-column h3{margin:0 0 14px;color:#fff;font-size:.82rem;font-weight:700;line-height:1.4}
+    .site-footer .footer-column ul{list-style:none;margin:0;padding:0}
+    .site-footer .footer-column li{margin:0 0 7px;font-size:.76rem;line-height:1.5}
+    .site-footer .footer-column a{color:#bcc8d5;font-size:.76rem;line-height:1.5;text-decoration:none;transition:color .2s ease}
+    .site-footer .footer-column a:hover{color:#5eb5ff}
+    .site-footer .footer-column .footer-facebook{position:static;transform:none;margin:0;width:38px;height:38px;display:grid;place-items:center;border-radius:50%;background:#1877f2;color:#fff;font-size:1.25rem;font-weight:700;font-family:Arial,sans-serif}
+    @media(max-width:1100px) and (min-width:901px){.site-footer .footer-navigation{top:32px;right:2%;width:55%;gap:12px}.site-footer .footer-column h3{font-size:.75rem}.site-footer .footer-column a{font-size:.69rem}}
+    @media(max-width:900px){.site-footer{height:auto;min-height:0;overflow:visible}.site-footer .bottom-banner-image{width:100%;height:auto;object-fit:initial}.site-footer .footer-navigation{position:static;top:auto;right:auto;transform:none;width:100%;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 22px;padding:32px 5%;background:#041529}.site-footer .footer-column h3{font-size:.85rem}.site-footer .footer-column a{font-size:.8rem}}
+    @media(max-width:520px){.site-footer .footer-navigation{grid-template-columns:1fr;gap:26px;padding:30px 7%}}
+
+  </style>
+
+<link rel="stylesheet" href="assets/menu-persistente.css?v=20261124">
+
+
+
+<link rel="stylesheet" href="assets/provino-pubblicazioni-20261108/pubblicazioni.css">
+
+<style>
+#collabora{margin:2.1rem 0;padding:clamp(1.2rem,4vw,2.8rem);background:#faf7ef;border:1px solid #d9c9a9;border-top:4px solid #ad863f;border-radius:9px;color:#142e43;scroll-margin-top:7rem}
+#collabora h2{font:normal clamp(1.7rem,4vw,2.5rem)/1.14 Georgia,serif;margin:.3rem 0 .7rem;color:inherit}
+#collabora h3{font:normal 1.55rem Georgia,serif;margin:0 0 .55rem;color:inherit}
+#collabora p{max-width:65ch;line-height:1.65;color:inherit}
+.join-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.8rem 1.3rem;margin-top:1rem}
+#collabora a{color:#183d55;text-underline-offset:.23em}
+#collabora .join-primary{display:inline-block;background:#132f43;color:#fffaf1;border:1px solid #132f43;border-radius:4px;padding:.7rem 1rem;font:600 .94rem Arial,sans-serif;cursor:pointer}
+#collabora :focus-visible{outline:3px solid #94691d;outline-offset:3px}
+#join-proposal{border-top:1px solid #d9c9a9;margin-top:1.5rem;padding-top:1.5rem}
+.join-note{font-size:.89rem;margin-bottom:1.15rem}
+.join-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.join-wide{grid-column:1/-1}
+#collabora label{display:flex;flex-direction:column;gap:.4rem;min-width:0;font-weight:600;font-size:.92rem}
+#collabora input,#collabora textarea,#collabora select{width:100%;box-sizing:border-box;min-width:0;padding:.62rem;border:1px solid #b7aa91;border-radius:4px;background:#fffdf8;color:#142e43;font:400 .94rem Arial,sans-serif}
+#collabora textarea{resize:vertical}
+.join-materials{margin:1rem 0;padding:1rem;border:1px solid #d9c9a9;border-radius:4px}
+.join-materials summary{cursor:pointer;font-weight:600}
+.join-materials .join-grid{margin-top:1rem}
+#join-result:empty{display:none}
+main.pub-preview{background:#fff}
+.pub-preview .pub-intro{grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);align-items:center;gap:clamp(1.2rem,5vw,5rem)}
+.pub-preview .pub-intro h2{font-size:clamp(2rem,3.65vw,3.55rem);line-height:1.08}
+.pub-preview .pub-intro > p{max-width:44ch;justify-self:end}
+#collabora{width:100%;max-width:none;box-sizing:border-box;margin:1.7rem 0 0;padding:0;overflow:hidden;background:#fff}
+.join-heading{position:relative;isolation:isolate;box-sizing:border-box;padding:clamp(1rem,2.8vw,2rem);min-height:clamp(210px,22vw,300px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:.9rem;background:#f9f6ef}
+.join-heading::before{content:"";position:absolute;z-index:-1;inset:0 0 0 auto;width:54%;background:url('assets/provino-collabora/astronauta-alla-scrivania.jpg') right center / cover no-repeat;mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.03) 12%,rgba(0,0,0,.16) 27%,rgba(0,0,0,.41) 42%,rgba(0,0,0,.73) 56%,rgba(0,0,0,.95) 69%,#000 78%);pointer-events:none}
+
+#collabora .join-copy{width:56%}
+#collabora .join-copy h2{font-size:clamp(1.55rem,3vw,2.45rem);margin:.25rem 0 .45rem}
+#collabora .join-copy p{margin:0;line-height:1.48}
+#collabora .join-actions{margin:0;gap:.55rem .85rem;font-size:.87rem}
+#collabora .join-actions a{padding:.25rem .35rem;background:#f9f6eff5;border-radius:3px}
+#join-proposal{margin:0;padding:clamp(1rem,3vw,2rem)}
+@media(max-width:760px){
+  .pub-preview .pub-intro{grid-template-columns:1fr;gap:.8rem}
+  .pub-preview .pub-intro > p{max-width:none;justify-self:start}
+  .join-heading{padding-top:clamp(130px,48vw,250px);min-height:0}
+  .join-heading::before{inset:0 0 auto;width:100%;height:clamp(165px,58vw,300px);background-position:right top;mask-image:linear-gradient(180deg,#000 32%,rgba(0,0,0,.92) 48%,rgba(0,0,0,.62) 67%,rgba(0,0,0,.22) 85%,transparent 100%)}
+
+  #collabora .join-copy{width:100%}
+  .join-grid{grid-template-columns:minmax(0,1fr)}
+}
+</style>
+  <link rel="stylesheet" href="assets/banner-comuni.css">
+<link rel="stylesheet" href="assets/rimandi-editoriali.css">
+<style>.pub-personal-link{display:inline-block;padding:.8rem 1rem;border:1px solid #a7752a;border-radius:6px;color:#754a13;background:#fffaf0;font-weight:700;text-decoration:underline;text-underline-offset:3px}.pub-personal-link:hover{background:#f5e8cb}.pub-prototype-note{flex-wrap:wrap;gap:.7rem}</style>
+<link rel="stylesheet" href="assets/footer-comune.css?v=20261119">
+<link rel="stylesheet" href="assets/galatea/galatea.css?v=20261124">
+
+<!-- Identità editoriale e URL preferito -->
+
+
+
+
+
+
+
+<style>.editorial-preview{max-width:1180px;width:92%;margin:30px auto;color:#15344b}.local-note{padding:10px 18px;background:#fff7e6;border:1px solid #d5bd85;border-radius:10px;margin-bottom:20px}.feature-blog{display:grid;grid-template-columns:1.1fr 1fr;background:#0c243a;color:#fff;border-radius:18px;overflow:hidden;box-shadow:0 12px 30px #102c4220;margin-bottom:28px}.feature-blog img{width:100%;height:100%;min-height:290px;object-fit:cover}.feature-blog>div{padding:30px}.feature-blog h2{font-size:clamp(1.7rem,3vw,2.4rem);line-height:1.15;margin:12px 0}.feature-blog a{color:#efc66c}.feature-blog p{margin:12px 0}.archive-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin:20px 0}.archive-grid a{padding:12px;background:white;border:1px solid #d0dbe4;border-radius:12px;color:#14344c}.archive-grid img{width:100%;aspect-ratio:1.5;object-fit:cover;border-radius:8px}.archive-grid h3{margin:12px 0;font-size:1.15rem}.blog-article{max-width:1120px;width:92%;margin:35px auto;color:#15344b}.blog-article h1{font-size:clamp(2rem,4vw,3rem);line-height:1.13;margin:15px 0}.blog-deck{font-size:1.2rem;max-width:850px;margin:12px 0 20px;font-weight:600}.blog-meta{font-size:.9rem;color:#596f80}.blog-columns{display:grid;grid-template-columns:minmax(0,760px) 260px;gap:40px;margin-top:30px}.blog-copy{font-size:1.08rem;line-height:1.8}.blog-copy p{margin:0 0 19px}.blog-copy h2{font-size:1.4rem;margin:30px 0 12px}.blog-copy a{color:#145c94;text-decoration:underline;text-underline-offset:3px}.blog-side{align-self:start;background:#eef3f6;border:1px solid #d6e0e6;border-radius:12px;padding:20px}.blog-side a{display:block;color:#175d91;margin:10px 0}.blog-gallery{margin:25px 0;border:1px solid #cbd9e3;border-radius:14px;overflow:hidden;background:#fff}.blog-gallery figure{margin:0}.blog-gallery figure[hidden]{display:none}.blog-gallery img{width:100%;height:450px;object-fit:contain;background:#0c243a}.blog-gallery figcaption{font-size:.85rem;line-height:1.6;padding:13px 20px;min-height:110px}.gallery-tools{display:flex;justify-content:center;align-items:center;gap:25px;padding:12px;background:#edf3f7}.gallery-tools button{padding:7px 20px;background:#14344b;color:#fff;border:0;border-radius:8px;cursor:pointer}.gallery-tools a{color:#165c91}.concept-box{border-left:3px solid #b68b3b;background:#f3f6f8;padding:18px;margin:25px 0}.source-list{font-size:.9rem;line-height:1.7;padding-left:22px}.source-list a{color:#165c91}.related-blog a{display:block;margin:10px 0}.pub-preview .pub-intro{margin-bottom:20px}@media(max-width:760px){.feature-blog,.blog-columns{grid-template-columns:1fr}.feature-blog img{min-height:200px;height:220px}.archive-grid{grid-template-columns:1fr 1fr}.blog-gallery img{height:310px}.blog-gallery figcaption{min-height:140px}.blog-side{order:2}}@media(max-width:420px){.archive-grid{grid-template-columns:1fr}.blog-gallery img{height:250px}}
+</style>
+
+<meta name="ad-astra-content-type" content="articolo">
+
+<meta name="author" content="Redazione AD ASTRA">
+<style>
+    .private-note{margin:18px 0;padding:10px 15px;border-left:3px solid #b68b3b;background:#fff7e6;font:14px/1.6 Arial,sans-serif;color:#654c20}
+    .article-gallery .gallery-image img{width:100%!important;height:auto!important;max-height:none!important;object-fit:contain!important}
+    .article-gallery .gallery-image{height:auto!important;min-height:0!important}
+    .blog-gallery img{height:450px;object-fit:contain}.blog-gallery strong{display:block}
+    .source-ref{font:13px/1.6 Arial,sans-serif;color:#54718a;margin-top:8px}.source-ref a{text-decoration:underline}
+    .np-body section{scroll-margin-top:85px}.blog-copy section{scroll-margin-top:85px}
+    .source-list{overflow-wrap:anywhere}.gallery-dialog img{object-fit:contain}
+    .edition-art:before{display:none}.edition-card .edition-art{height:190px;background:#102342}
+    .edition-card .edition-art img{height:100%;width:100%;object-fit:contain}
+    @media(max-width:760px){.blog-gallery img{height:auto;max-height:none}.blog-columns{gap:20px}.blog-side{width:100%}.blog-article h1{overflow-wrap:anywhere}}
+    @media print{.top-banner,.main-navigation,.site-footer,.private-note,.blog-side,.gallery-tools{display:none}.blog-columns{display:block}.blog-article{width:100%;max-width:none}.blog-gallery img{max-height:300px}.blog-copy h2{break-after:avoid}}
+    </style><link rel="canonical" href="https://adastraraccontaremondi.com/blog-pianeta-nana-bianca"><meta property="og:type" content="article"><meta property="og:url" content="https://adastraraccontaremondi.com/blog-pianeta-nana-bianca"><meta property="article:published_time" content="2026-12-30"><meta name="description" content="Il caso di HS 0209+0832: una traccia chimica riapre la storia di un sistema planetario attorno a una nana bianca."><meta name="ad-astra-content-type" content="articolo"></head>
+
+
+<body>
+
+
+  <!-- =====================================================
+       BANNER SUPERIORE
+  ====================================================== -->
+
+  <header class="top-banner banner-nebulosa">
+
+    <div class="sky"><img src="provini-testata-stellare/nebulosa-estesa.jpg" alt=""></div>
+    <img class="logo-originale logo-raggi" src="assets/performance-20261202/logo-fornito.webp" alt="">
+    <img class="logo-originale logo-interno" src="assets/performance-20261202/logo-fornito.webp" alt="">
+    <img class="wordmark" src="assets/performance-20261202/banner.webp" alt="">
+    <span class="rule" aria-hidden="true"></span>
+
+    <div class="banner-section-title">
+
+      <h1>
+        PUBBLICAZIONI
+      </h1>
+
+      <p>
+        Articoli, rubriche e contributi editoriali
+      </p>
+
+    </div>
+
+  </header>
+
+
+
+  <!-- =====================================================
+       MENU PRINCIPALE
+  ====================================================== -->
+
+  <nav
+    class="main-navigation"
+    aria-label="Navigazione principale"
+  >
+
+    <ul>
+
+      <li>
+        <a href="index.html">
+          HOME
+        </a>
+      </li>
+
+      <li>
+        <a href="scuola-astronomia.html">
+          SCUOLA DI ASTRONOMIA
+        </a>
+      </li>
+
+      <li>
+        <a href="guide.html">
+          GUIDE
+        </a>
+      </li>
+
+      <li>
+        <a href="strumentazione.html">
+          STRUMENTAZIONE
+        </a>
+      </li>
+
+      <li>
+        <a href="astrofotografia.html">
+          ASTROFOTOGRAFIA
+        </a>
+      </li>
+
+      <li>
+        <a href="poster.html">
+          POSTER
+        </a>
+      </li>
+
+      <li>
+        <a href="cielo-del-mese.html">
+          IL CIELO DEL MESE
+        </a>
+      </li>
+
+      <li>
+        <a href="effemeridi.html">
+          EFFEMERIDI
+        </a>
+      </li>
+
+      <li>
+        <a href="software.html">
+          SOFTWARE
+        </a>
+      </li>
+
+      <li>
+        <a href="biblioteca.html">
+          BIBLIOTECA
+        </a>
+      </li>
+
+      <li>
+        <a
+          class="active"
+          href="pubblicazioni-ad-astra.html"
+        >
+          PUBBLICAZIONI
+        </a>
+      </li>
+
+      <li>
+        <a href="notizie.html">
+          NOTIZIE
+        </a>
+      </li>
+
+      <li>
+        <a href="ventunesimo.html">
+          MAGAZINE
+        </a>
+      </li>
+
+    </ul>
+
+  </nav>
+
+
+
+  <main class="blog-article" id="contenuto"><a href="pubblicazioni-ad-astra.html#pub-archive">← Archivio del blog</a><p class="pub-kicker">ASTROFISICA · SISTEMI PLANETARI</p><h1>Un pianeta nato dopo la sua stella?</h1><p class="blog-deck">Il caso di HS 0209+0832: una traccia chimica riapre la storia di un sistema planetario attorno a una nana bianca.</p><p class="blog-meta">Redazione AD ASTRA · Approfondimento</p><section class="blog-gallery" tabindex="0" aria-label="Tre immagini scorribili"><figure><img src="assets/editoriali-20261230/nana-spettro.jpg" alt="Grafico dello spettro ultravioletto con righe di niobio, nichel e calcio."><figcaption><strong>1 · Dati autentici</strong>Spettro Hubble di HS 0209+0832: dati in bianco, modello in rosso. Visualizzazione ufficiale: NASA, ESA, Leah Hustak (STScI). Non è una fotografia del candidato pianeta.</figcaption></figure><figure hidden><img src="assets/editoriali-20261230/nana-evocativa.jpg" alt="Ricostruzione artistica di un gigante gassoso che perde atmosfera vicino a una nana bianca."><figcaption><strong>2 · Ricostruzione</strong>Possibile gigante gassoso vicino alla nana bianca. Illustrazione artistica, non fotografia; scenario e proporzioni illustrativi. NASA, ESA, Leah Hustak (STScI). Nell’apertura PDF è affiancata in sovrimpressione allo spettro originale, senza ridisegnarne le curve.</figcaption></figure><figure hidden><img src="assets/editoriali-20261230/nana-schema.svg" alt="Tre passaggi distinguono lo spettro osservato, l’interpretazione chimica e il candidato pianeta."><figcaption><strong>3 · Spiegazione</strong>Dai dati all’ipotesi: schema originale AD ASTRA. La formazione di seconda generazione resta uno scenario da verificare.</figcaption></figure><div class="gallery-tools"><button type="button" class="previous" aria-label="Immagine precedente">←</button><output aria-live="polite">1 di 3</output><button type="button" class="next" aria-label="Immagine successiva">→</button><a class="large-image" href="assets/editoriali-20261230/nana-spettro.jpg" target="_blank" rel="noopener">Ingrandisci ↗</a></div></section><div class="blog-columns"><article class="blog-copy"><p>Siamo abituati a immaginare i pianeti come compagni di una stella fin dalla nascita. Ma che cosa accade quando quella stella cambia radicalmente, perde i suoi strati esterni e lascia un piccolo nucleo incandescente? Il materiale disperso potrebbe diventare la materia prima di un altro mondo. Nel sistema HS 0209+0832 gli astronomi hanno trovato indizi compatibili con questa possibilità. La parola decisiva, per ora, è candidato: una storia affascinante che va ricostruita attraverso osservazioni e modelli.</p><aside class="concept-box"><strong>L’idea chiave</strong><ul><li>Lo spettro rivela una composizione insolita.</li><li>L’origine di seconda generazione è un’interpretazione.</li><li>Non è la fotografia di un nuovo sistema di pianeti.</li></ul></aside><section id="residuo"><h2>Una nana bianca non è una piccola stella appena nata</h2><p>Una <a href="glossario.html#nana-bianca">nana bianca</a> è ciò che resta al termine dell’evoluzione di una stella di massa iniziale non troppo elevata. Durante le fasi precedenti l’astro si espande e disperde parte della propria materia; il nucleo residuo rimane estremamente compatto. Può avere dimensioni paragonabili a quelle della Terra e una massa che rappresenta una frazione considerevole di quella del Sole. Non è una nana rossa: quest’ultima è una stella che continua a produrre energia attraverso la fusione dell’idrogeno.</p><p>Il residuo non si spegne all’istante. Conserva calore e lo irradia, raffreddandosi progressivamente. Parlare di una stella morta può quindi trarre in inganno: la sua luce continua a interagire con ciò che la circonda. Per capire il destino dei pianeti bisogna considerare sia la violenza della trasformazione precedente sia l’ambiente luminoso lasciato dal nucleo esposto.</p><p class="source-ref">Riferimento: <a href="https://science.nasa.gov/universe/stars/types/">NASA · Tipi stellari e nane bianche</a>.</p></section><section id="archivio"><h2>L’indizio rimasto nell’archivio</h2><p>Il lavoro guidato da Jamie Williams, pubblicato su Nature Astronomy, riparte da osservazioni Hubble del 1999. Diverse caratteristiche dello spettro erano rimaste senza identificazione. Un confronto con dati atomici aggiornati ha ricondotto molti segnali al niobio; dati del satellite FUSE forniscono un riscontro. La presenza di questo elemento, nelle abbondanze ricostruite, contribuisce all’ipotesi di un pianeta formato da materiale espulso dalla stella nelle sue fasi avanzate.</p><p>È un esempio del valore degli archivi scientifici. I fotoni sono stati registrati molti anni fa, ma le conoscenze necessarie per interpretarli possono migliorare in seguito. Il dato osservativo non diventa nuovo perché viene riletto: diventa nuova la domanda che possiamo rivolgergli.</p><p class="source-ref">Riferimento: <a href="https://science.nasa.gov/missions/hubble/suspected-second-generation-planet-solves-nasa-hubble-cold-case/">NASA/Hubble · Il caso HS 0209+0832, 5 ottobre 2026</a>.</p></section><section id="spettro"><h2>Come si riconosce un elemento senza raggiungerlo</h2><p>La <a href="glossario.html#spettroscopia">spettroscopia</a> separa la luce nelle sue lunghezze d’onda. Atomi e ioni assorbono o emettono radiazione in intervalli caratteristici, legati alle differenze di energia fra i loro stati. In uno spettro di assorbimento questo produce diminuzioni della luce ricevuta: una sequenza di impronte da confrontare con misure e calcoli atomici.</p><p>La profondità di una riga non è però un semplice contatore di atomi. Temperatura, ionizzazione, densità e condizioni dell’atmosfera influenzano il segnale. Gli astronomi costruiscono uno spettro sintetico, cioè una previsione, e verificano quanto riproduca i dati. Nel grafico ufficiale qui riprodotto il tracciato osservato e il modello sono distinti: lo spettro è un’osservazione della luce del sistema, non un’immagine diretta del pianeta.</p><p class="source-ref">Riferimento: <a href="https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-spectroscopy/">NASA/Hubble · Come funziona la spettroscopia</a>.</p></section><section id="ipotesi"><h2>Una seconda generazione, se lo scenario sarà confermato</h2><p>Nello scenario descritto dai ricercatori, il materiale espulso avrebbe formato un gigante gassoso. L’intensa radiazione della nana bianca ne asporterebbe parte dell’atmosfera; il gas alimenterebbe un disco e raggiungerebbe infine il residuo stellare attraverso <a href="glossario.html#accrescimento">accrescimento</a>. Anche variazioni periodiche di luminosità rilevate da TESS contribuiscono all’interpretazione del candidato.</p><p>La distinzione fra dato e storia fisica è essenziale. Riconoscere una composizione anomala non equivale, da solo, a osservare tutte le tappe della formazione. Il modello collega fenomeni diversi in un quadro coerente, che deve continuare a confrontarsi con misure indipendenti. Non autorizza a descrivere un intero corteo di nuovi pianeti già accertati.</p><p class="source-ref">Riferimento: <a href="https://science.nasa.gov/missions/hubble/suspected-second-generation-planet-solves-nasa-hubble-cold-case/">NASA/Hubble · Il caso HS 0209+0832, 5 ottobre 2026</a>.</p></section><section id="destino"><h2>Sopravvivere e rinascere sono due storie diverse</h2><p>Sappiamo già che un ambiente attorno a una nana bianca può conservare materiale planetario. Un caso diverso, G238-44, studiato con Hubble, mostra tracce interpretate come accrescimento di detriti rocciosi e ricchi di ghiaccio. Quel risultato riguarda un altro oggetto e non dimostra l’origine del candidato HS 0209+0832: serve a ricordare che la fine della vita ordinaria di una stella non cancella necessariamente ogni testimonianza del suo sistema.</p><p>Un corpo sopravvissuto alla trasformazione e un corpo formatosi successivamente possono trovarsi entrambi vicino a un residuo, ma raccontano cronologie differenti. La domanda interessante non è soltanto se esista un pianeta: è quando si sia formato, con quale materia e attraverso quali passaggi. La ricerca di queste risposte rende il caso importante anche senza trasformare un candidato in una certezza.</p><p class="source-ref">Riferimento: <a href="https://science.nasa.gov/missions/hubble/dead-star-caught-ripping-up-planetary-system/">NASA/Hubble · G238-44, un caso distinto di materiale planetario</a>.</p></section><section id="fonti"><h2>Fonti e approfondimenti</h2><ul class="source-list"><li><a href="https://science.nasa.gov/missions/hubble/suspected-second-generation-planet-solves-nasa-hubble-cold-case/">NASA/Hubble · Il caso HS 0209+0832, 5 ottobre 2026</a></li><li><a href="https://science.nasa.gov/universe/stars/types/">NASA · Tipi stellari e nane bianche</a></li><li><a href="https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-spectroscopy/">NASA/Hubble · Come funziona la spettroscopia</a></li><li><a href="https://science.nasa.gov/missions/hubble/dead-star-caught-ripping-up-planetary-system/">NASA/Hubble · G238-44, un caso distinto di materiale planetario</a></li><li><a href="https://www.nature.com/articles/s41550-026-02983-7">Williams e collaboratori · Nature Astronomy · DOI 10.1038/s41550-026-02983-7</a></li></ul></section></article><aside class="blog-side"><h2>Sfoglia l’articolo</h2><a href="pubblicazioni-ad-astra.html?articolo=pianeta-nana-bianca#pub-reader">Sfoglia nel leggio →</a><a href="assets/editoriali-20261230/nana-bianca.pdf">Scarica il PDF ↓</a><h2>Collega i concetti</h2><a href="glossario.html#pianeta-seconda-generazione">Pianeta di seconda generazione →</a><a href="glossario.html#nana-bianca">Nana bianca →</a><a href="glossario.html#spettroscopia">Spettroscopia →</a><a href="glossario.html#accrescimento">Accrescimento →</a><a href="area-04.html">Evoluzione delle stelle →</a><a href="biblioteca-online.html?q=nana%20bianca#catalogo">Biblioteca Federata →</a><h2>Nell’articolo</h2><a href="blog-pianeta-nana-bianca.html#residuo">Una nana bianca non è una piccola stella appena nata</a><a href="blog-pianeta-nana-bianca.html#archivio">L’indizio rimasto nell’archivio</a><a href="blog-pianeta-nana-bianca.html#spettro">Come si riconosce un elemento senza raggiungerlo</a><a href="blog-pianeta-nana-bianca.html#ipotesi">Una seconda generazione, se lo scenario sarà confermato</a><a href="blog-pianeta-nana-bianca.html#destino">Sopravvivere e rinascere sono due storie diverse</a></aside></div></main>
+
+
+
+  <!-- =====================================================
+       FOOTER
+  ====================================================== -->
+
+  <footer id="footer-ad-astra" class="site-footer banner-eclissi footer-revised">
+
+    <div class="footer-sky" aria-hidden="true"><img src="provini-testata-stellare/eclissi-footer.jpg" alt="" width="640" height="1136" loading="lazy" decoding="async"></div>
+  <div class="footer-brand">
+    <a class="footer-signature footer-home-link" href="index.html" aria-label="RITORNA ALLA HOME">
+      <img class="footer-rays" src="assets/performance-20261202/logo-fornito.webp" alt="" width="738" height="712" loading="lazy" decoding="async">
+      <img class="footer-emblem" src="assets/performance-20261202/logo-fornito.webp" alt="" width="738" height="712" loading="lazy" decoding="async">
+      <img class="footer-name" src="assets/performance-20261202/banner.webp" alt="" width="2170" height="478" loading="lazy" decoding="async">
+    <span class="footer-home-tooltip" aria-hidden="true">RITORNA<br>ALLA<br>HOME</span>
+    </a>
+    <p>Astronomia, osservazione del cielo, astrofotografia e divulgazione scientifica.</p>
+  </div>
+
+
+    <nav class="footer-navigation" aria-label="Navigazione e contatti AD ASTRA"><section class="footer-column"><h3>Scuola di Astronomia</h3><ul><li><a href="scuola-astronomia.html">Scuola di Astronomia</a></li><li><a href="lezioni.html">Lezioni</a></li><li><a href="area-10.html">Approfondimenti</a></li><li><a href="laboratorio.html">Laboratorio</a></li><li><a href="quiz-astronomia.html">Quiz di astronomia</a></li><li><a href="glossario.html">Glossario scientifico</a></li></ul></section><section class="footer-column"><h3>Esplora</h3><ul><li><a href="index.html">Home</a></li><li><a href="guide.html">Guide</a></li><li><a href="strumentazione.html">Strumentazione</a></li><li><a href="astrofotografia.html">Astrofotografia</a></li><li><a href="cielo-del-mese.html">Il Cielo del Mese</a></li><li><a href="effemeridi.html">Effemeridi</a></li></ul></section><section class="footer-column"><h3>Risorse e letture</h3><ul><li><a href="biblioteca.html">Biblioteca</a></li><li><a href="poster.html">Poster</a></li><li><a href="pubblicazioni-ad-astra.html">Pubblicazioni</a></li><li><a href="ventunesimo.html">Magazine</a></li><li><a href="notizie.html">Notizie</a></li><li><a href="software.html">Software</a></li></ul></section><section class="footer-column footer-connections"><h3>Contatti e collaborazioni</h3><ul>
+<li><a href="chi-cura-ad-astra.html">Chi cura AD ASTRA</a></li>
+<li><a href="contatti.html">Contatti</a></li>
+<li><a class="facebook-group-link" href="https://www.facebook.com/groups/881040268371551?locale=it_IT" target="_blank" rel="noopener noreferrer"><span class="facebook-mini" aria-hidden="true">f</span>Gruppo Facebook</a></li>
+</ul><h4 class="footer-journals-label">RIVISTE IN COLLABORAZIONE</h4><ul class="footer-journals">
+<li><a href="https://www.urania-rivista.com/" target="_blank" rel="noopener noreferrer">Urania</a></li>
+<li><a href="https://www.adaa.it/spazio-magazine/" target="_blank" rel="noopener noreferrer">Spazio Magazine</a><small>Rubrica da gennaio 2027</small></li>
+<li><a href="https://www.uai.it/sito/la-rivista-astronomia-uai/" target="_blank" rel="noopener noreferrer">Astronomia <span class="journal-owner">· UAI</span></a><small>Rubrica da gennaio 2027</small></li>
+</ul></section></nav>
+</footer>
+
+
+<script defer src="assets/immagini-ottimizzate.js"></script>
+<script defer src="assets/menu-persistente.js?v=20261124"></script>
+
+
+
+
+
+
+
+
+
+<script defer src="assets/provino-collabora/scrivi-redazione.js"></script>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute" xmlns="http://www.w3.org/2000/svg">
+<defs><filter id="provino-scritta-opaca" color-interpolation-filters="sRGB">
+<feColorMatrix in="SourceGraphic" type="matrix" values="0 1 0 0 0  0 1 0 0 0  0 1 0 0 0  1 0 0 0 0"/>
+<feComponentTransfer><feFuncA type="linear" slope="10" intercept="-3.2"/></feComponentTransfer>
+</filter></defs></svg>
+<script defer src="assets/galatea/galatea.js?v=20261124c"></script>
+<script>document.querySelectorAll('.blog-gallery').forEach(g=>{const f=[...g.querySelectorAll('figure')];let i=0,x;function show(n){i=(n+f.length)%f.length;f.forEach((v,k)=>v.hidden=k!==i);g.querySelector('output').textContent=(i+1)+' di '+f.length;g.querySelector('.large-image').href=f[i].querySelector('img').getAttribute('src')}g.querySelector('.previous').onclick=()=>show(i-1);g.querySelector('.next').onclick=()=>show(i+1);g.onkeydown=e=>{if(e.key==='ArrowRight'){e.preventDefault();show(i+1)}if(e.key==='ArrowLeft'){e.preventDefault();show(i-1)}};g.addEventListener('touchstart',e=>x=e.changedTouches[0].clientX,{passive:true});g.addEventListener('touchend',e=>{if(x!=null&&Math.abs(e.changedTouches[0].clientX-x)>60)show(i+(e.changedTouches[0].clientX<x?1:-1));x=null},{passive:true})});</script></body>
+
+</html>

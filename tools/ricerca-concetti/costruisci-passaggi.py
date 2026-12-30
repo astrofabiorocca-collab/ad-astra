@@ -30,7 +30,14 @@ class Pages(HTMLParser):
   if tag=='main':self.main=max(0,self.main-1)
   for i in range(len(self.stack)-1,-1,-1):
    if self.stack[i][0]==tag:self.stack=self.stack[:i];break
-files=[name for name in subprocess.check_output(['git','ls-files','*.html'],cwd=ROOT,text=True).splitlines() if not Path(name).name.startswith('provino-')]
+tracked_html = subprocess.check_output(
+ ['git', 'ls-files', '*.html'], cwd=ROOT, text=True
+).splitlines()
+preview_prefixes = ('provino-', 'provini-', 'prototipo-')
+files = [
+ name for name in tracked_html
+ if not any(part.startswith(preview_prefixes) for part in Path(name).parts)
+]
 # Include nuove notizie approvate nell'anteprima prima del commit, senza indicizzare
 # bozze private o file temporanei. In produzione sono già file versionati.
 for candidate in sorted(ROOT.glob('notizia-*.html')):

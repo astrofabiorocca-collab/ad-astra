@@ -1,9 +1,9 @@
 {
   "date": "2026-11-21",
-  "entries": 1026,
+  "entries": 1028,
   "indexedLessons": 58,
-  "aliases": 1000,
-  "relations": 5818,
+  "aliases": 1007,
+  "relations": 5836,
   "newDefinitions": [
     "bolometria",
     "borexino",
@@ -21,5 +21,5 @@
     "spettrometro",
     "spettroscopio"
   ],
-  "bytes": 2280942
+  "bytes": 2284513
 }

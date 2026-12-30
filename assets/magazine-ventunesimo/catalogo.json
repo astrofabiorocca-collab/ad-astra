@@ -1,5 +1,25 @@
 [
   {
+    "id": "ventunesimo-07",
+    "number": 7,
+    "title": "PRECURSOR — La prova del piombo",
+    "subtitle": "A Brasimone un simulatore elettrico prepara le verifiche sui reattori veloci. Che cosa può dimostrare e quali sfide restano aperte.",
+    "cover": "assets/magazine-ventunesimo/07/pagina-01.webp",
+    "pages": [
+      "assets/magazine-ventunesimo/07/pagina-01.webp",
+      "assets/magazine-ventunesimo/07/pagina-02.webp",
+      "assets/magazine-ventunesimo/07/pagina-03.webp",
+      "assets/magazine-ventunesimo/07/pagina-04.webp"
+    ],
+    "pdf": "assets/magazine-ventunesimo/07/articolo.pdf",
+    "text": "ventunesimo-07.html",
+    "coverFirst": true,
+    "status": "pubblicato",
+    "demo": false,
+    "publishedAt": "2026-12-30",
+    "version": "precursor-20261230"
+  },
+  {
     "id": "ventunesimo-01",
     "title": "Il prezzo dell’intelligenza artificiale",
     "subtitle": "Energia, acqua e potere economico: la geografia materiale della rivoluzione digitale",

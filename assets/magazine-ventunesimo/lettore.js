@@ -19,7 +19,7 @@ function render(){
  const text=document.getElementById('mag-reader-text');if(text)text.hidden=!current.coverFirst;
 }
 window.openMagazineReader=(articleId)=>{
- const magazine=document.getElementById('magazine-panel').dataset.magazine;if(magazine!=='ventunesimo')return;current=editions[articleId]||(magazine==='ventunesimo'?editions['ventunesimo-01']:editions.annoluce)||editions.ventunesimo;opener=document.activeElement;page=0;zoom=1;single=innerWidth<760;
+ const magazine=document.getElementById('magazine-panel').dataset.magazine;if(magazine!=='ventunesimo')return;current=editions[articleId]||(magazine==='ventunesimo'?editions.ventunesimo:editions.annoluce)||editions.ventunesimo;opener=document.activeElement;page=0;zoom=1;single=innerWidth<760;
  document.getElementById('mag-reader-title').textContent=current.title;document.getElementById('mag-reader-pdf').href=current.pdf+'?v=rev02-20261206';document.getElementById('mag-reader-text').href=current.text||'ventunesimo-01.html';
  document.getElementById('mag-reader-zoom').value=1;dialog.showModal();render();document.getElementById('mag-reader-close').focus();
 };

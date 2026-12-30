@@ -40350,6 +40350,57 @@ window.AdAstraGlossary = [
     ]
   },
   {
+    "id": "pianeta-seconda-generazione",
+    "name": "Pianeta di seconda generazione",
+    "definition": "Pianeta che si sarebbe formato da materia rilasciata durante una fase avanzata dell’evoluzione stellare, anziché nel disco originario della stella.",
+    "lesson": "lezione-4-6.html",
+    "related": [
+      "nana-bianca",
+      "esopianeta",
+      "accrescimento",
+      "disco-protoplanetario"
+    ],
+    "aliases": [
+      "pianeti di seconda generazione",
+      "second-generation planet"
+    ],
+    "source": "https://science.nasa.gov/missions/hubble/suspected-second-generation-planet-solves-NASA-hubble-cold-case/",
+    "sourceTitle": "NASA · Il candidato attorno a HS 0209+0832",
+    "article": "blog-pianeta-nana-bianca.html",
+    "sections": [
+      {
+        "title": "La generazione riguarda la formazione",
+        "paragraphs": [
+          "La parola seconda descrive l’origine del materiale e la sua storia. Non basta che un pianeta orbiti attorno a una nana bianca: potrebbe essere sopravvissuto dall’epoca in cui la stella era giovane. Per parlare di seconda generazione bisogna sostenere che la formazione sia avvenuta successivamente, utilizzando materia dispersa dalla stella nelle fasi avanzate. Il nome non indica una classe di dimensioni, una composizione obbligata o un pianeta necessariamente abitabile."
+        ]
+      },
+      {
+        "title": "Indizi e interpretazione",
+        "paragraphs": [
+          "Nel caso di HS 0209+0832, le abbondanze chimiche ricavate dagli spettri della nana bianca hanno motivato l’ipotesi di un candidato di seconda generazione. Il segnale misurato e la ricostruzione della sua origine devono restare distinti. Una firma chimica insolita non equivale a una fotografia della formazione planetaria. L’espressione candidato conserva questa cautela e permette di discutere il risultato senza presentarlo come una popolazione già confermata."
+        ]
+      },
+      {
+        "title": "Un esempio per leggere il termine",
+        "paragraphs": [
+          "Si immagini un sistema con due oggetti: uno sopravvissuto alla trasformazione della stella e uno ipoteticamente assemblato dopo quella trasformazione. La presenza dei due nello stesso sistema finale non li renderebbe coetanei. È un esempio concettuale, non una descrizione osservata di HS 0209+0832. Per confrontare spiegazioni diverse occorre chiedere quali dati distinguano davvero le due storie e quali assunzioni servano per passare dalla misura al modello. Anche un titolo divulgativo deve lasciare riconoscibile questa differenza."
+        ]
+      }
+    ],
+    "checked": "2026-12-30",
+    "editorialStatus": "scheda-estesa",
+    "sources": [
+      {
+        "title": "NASA · Il candidato attorno a HS 0209+0832",
+        "url": "https://science.nasa.gov/missions/hubble/suspected-second-generation-planet-solves-NASA-hubble-cold-case/"
+      }
+    ],
+    "facts": [
+      "Distinguere il principio fisico dalla conferma di un singolo progetto o candidato."
+    ],
+    "example": "Distinguere il principio fisico dalla conferma di un singolo progetto o candidato."
+  },
+  {
     "id": "pianetesimo",
     "name": "Pianetesimo",
     "definition": "Un pianetesimo è un corpo solido formato durante le prime fasi della crescita planetaria, capace di partecipare all’accrescimento e all’evoluzione dinamica del sistema.",
@@ -44564,6 +44615,60 @@ window.AdAstraGlossary = [
       "rapporto segnale rumore",
       "SNR"
     ]
+  },
+  {
+    "id": "reattore-veloce",
+    "name": "Reattore veloce",
+    "definition": "Reattore a fissione nel quale la reazione a catena è sostenuta principalmente da neutroni veloci, senza una moderazione deliberata fino alle energie termiche.",
+    "lesson": "ventunesimo-07.html",
+    "related": [
+      "fissione-nucleare",
+      "neutrone",
+      "calore",
+      "convezione",
+      "potenza-fisica"
+    ],
+    "aliases": [
+      "reattori veloci",
+      "reattore a neutroni veloci",
+      "LFR",
+      "reattore veloce raffreddato a piombo"
+    ],
+    "source": "https://www.gen-4.org/generation-iv-criteria-and-technologies/lead-fast-reactors-lfr",
+    "sourceTitle": "Generation IV International Forum · Lead Fast Reactors",
+    "article": "ventunesimo-07.html",
+    "sections": [
+      {
+        "title": "Veloce si riferisce ai neutroni",
+        "paragraphs": [
+          "L’aggettivo riguarda lo spettro energetico dei neutroni che partecipano alla fissione. Non significa che l’impianto si costruisca più rapidamente o che il refrigerante debba scorrere a una velocità particolare. La distinzione rispetto a un reattore termico descrive un principio fisico, non una graduatoria automatica di qualità o sicurezza. Per valutare un progetto servono caratteristiche e verifiche specifiche."
+        ]
+      },
+      {
+        "title": "Il piombo come refrigerante",
+        "paragraphs": [
+          "La famiglia LFR impiega piombo liquido o, in alcuni progetti, una lega piombo-bismuto per trasportare calore. La debole moderazione neutronica del piombo è compatibile con uno spettro veloce. Il suo elevato punto di ebollizione consente di studiare sistemi ad alta temperatura con bassa pressione del circuito primario. Restano problemi concreti, tra cui evitare la solidificazione e controllare l’interazione fra refrigerante e materiali. Queste proprietà non eliminano la necessità di dimostrare il comportamento del sistema."
+        ]
+      },
+      {
+        "title": "Che cosa può verificare un simulatore",
+        "paragraphs": [
+          "Un impianto riscaldato elettricamente può riprodurre aspetti del trasporto del calore senza essere un reattore nucleare. PRECURSOR appartiene a questa categoria: non va descritto come una centrale già operativa. Come esempio generale, misurare la temperatura in un circuito aiuta a studiare la risposta termica, ma non misura automaticamente tutti gli effetti dell’irraggiamento. La prova deve dichiarare che cosa riproduce e che cosa lascia fuori. Un singolo numero di potenza, inoltre, deve indicare se riguarda calore o elettricità: sono grandezze collegate dalla conversione energetica, non valori intercambiabili."
+        ]
+      }
+    ],
+    "checked": "2026-12-30",
+    "editorialStatus": "scheda-estesa",
+    "sources": [
+      {
+        "title": "Generation IV International Forum · Lead Fast Reactors",
+        "url": "https://www.gen-4.org/generation-iv-criteria-and-technologies/lead-fast-reactors-lfr"
+      }
+    ],
+    "facts": [
+      "Distinguere il principio fisico dalla conferma di un singolo progetto o candidato."
+    ],
+    "example": "Distinguere il principio fisico dalla conferma di un singolo progetto o candidato."
   },
   {
     "id": "reazione-acido-base",
